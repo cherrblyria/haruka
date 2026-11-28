@@ -1,9 +1,9 @@
 [Default Applications]
 application/pdf=org.gnome.Papers.desktop
-image/gif=org.gnome.Loupe.desktop
-image/jpeg=org.gnome.Loupe.desktop
-image/png=org.gnome.Loupe.desktop
-image/webp=org.gnome.Loupe.desktop
+image/gif=org.gnome.Loupe.desktop;
+image/jpeg=org.gnome.Loupe.desktop;
+image/png=org.gnome.Loupe.desktop;
+image/webp=org.gnome.Loupe.desktop;
 inode/directory=dev.noctalia.luciole.desktop
 text/markdown=md.obsidian.Obsidian.desktop
 text/plain=org.gnome.TextEditor.desktop
@@ -12,6 +12,21 @@ x-scheme-handler/mailto=brave-origin.desktop
 x-scheme-handler/opencode=ai.opencode.desktop.desktop
 x-scheme-handler/webcal=brave-origin.desktop
 
+image/svg+xml=org.gnome.Loupe.desktop;
+image/bmp=org.gnome.Loupe.desktop;
+image/tiff=org.gnome.Loupe.desktop;
+text/html=brave-origin.desktop;
+application/xhtml+xml=brave-origin.desktop;
+x-scheme-handler/http=brave-origin.desktop;
+x-scheme-handler/https=brave-origin.desktop;
+audio/mpeg=org.gnome.Decibels.desktop;
+audio/ogg=org.gnome.Decibels.desktop;
+audio/flac=org.gnome.Decibels.desktop;
+audio/wav=org.gnome.Decibels.desktop;
+video/mp4=org.gnome.Showtime.desktop;
+video/webm=org.gnome.Showtime.desktop;
+video/x-matroska=org.gnome.Showtime.desktop;
+video/ogg=org.gnome.Showtime.desktop;
 [Added Associations]
 application/pdf=org.gnome.Papers.desktop
 image/gif=org.gnome.Loupe.desktop

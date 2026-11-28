@@ -3,6 +3,7 @@ config_version = 20
 [audio]
 enable_sounds = true
 sound_volume = 0.89999997988343239
+spectrum_frame_rate = 30
 
 [backdrop]
 blur_intensity = 0.12999999709427357
@@ -12,27 +13,19 @@ enabled = true
 order = [ "Main", "Windows-11" ]
 
     [bar.Main]
-    background_opacity = 0.96999997831881046
+    background_opacity = 0.89999997988343239
     capsule_border = "outline_variant"
     capsule_opacity = 0.24999999441206455
-    center = [ "cat", "clock", "Anchored_Separator", "date" ]
-    end = [
-        "settings_2",
-        "bar",
-        "audio_visualizer",
-        "privacy",
-        "lock_keys",
-        "recorder",
-        "group:g4",
-        "notifications",
-        "battery"
-    ]
+    center = [ "bar", "clock", "Anchored_Separator", "date", "notifications" ]
+    end = [ "group:g2", "privacy", "lock_keys", "recorder", "group:g4", "battery" ]
     font_weight = 400
     layer = "auto"
-    padding = 6
+    margin_ends = 0
     panel_overlap = 0
-    radius = 35
-    start = [ "group:g1", "media" ]
+    radius = 40
+    radius_top_left = 0
+    radius_top_right = 0
+    start = [ "cat", "group:g1" ]
 
         [bar.Main.dead_zone.actions]
         back = "workspace-switch next"
@@ -47,30 +40,44 @@ order = [ "Main", "Windows-11" ]
         accordion_direction = "start"
         accordion_duration = 250
         border = ""
-        border_width = 1.0
+        border_width = 0.0
         enabled = true
         fill = "surface_container"
         id = "g4"
-        members = [ "tray", "status", "clipboard", "Separator", "brightness", "volume" ]
+        members = [ "tray", "Separator", "settings_2", "status", "Separator", "brightness", "volume" ]
         opacity = 0.0
         padding = 0.0
 
         [[bar.Main.capsule_group]]
         accordion = true
-        accordion_delay_ms = 0
+        accordion_delay_ms = 1000
         accordion_direction = "end"
         accordion_duration = 250
         border = ""
-        border_width = 1.0
+        border_width = 0.0
         enabled = true
         fill = "surface_container"
         id = "g1"
-        members = [ "launcher", "file_search_2", "button", "Separator", "workspaces", "Separator" ]
+        members = [ "media", "active_window" ]
+        opacity = 0.0
+        padding = 0.0
+
+        [[bar.Main.capsule_group]]
+        accordion = true
+        accordion_delay_ms = 1000
+        accordion_direction = "end"
+        accordion_duration = 250
+        border = ""
+        border_width = 0.0
+        enabled = true
+        fill = "surface_container"
+        id = "g2"
+        members = [ "audio_visualizer", "Idling" ]
         opacity = 0.0
         padding = 0.0
 
     [bar.Windows-11]
-    background_opacity = 0.96999997831881046
+    background_opacity = 0.89999997988343239
     center = [ "launcher", "file-search", "taskbar" ]
     concave_edge_corners = false
     enabled = false
@@ -93,6 +100,9 @@ warning_threshold = 30
 
 [bluetooth]
 connection_notifications = true
+
+[brightness]
+minimum_brightness = 0.0099999997764825821
 
 [calendar]
 enabled = true
@@ -154,6 +164,22 @@ widget_order = [ "desktop-widget-0000000000000006" ]
         show_wave = false
         show_when_idle = false
 
+[dock]
+active_monitor_only = true
+auto_hide = true
+auto_hide_reveal_delay_ms = 150
+background_opacity = 0.54999998770654202
+enabled = true
+icon_saturation = 0.47999998927116394
+inactive_opacity = 0.4999999888241291
+item_spacing = 13
+launcher_custom_image_colorize = true
+margin_edge = 6
+pinned = [ "dev.noctalia.luciole", "brave-origin", "code", "spotify", "vesktop" ]
+radius = 20
+reserve_space = false
+show_dots = true
+
 [hot_corners.bottom_left]
 command = "umbriel msg window-focus-left"
 
@@ -176,12 +202,6 @@ pre_action_fade_seconds = 0
     enabled = true
     locked_timeout = 30.0
     timeout = 630.0
-
-[keybinds]
-down = [ "Down", "Ctrl+j" ]
-left = [ "Left", "Ctrl+h" ]
-right = [ "Right", "Ctrl+l" ]
-up = [ "Up", "Ctrl+k" ]
 
 [location]
 address = "Nakhon Pathom"
@@ -227,7 +247,10 @@ widget_order = [
     "lockscreen-widget-0000000000000020",
     "lockscreen-widget-0000000000000021",
     "lockscreen-widget-0000000000000022",
-    "lockscreen-widget-0000000000000012"
+    "lockscreen-widget-0000000000000012",
+    "lockscreen-login-box@test",
+    "lockscreen-login-box@tablet",
+    "lockscreen-login-box@sunshine"
 ]
 
     [lockscreen_widgets.grid]
@@ -262,6 +285,93 @@ widget_order = [
         show_password_reveal = false
         show_session_buttons = true
         show_unlock_hint = false
+        show_weather = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@sunshine"]
+    box_height = 196.0
+    box_width = 720.0
+    cx = 600.0
+    cy = 403.5
+    output = "sunshine"
+    placement_height = 540.0
+    placement_width = 1200.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@sunshine".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_media_controls = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@tablet"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 960.0
+    cy = 1018.0
+    output = "tablet"
+    placement_height = 1200.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@tablet".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_media_controls = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@test"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 960.0
+    cy = 898.0
+    output = "test"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@test".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_media_controls = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
         show_weather = true
 
     [lockscreen_widgets.widget.lockscreen-widget-0000000000000002]
@@ -858,12 +968,14 @@ enabled = true
 temperature_night = 5400
 
 [notification]
+background_opacity = 0.89999997988343239
 follow_focused_output = true
 layer = "overlay"
 offset_x = 6
 offset_y = 6
 
 [osd]
+background_opacity = 0.89999997988343239
 follow_focused_output = true
 hide_delay_ms = 1000
 offset_x = 6
@@ -879,10 +991,8 @@ editor = "code"
 recent_count = 7
 
 [plugin_settings."aristides/udiskie"]
+auto_open_filemanager = true
 manager_placement = "attached"
-
-[plugin_settings."dotnetrob/cat"]
-panel_open_near_click = false
 
 [plugin_settings."gustav0ar/drive-health"]
 drives_open_near_click = false
@@ -943,21 +1053,16 @@ enabled = [
 
 [shell]
 avatar_path = "/home/cherr/Pictures/Saved/Anime/✿͜𓏼  𓈒◌  🎀 mizuki akiyama 𓈒   Ი 𓈒ᰍ (1).jpeg"
-button_borders = false
-card_borders = false
 clipboard_auto_paste = "off"
 clipboard_history_max_entries = 500
 corner_radius_scale = 2.0
 date_format = "%A, %d %B %Y"
 font_family = "Inter"
-input_borders = false
 password_style = "random"
 polkit_agent = true
-popup_borders = false
 screen_time_enabled = true
 settings_expand_all_groups = true
 umbriel_audio_provider_enabled = true
-umbriel_overview_close_on_launch_enabled = true
 
     [shell.animation]
     speed = 0.60000000894069672
@@ -986,16 +1091,17 @@ umbriel_overview_close_on_launch_enabled = true
         prefix = "w"
 
     [shell.panel]
-    borders = false
     clipboard_placement = "attached"
     floating_offset = 6
     launcher_placement = "attached"
+    list_item_background = true
     polkit_placement = "attached"
     session_position = "center"
+    transparency_mode = "soft"
 
     [shell.screen_corners]
     enabled = true
-    size = 35
+    size = 40
 
     [shell.screenshot]
     confirm_region = true
@@ -1056,7 +1162,7 @@ umbriel_overview_close_on_launch_enabled = true
 [theme]
 builtin = "Rosé Pine"
 community_palette = "Monochrome"
-mode = "light"
+mode = "dark"
 source = "wallpaper"
 wallpaper_scheme = "m3-content"
 
@@ -1076,17 +1182,21 @@ transition_on_startup = true
     recursive = true
 
     [wallpaper.default]
-    path = "/home/cherr/Wallpapers/Project Sekai/Hanasato Minori/可愛い応援_after_training.webp"
+    path = "/home/cherr/Wallpapers/Project Sekai/Shinonome Ena/あの頃言えなかったこと_after_training.webp"
 
     [wallpaper.last]
-    path = "/home/cherr/Wallpapers/Project Sekai/Hanasato Minori/可愛い応援_after_training.webp"
+    path = "/home/cherr/Wallpapers/Project Sekai/Shinonome Ena/あの頃言えなかったこと_after_training.webp"
 
     [wallpaper.monitors.eDP-1]
-    path = "/home/cherr/Wallpapers/Project Sekai/Hanasato Minori/可愛い応援_after_training.webp"
+    path = "/home/cherr/Wallpapers/Project Sekai/Shinonome Ena/あの頃言えなかったこと_after_training.webp"
+
+    [wallpaper.monitors.sunshine]
+    path = "/home/cherr/Wallpapers/Project Sekai/Mochizuki Honami/仲間を想うということ_after_training.webp"
 
 [widget.Anchored_Separator]
 anchor = true
 color = "outline_variant"
+interactive = false
 text = "|"
 type = "text"
 
@@ -1096,14 +1206,17 @@ glyph = "layout-grid"
 interactive = false
 type = "custom_button"
 
-[widget.Separator]
+[widget.Idling]
 color = "outline_variant"
-text = "|"
+font_family = "CaskaydiaCove NF SemiLight"
+interactive = false
+text = "so quiet..."
 type = "text"
 
-[widget.Text_Workspace]
+[widget.Separator]
+color = "outline_variant"
 interactive = false
-text = "Workspace"
+text = "|"
 type = "text"
 
 [widget.Win11_Battery]
@@ -1125,6 +1238,12 @@ type = "notifications"
 show_label = false
 type = "volume"
 
+[widget.active_window]
+color = "on_surface_variant"
+colorize_icons = true
+interactive = false
+max_length = 350
+
 [widget.audio_visualizer]
 color_2 = "tertiary"
 interactive = false
@@ -1139,6 +1258,8 @@ width = 112
     scroll_up = "media next"
 
 [widget.bar]
+color = "outline_variant"
+icon_color = "outline_variant"
 type = "noctalia/umbriel-companion:bar"
 
 [widget.battery]
@@ -1146,6 +1267,7 @@ color = "on_surface"
 device = "/org/freedesktop/UPower/devices/battery_BAT0"
 display_mode = "graphic"
 font_family = "CaskaydiaCove NF Light"
+hide_when_full = true
 scale = 0.85000000000000009
 
 [widget.brightness]
@@ -1154,16 +1276,11 @@ show_label = false
     [widget.brightness.actions]
     right = "nightlight-toggle"
 
-[widget.button]
-scale = 1.1500000000000001
-type = "3dprogramin/vscode:button"
-
 [widget.caffeine]
 enabled = false
 
 [widget.cat]
-color = "on_surface_variant"
-enable_scroll = false
+cat_size = 40
 type = "dotnetrob/cat:cat"
 
 [widget.clock]
@@ -1184,9 +1301,6 @@ tooltip_format = "{:%A %d %B %Y, %X (%Z)}"
 [widget.file-search]
 type = "nightwatch75/file-search:file-search"
 
-[widget.file_search_2]
-type = "nightwatch75/file-search:file-search"
-
 [widget.launcher]
 custom_image = "/home/cherr/haruka/assets/images/nix.png"
 custom_image_colorize = true
@@ -1194,17 +1308,22 @@ icon_color = "secondary"
 scale = 1.4000000000000001
 
 [widget.lock_keys]
+display = "full"
 hide_when_off = true
-scale = 0.90000000000000002
+interactive = false
+scale = 0.90000000000000013
 show_num_lock = false
+show_scroll_lock = true
 
 [widget.media]
 art_size = 20
 artist_first = true
+circular_album_art = true
+color = "on_surface_variant"
 hide_when_no_media = true
 max_length = 350
 rotate_album_art = true
-title_scroll = "always"
+title_scroll = "on_hover"
 
     [widget.media.actions]
     scroll_down = "media volume-down 5"
@@ -1218,6 +1337,7 @@ hide_when_no_unread = true
 
 [widget.privacy]
 hide_inactive = true
+interactive = false
 
 [widget.recorder]
 type = "noctalia/screen_recorder:recorder"
@@ -1226,6 +1346,7 @@ type = "noctalia/screen_recorder:recorder"
 color = "error"
 
 [widget.settings_2]
+icon = "settings-2"
 type = "0rz0rz0rz/umbriel-settings:settings"
 
 [widget.status]
@@ -1237,8 +1358,11 @@ stat = "gpu_usage"
 
 [widget.taskbar]
 icon_scale = 1.6500000000000001
-pinned = [ "brave-origin", "org.gnome.Nautilus", "code", "spotify", "vesktop" ]
-show_all_outputs = true
+inactive_opacity = 0.5
+only_active_workspace = true
+pinned = [ "brave-origin", "dev.noctalia.luciole", "code", "spotify", "vesktop" ]
+pinned_opacity = 0.29999999999999999
+scale = 1.95
 
 [widget.theme_mode]
 color = "on_surface"
@@ -1259,10 +1383,8 @@ show_label = false
 show_temperature = false
 
 [widget.workspaces]
-active_pill_size = 2.0
-empty_color = "surface"
 font_weight = 700
-occupied_color = "surface"
+show_icons = false
 
     [widget.workspaces.actions]
     back = "workspace-switch next"

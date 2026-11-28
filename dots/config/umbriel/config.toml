@@ -1,3 +1,7 @@
+scratchpad = []
+input.device = []
+input.mod_right_double_click = "maximize"
+
 # ------------------------------------------------------------------ includes
 [include.optional]
 files = ["noctalia.toml"]
@@ -5,18 +9,24 @@ files = ["noctalia.toml"]
 # ------------------------------------------------------------------- session
 [general]
 autostart = ["noctalia"]
-xwayland = true
 xwayland_native_resolution = true
-xwayland_xsettings = true
-attach_modal_dialogs = true
 mod_key = "Super"
 show_cheatsheet = false
-focus_on_activate = false
-honor_restored_maximize = false
+xwayland_primary_output = "Chimei Innolux Corporation 0x14D1 Unknown"
 
 # ------------------------------------------------------------------- outputs
 [output."Chimei Innolux Corporation 0x14D1 Unknown"]
-cyclic_workspaces = true
+focus_at_startup = true
+min_workspaces = 3
+bit_depth = 10
+hdr = "on"
+
+[output.sunshine]
+workspaces = 1
+enabled = false
+
+[output.sunshine.layout]
+mode = "stacking"
 
 # --------------------------------------------------------------------- input
 [input.keyboard]
@@ -40,10 +50,6 @@ follows_mouse_max_scroll = 0.33
 hover_raises = false
 
 [input.drag_edge_scroll]
-enabled = true
-trigger_zone = 30
-delay_ms = 100
-max_speed = 1500.0
 
 [input.cursor]
 theme = "mizuki-psekai-cursor"
@@ -51,6 +57,10 @@ size = 32
 hide_when_typing = true
 hide_timeout_ms = 5000
 hide_on_touch = true
+
+# -------------------------------------------------------------------- colors
+[colors.overview]
+workspace_background = "#00000000"
 
 # ---------------------------------------------------------------- appearance
 [appearance]
@@ -62,48 +72,26 @@ drag_opacity = 0.75
 opaque_fullscreen = true
 
 [appearance.blur]
-enabled = true
-optimized = true
-passes = 2
-radius = 5
-noise = 0.02
-brightness = 0.9
-contrast = 0.9
-saturation = 1.1
 
 [appearance.shadow]
-enabled = true
 softness = 15
 offset_x = 0
 offset_y = 0
 
 [appearance.title_bar]
-mode = "off"
 height = 26
 font = "Inter Medium 10"
 title_align = "center"
 button_position = "left"
-buttons = ["minimize", "maximize", "close"]
-button_size = -1
 button_gap = 6
 button_padding = 10
-button_corner_radius = -1
-button_glyph = "hover"
-button_glyph_size = -1
-button_glyph_stroke = -1
-button_background = true
 
 [appearance.tab_bar]
 style = "indicator"
 height = 10
 padding = 10
-position = "top"
-gap = -1
 font = "Inter Medium 10"
-visible = true
-hide_when_single = false
 max_tabs = 6
-overflow = "scroll"
 
 # -------------------------------------------------------------------- layout
 [layout]
@@ -138,10 +126,55 @@ empty_above = false
 
 # ------------------------------------------------------------------ overview
 [overview]
-zoom = 0.65
-scroll_factor_horizontal = 1.0
-scroll_factor_vertical = 1.0
-shortcut_keys = "dfjk"
+background_blur = false
+workspace_wallpaper = false
+
+# ----------------------------------------------------------------- animation
+[animation]
+curve = "easeOutQuart"
+duration_ms = 450
+
+[animation.windows_in]
+style = "zoom"
+
+[animation.windows_out]
+style = "zoom"
+
+[animation.windows_move]
+
+[animation.windows_resize]
+
+[animation.windows_opacity]
+
+[animation.workspaces]
+curve = "easeOutExpo"
+duration_ms = 600
+
+[animation.overview]
+curve = "easeOutExpo"
+duration_ms = 600
+
+[animation.dialogs]
+
+[animation.dim_unfocused]
+
+[animation.layers]
+enabled = true
+
+[animation.scratchpad]
+blur = false
+dim = 0.5
+
+[animation.windows_drag]
+
+[animation.springs]
+
+[animation.beziers]
+easeOutQuart = [0.17,0.84,0.44,1]
+easeOutExpo = [0.19,1,0.22,1]
+
+# ------------------------------------------------------------------- effects
+[effects]
 
 # --------------------------------------------------------------- hot corners
 [hot_corners.top_left]
@@ -150,19 +183,12 @@ delay_ms = 100
 action = "overview-open"
 
 [hot_corners.top_right]
-enabled = true
-delay_ms = 100
-action = "spawn noctalia msg window-switcher"
 
 [hot_corners.bottom_left]
-enabled = true
-delay_ms = 100
-action = "window-focus-left"
 
 [hot_corners.bottom_right]
 enabled = true
-delay_ms = 100
-action = "window-focus-right"
+action = "workspace-toggle-show-desktop"
 
 # ------------------------------------------------------------------ keybinds
 [keybinds]
@@ -202,25 +228,25 @@ action = "window-focus-right"
 "Mod+Ctrl+F" = { action = "window-toggle-maximize-to-edges", repeat = false }
 "Mod+Ctrl+H" = "column-move-left"
 "Mod+Ctrl+Home" = "column-move-to-first"
-"Mod+Ctrl+J" = "window-move-down"
-"Mod+Ctrl+K" = "window-move-up"
+"Mod+Ctrl+J" = "window-move-or-workspace-down"
+"Mod+Ctrl+K" = "window-move-or-workspace-up"
 "Mod+Ctrl+L" = "column-move-right"
 "Mod+Ctrl+Left" = "column-move-left"
 "Mod+Ctrl+M" = "window-restore-minimized"
 "Mod+Ctrl+Period" = "window-consume-from-right"
 "Mod+Ctrl+R" = "window-cycle-secondary-extent"
 "Mod+Ctrl+Right" = "column-move-right"
-"Mod+Ctrl+Shift+WheelDown" = "column-move-right"
-"Mod+Ctrl+Shift+WheelUp" = "column-move-left"
+"Mod+Ctrl+Shift+WheelDown" = {action = "column-move-right", cooldown_ms = 150}
+"Mod+Ctrl+Shift+WheelUp" = {action = "column-move-left", cooldown_ms = 150}
 "Mod+Ctrl+Up" = "window-move-up"
-"Mod+Ctrl+WheelDown" = "column-move-to-workspace-next"
-"Mod+Ctrl+WheelUp" = "column-move-to-workspace-previous"
+"Mod+Ctrl+WheelDown" = {action = "column-move-to-workspace-next", cooldown_ms = 150}
+"Mod+Ctrl+WheelUp" = {action = "column-move-to-workspace-previous", cooldown_ms = 150}
 "Mod+Ctrl+Z" = "spawn noctalia msg lockscreen-widgets-toggle-edit"
 "Mod+D" = "spawn noctalia msg panel-toggle control-center home"
 "Mod+Down" = "window-focus-or-workspace-down"
 "Mod+E" = { action = "spawn luciole", repeat = false }
 "Mod+End" = "column-focus-last"
-"Mod+Equal" = "window-modify-primary-extent +0.02"
+"Mod+Equal" = "window-modify-primary-extent +0.05"
 "Mod+Escape" = {action = "shortcuts-inhibit-toggle", allow_when_inhibited = true, repeat = false}
 "Mod+F" = { action = "window-toggle-maximize", repeat = false }
 "Mod+F1" = "window-focus-next"
@@ -232,7 +258,7 @@ action = "window-focus-right"
 "Mod+L" = "window-focus-right"
 "Mod+Left" = "window-focus-left"
 "Mod+M" = {action = "window-minimize", repeat = false}
-"Mod+Minus" = "window-modify-primary-extent -0.02"
+"Mod+Minus" = "window-modify-primary-extent -0.05"
 "Mod+MouseMiddle" = "layout-scroll-drag"
 "Mod+N" = "spawn noctalia msg panel-toggle control-center notifications"
 "Mod+O" = { action = "overview-open", release = "overview-close", repeat = false }
@@ -246,19 +272,19 @@ action = "window-focus-right"
 "Mod+Shift+Comma" = { action = "spawn noctalia msg settings-open", repeat = false }
 "Mod+Shift+D" = { action = "spawn noctalia msg theme-mode-toggle", allow_when_locked = true }
 "Mod+Shift+E" = "spawn kitty yazi"
-"Mod+Shift+Equal" = "window-modify-secondary-extent +0.02"
+"Mod+Shift+Equal" = "window-modify-secondary-extent +0.05"
 "Mod+Shift+F" = { action = "window-toggle-fullscreen", repeat = false }
 "Mod+Shift+J" = "workspace-move-down"
 "Mod+Shift+K" = "workspace-move-up"
 "Mod+Shift+M" = "workspace-toggle-show-desktop"
-"Mod+Shift+Minus" = "window-modify-secondary-extent -0.02"
+"Mod+Shift+Minus" = "window-modify-secondary-extent -0.05"
 "Mod+Shift+N" = { action = "spawn noctalia msg notification-dnd-toggle", allow_when_locked = true }
 "Mod+Shift+P" = { action = "dpms-off", repeat = false, allow_when_locked = true }
 "Mod+Shift+Slash" = {action = "spawn noctalia msg panel-toggle 0rz0rz0rz/umbriel-settings:main", repeat = false}
 "Mod+Shift+T" = { action = "window-focus-switch-floating", repeat = false }
 "Mod+Shift+W" = "spawn noctalia msg panel-toggle wallpaper"
-"Mod+Shift+WheelDown" = "window-focus-right"
-"Mod+Shift+WheelUp" = "window-focus-left"
+"Mod+Shift+WheelDown" = {action = "window-focus-right", cooldown_ms = 150}
+"Mod+Shift+WheelUp" = {action = "window-focus-left", cooldown_ms = 150}
 "Mod+Shift+Z" = "spawn noctalia msg desktop-widgets-toggle-edit"
 "Mod+Slash" = "cheatsheet-toggle"
 "Mod+Space" = "spawn noctalia msg panel-toggle launcher"
@@ -266,8 +292,8 @@ action = "window-focus-right"
 "Mod+Up" = "window-focus-or-workspace-up"
 "Mod+V" = "spawn noctalia msg panel-toggle clipboard"
 "Mod+W" = { action = "overview-toggle", repeat = false }
-"Mod+WheelDown" = "workspace-next"
-"Mod+WheelUp" = "workspace-previous"
+"Mod+WheelDown" = {action = "workspace-next", cooldown_ms = 150}
+"Mod+WheelUp" = {action = "workspace-previous", cooldown_ms = 150}
 "Mod+Z" = "spawn noctalia msg desktop-widgets-toggle"
 "Print" = {action = "spawn noctalia msg screenshot-fullscreen", allow_when_locked = true, repeat = false}
 "Shift+Print" = {action = "spawn noctalia msg screenshot-region", repeat = false}
@@ -297,15 +323,21 @@ action = "window-focus-right"
 "Mod+Shift+X" = {action = "window-toggle-scratchpad", repeat = false}
 "Mod+Tab" = "workspace-next"
 "Mod+Shift+Tab" = "workspace-previous"
+"Mod+Super+S" = {action = "spawn noctalia msg panel-toggle noctalia/umbriel-companion:panel", repeat = false}
+"Mod+Shift+S" = {action = "spawn noctalia msg panel-toggle noctalia/umbriel-companion:panel", repeat = false}
 
 # -------------------------------------------------------------- window rules
 [[window_rule]]
 blur = true
 
 [[window_rule]]
-match.app_id = "^dev.noctalia.Noctalia$"
-default_floating = true
-default_floating_size_px = { width = 1020, height = 900 }
+shadow = false
+match = {is_floating = false}
+
+# GUI rule name: stacking
+[[window_rule]]
+match.layout = "stacking"
+title_bar = "on"
 
 [[window_rule]]
 match.app_id = "^dev.noctalia.UmbrielSharePicker$"
@@ -313,28 +345,75 @@ default_floating = true
 default_floating_size_px = { width = 800, height = 600 }
 
 [[window_rule]]
-match.title = "^(Picture-in-Picture|Picture in picture)$"
-default_floating = true
-default_maximize = false
-default_position = { x = 20, y = 20, anchor = "bottom_right" }
-
-[[window_rule]]
 match.title = "^notificationtoasts_.+_desktop"
 default_position = { x = 0, y = 0, anchor = "bottom_right" }
 default_focused = false
 default_pinned = true
+title_bar = "off"
 
 [[window_rule]]
-match.layout = "stacking"
-title_bar = "on"
+match.title = "^(Picture-in-Picture|Picture in picture)$"
+default_floating = true
+default_maximize = false
+default_position = {x = 6, y = 6, anchor = "bottom_right"}
+title_bar = "off"
+default_pinned = true
+default_floating_size_px = {width = 480, height = 270}
+opacity = 1.0
+
+[[window_rule]]
+default_floating = true
+match = {app_id = "^org\\.gnome\\.Calculator$"}
+
+[[window_rule]]
+default_floating = true
+match = {app_id = "^org\\.gnome\\.Nautilus$",title = "^Open(.*)"}
+
+[[window_rule]]
+default_floating = true
+match = {app_id = "^org\\.gnome\\.NautilusPreviewer$"}
+
+[[window_rule]]
+default_floating = true
+match = {app_id = "^org\\.gnome\\.clocks$"}
+
+# GUI rule name: blender (app id) ^Preferences$ (title)
+[[window_rule]]
+default_floating = true
+match = {app_id = "^blender$",title = "^Preferences$"}
+
+# GUI rule name: staem (app id) ^Friends List$ (title)
+[[window_rule]]
+default_floating = true
+match = {app_id = "^steam$",title = "^Friends List$"}
+
+# GUI rule name: steam (app id) ^(.*)\s-\sChat$ (title)
+[[window_rule]]
+default_floating = true
+match = {app_id = "^steam$",title = "^(.*)\\s-\\sChat$"}
+
+# GUI rule name: steam (app id) ^Steam\sBig\sPicture\sMode$ (title)
+[[window_rule]]
+match = {app_id = "^steam$",title = "^Steam\\sBig\\sPicture\\sMode$"}
+default_fullscreen = true
+
+[[window_rule]]
+block_capture = true
+match = {app_id = "^org\\.keepassxc\\.KeePassXC$"}
+
+[[window_rule]]
+block_capture = true
+match = {app_id = "^org\\.gnome\\.World\\.Secrets$"}
+
+# GUI rule name: Seahorse (app id)
+[[window_rule]]
+block_capture = true
+match = {app_id = "^org\\.gnome\\.seahorse\\.Application$"}
 
 # --------------------------------------------------------------- layer rules
 [[layer_rule]]
 match.namespace = "^noctalia-(bar-[^\"]+|notification|dock|panel|attached-panel|osd|desktop-widget-[^\"]*)$"
-blur = true
 blur_ignore_alpha = 0.5
 blur_popups = true
-
-[[layer_rule]]
-match.namespace = "^noctalia-(notification|dock|panel|attached-panel|osd)$"
 blur_optimized = false
+blur = true
