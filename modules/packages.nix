@@ -28,7 +28,6 @@ in
     krita
     pavucontrol
     vesktop
-    inputs.luciole.packages.${pkgs.stdenv.hostPlatform.system}.default
 
     # Games
     (gamePkgs.osu-stable.override {
@@ -53,6 +52,11 @@ in
     snapshot
 
     # Dev
+    (python3.withPackages (
+      ps: with ps; [
+        tomlkit
+      ]
+    ))
     direnv
     gh
     nixd
@@ -89,6 +93,9 @@ in
   programs = {
     # Shell
     fish.enable = true;
+
+    # Noctalia
+    luciole.enable = true;
 
     # Games
     gamemode.enable = true;
