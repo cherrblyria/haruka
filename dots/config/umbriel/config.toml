@@ -21,13 +21,6 @@ min_workspaces = 3
 bit_depth = 10
 hdr = "on"
 
-[output.sunshine]
-workspaces = 1
-enabled = false
-
-[output.sunshine.layout]
-mode = "stacking"
-
 # --------------------------------------------------------------------- input
 [input.keyboard]
 layout = "us,th"

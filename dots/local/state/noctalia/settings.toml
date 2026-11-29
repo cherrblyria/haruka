@@ -290,11 +290,11 @@ widget_order = [
     [lockscreen_widgets.widget."lockscreen-login-box@sunshine"]
     box_height = 196.0
     box_width = 720.0
-    cx = 600.0
-    cy = 403.5
+    cx = 1200.0
+    cy = 807.0
     output = "sunshine"
-    placement_height = 540.0
-    placement_width = 1200.0
+    placement_height = 1080.0
+    placement_width = 2400.0
     rotation = 0.0
     type = "login_box"
 
@@ -1182,16 +1182,16 @@ transition_on_startup = true
     recursive = true
 
     [wallpaper.default]
-    path = "/home/cherr/Wallpapers/Project Sekai/Shinonome Ena/あの頃言えなかったこと_after_training.webp"
+    path = "/home/cherr/Wallpapers/Project Sekai/Kiritani Haruka/心に近づいて、一緒に_after_training.webp"
 
     [wallpaper.last]
-    path = "/home/cherr/Wallpapers/Project Sekai/Shinonome Ena/あの頃言えなかったこと_after_training.webp"
+    path = "/home/cherr/Wallpapers/Project Sekai/Kiritani Haruka/心に近づいて、一緒に_after_training.webp"
 
     [wallpaper.monitors.eDP-1]
-    path = "/home/cherr/Wallpapers/Project Sekai/Shinonome Ena/あの頃言えなかったこと_after_training.webp"
+    path = "/home/cherr/Wallpapers/Project Sekai/Kiritani Haruka/心に近づいて、一緒に_after_training.webp"
 
     [wallpaper.monitors.sunshine]
-    path = "/home/cherr/Wallpapers/Project Sekai/Mochizuki Honami/仲間を想うということ_after_training.webp"
+    path = "/home/cherr/Wallpapers/Project Sekai/Akiyama Mizuki/当たり前になった打ち上げ_after_training.webp"
 
 [widget.Anchored_Separator]
 anchor = true
