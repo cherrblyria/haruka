@@ -1,6 +1,5 @@
 scratchpad = []
 input.device = []
-input.mod_right_double_click = "maximize"
 
 # ------------------------------------------------------------------ includes
 [include.optional]
@@ -17,17 +16,15 @@ xwayland_primary_output = "Chimei Innolux Corporation 0x14D1 Unknown"
 # ------------------------------------------------------------------- outputs
 [output."Chimei Innolux Corporation 0x14D1 Unknown"]
 focus_at_startup = true
-min_workspaces = 3
 bit_depth = 10
-hdr = "on"
+workspaces = ["一","二","三","四","五","六"]
+cyclic_workspaces = true
 
 # --------------------------------------------------------------------- input
 [input.keyboard]
 layout = "us,th"
-repeat_rate = 25
 repeat_delay = 400
 numlock_toggle = true
-track_layout = "global"
 
 [input.touchpad]
 natural_scroll = true
@@ -57,12 +54,8 @@ workspace_background = "#00000000"
 
 # ---------------------------------------------------------------- appearance
 [appearance]
-prefer_no_csd = true
 border_width = 0
-outer_border_width = 0
 corner_radius = 20
-drag_opacity = 0.75
-opaque_fullscreen = true
 
 [appearance.blur]
 
@@ -89,9 +82,7 @@ max_tabs = 6
 # -------------------------------------------------------------------- layout
 [layout]
 gap = 6
-mode = "scrolling"
 extent_presets = [0.5, 0.75, 0.93, 1.00]
-client_maximize = "column"
 
 [layout.dwindle]
 preserve_split = false
@@ -100,16 +91,13 @@ new_toward_cursor = true
 [layout.stacking]
 
 [layout.master]
-position = "left"
 default_width_fraction = 0.60
-new_becomes_master = false
 
 [layout.scrolling]
 default_extent_fraction = 0.75
 center_on_overview_select = true
 
 [layout.tabs]
-default_display = "normal"
 middle_click_closes = true
 
 # ---------------------------------------------------------------- workspaces
@@ -121,6 +109,8 @@ empty_above = false
 [overview]
 background_blur = false
 workspace_wallpaper = false
+zoom = 0.3
+shortcut_keys = "sdfjkl"
 
 # ----------------------------------------------------------------- animation
 [animation]
@@ -159,6 +149,9 @@ blur = false
 dim = 0.5
 
 [animation.windows_drag]
+stiffness = 1000.0
+damping = 100.0
+settle_after_pause_s = 0.2
 
 [animation.springs]
 
@@ -330,7 +323,7 @@ match = {is_floating = false}
 # GUI rule name: stacking
 [[window_rule]]
 match.layout = "stacking"
-title_bar = "on"
+title_bar = "negotiated"
 
 [[window_rule]]
 match.app_id = "^dev.noctalia.UmbrielSharePicker$"
@@ -402,6 +395,11 @@ match = {app_id = "^org\\.gnome\\.World\\.Secrets$"}
 [[window_rule]]
 block_capture = true
 match = {app_id = "^org\\.gnome\\.seahorse\\.Application$"}
+
+# GUI rule name: Bitwarden
+[[window_rule]]
+default_floating = true
+match = {app_id = "^brave-nngceckbapebfimnlniiiahkandclblb-Default$"}
 
 # --------------------------------------------------------------- layer rules
 [[layer_rule]]

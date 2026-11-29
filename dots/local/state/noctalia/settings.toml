@@ -16,8 +16,8 @@ order = [ "Main", "Windows-11" ]
     background_opacity = 0.89999997988343239
     capsule_border = "outline_variant"
     capsule_opacity = 0.24999999441206455
-    center = [ "bar", "clock", "Anchored_Separator", "date", "notifications" ]
-    end = [ "group:g2", "privacy", "lock_keys", "recorder", "group:g4", "battery" ]
+    center = [ "bar", "taskbar", "notifications" ]
+    end = [ "group:g2", "privacy", "lock_keys", "recorder", "group:g4", "group:g3", "battery" ]
     font_weight = 400
     layer = "auto"
     margin_ends = 0
@@ -73,6 +73,18 @@ order = [ "Main", "Windows-11" ]
         fill = "surface_container"
         id = "g2"
         members = [ "audio_visualizer", "Idling" ]
+        opacity = 0.0
+        padding = 0.0
+
+        [[bar.Main.capsule_group]]
+        accordion = false
+        accordion_direction = "end"
+        border = ""
+        border_width = 0.0
+        enabled = true
+        fill = "surface_container"
+        id = "g3"
+        members = [ "clock", "Separator", "date" ]
         opacity = 0.0
         padding = 0.0
 
@@ -1058,6 +1070,7 @@ clipboard_history_max_entries = 500
 corner_radius_scale = 2.0
 date_format = "%A, %d %B %Y"
 font_family = "Inter"
+panel_anchor_bar = "Main"
 password_style = "random"
 polkit_agent = true
 screen_time_enabled = true
@@ -1182,23 +1195,16 @@ transition_on_startup = true
     recursive = true
 
     [wallpaper.default]
-    path = "/home/cherr/Wallpapers/Project Sekai/Kiritani Haruka/心に近づいて、一緒に_after_training.webp"
+    path = "/home/cherr/Wallpapers/Project Sekai/Meiko/春メニューの試食_after_training.webp"
 
     [wallpaper.last]
-    path = "/home/cherr/Wallpapers/Project Sekai/Kiritani Haruka/心に近づいて、一緒に_after_training.webp"
+    path = "/home/cherr/Wallpapers/Project Sekai/Meiko/春メニューの試食_after_training.webp"
 
     [wallpaper.monitors.eDP-1]
-    path = "/home/cherr/Wallpapers/Project Sekai/Kiritani Haruka/心に近づいて、一緒に_after_training.webp"
+    path = "/home/cherr/Wallpapers/Project Sekai/Meiko/春メニューの試食_after_training.webp"
 
     [wallpaper.monitors.sunshine]
     path = "/home/cherr/Wallpapers/Project Sekai/Akiyama Mizuki/当たり前になった打ち上げ_after_training.webp"
-
-[widget.Anchored_Separator]
-anchor = true
-color = "outline_variant"
-interactive = false
-text = "|"
-type = "text"
 
 [widget.Icon_Workspace]
 color = "primary"
@@ -1258,17 +1264,16 @@ width = 112
     scroll_up = "media next"
 
 [widget.bar]
+capsule_border = "surface_container_high"
 color = "outline_variant"
 icon_color = "outline_variant"
 type = "noctalia/umbriel-companion:bar"
 
 [widget.battery]
-color = "on_surface"
 device = "/org/freedesktop/UPower/devices/battery_BAT0"
 display_mode = "graphic"
 font_family = "CaskaydiaCove NF Light"
 hide_when_full = true
-scale = 0.85000000000000009
 
 [widget.brightness]
 show_label = false
@@ -1357,12 +1362,18 @@ show_value = false
 stat = "gpu_usage"
 
 [widget.taskbar]
-icon_scale = 1.6500000000000001
+font_family = "Noto Sans Mono CJK JP"
+font_scale = 1.6099999999999999
+group_by_workspace = true
+group_single_icon_per_app = true
+icon_scale = 1.1000000000000001
 inactive_opacity = 0.5
-only_active_workspace = true
+minimal = true
 pinned = [ "brave-origin", "dev.noctalia.luciole", "code", "spotify", "vesktop" ]
 pinned_opacity = 0.29999999999999999
-scale = 1.95
+workspace_group_active_border_color = "outline_variant"
+workspace_group_inactive_border_color = "surface_container_high"
+workspace_label_placement = "inside"
 
 [widget.theme_mode]
 color = "on_surface"
