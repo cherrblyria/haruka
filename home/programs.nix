@@ -100,7 +100,10 @@
     obsidian = {
       enable = true;
       cli.enable = true;
-      package = pkgs.obsidian.override { commandLineArgs = "--password-store=gnome-libsecret"; };
+      package = pkgs.obsidian.override {
+        electron = pkgs.electron_43;
+        commandLineArgs = "--password-store=gnome-libsecret";
+      };
     };
     vscode = {
       enable = true;
