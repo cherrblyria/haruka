@@ -105,10 +105,6 @@
         commandLineArgs = "--password-store=gnome-libsecret";
       };
     };
-    vscode = {
-      enable = true;
-      mutableExtensionsDir = true;
-    };
     zed-editor = {
       enable = true;
       defaultEditor = true;

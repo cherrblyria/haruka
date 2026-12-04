@@ -189,7 +189,7 @@ launcher_custom_image = "/home/cherr/haruka/assets/images/nix.png"
 launcher_custom_image_colorize = true
 launcher_position = "start"
 margin_edge = 6
-pinned = [ "dev.noctalia.luciole", "brave-origin", "code", "spotify", "vesktop" ]
+pinned = [ "dev.noctalia.luciole", "brave-origin", "dev.zed.Zed", "spotify", "vesktop" ]
 radius = 20
 reserve_space = false
 show_dots = true
@@ -999,11 +999,6 @@ position = "bottom_center"
 position_vertical = "center_right"
 scale = 0.85000000521540642
 
-[plugin_settings."3dprogramin/vscode"]
-clone_dir = "/home/cherr/Projects/Coding"
-editor = "code"
-recent_count = 7
-
 [plugin_settings."aristides/udiskie"]
 auto_open_filemanager = true
 manager_placement = "attached"
@@ -1050,7 +1045,6 @@ enabled = [
     "noctalia/world_clock",
     "aristides/udiskie",
     "nightwatch75/file-search",
-    "3dprogramin/vscode",
     "noctalia/umbriel-companion",
     "0rz0rz0rz/umbriel-settings"
 ]
@@ -1372,7 +1366,7 @@ group_single_icon_per_app = true
 icon_scale = 1.1000000000000001
 inactive_opacity = 0.5
 minimal = true
-pinned = [ "brave-origin", "dev.noctalia.luciole", "code", "spotify", "vesktop" ]
+pinned = [ "brave-origin", "dev.noctalia.luciole", "dev.zed.Zed", "spotify", "vesktop" ]
 pinned_opacity = 0.29999999999999999
 workspace_group_active_border_color = "outline_variant"
 workspace_group_capsule = false

@@ -1,0 +1,142 @@
+{
+  "disable_ai": true,
+  "active_pane_modifiers": {
+    "border_size": 0,
+    "inactive_opacity": 1
+  },
+  "agent_ui_font_family": "Inter",
+  "base_keymap": "Zed",
+  "buffer_font_fallbacks": [
+    "Noto Sans Mono CJK JP",
+    "Noto Sans Mono CJK KR",
+    "Noto Sans Mono CJK HK",
+    "Noto Sans Mono CJK SC",
+    "Noto Sans Mono CJK TC",
+    "Noto Sans Thai Looped",
+    ".ZedMono",
+    ".SystemUIFont"
+  ],
+  "buffer_font_family": "CaskaydiaCove Nerd Font",
+  "buffer_font_size": 15,
+  "cli_default_open_behavior": "existing_window",
+  "collaboration_panel": {
+    "dock": "right"
+  },
+  "confirm_quit": true,
+  "cursor_animation": {
+    "enabled": false
+  },
+  "cursor_blink": true,
+  "cursor_shape": "bar",
+  "format_on_save": "on",
+  "formatter": "auto",
+  "languages": {
+    "TOML": {
+      "formatter": "language_server"
+    }
+  },
+  "git": {
+    "auto_fetch": {
+      "enabled": true
+    },
+    "inline_blame": {
+      "enabled": false
+    }
+  },
+  "git_panel": {
+    "dock": "right"
+  },
+  "gutter": {
+    "line_numbers": true
+  },
+  "icon_theme": "Material Icon Theme",
+  "markdown_preview": {
+    "code_font_family": "CaskaydiaCove Nerd Font",
+    "font_family": "Inter"
+  },
+  "minimap": {
+    "show": "never"
+  },
+  "mouse_wheel_zoom": true,
+  "on_new_window": "empty_tab",
+  "outline_panel": {
+    "dock": "right"
+  },
+  "project_panel": {
+    "dock": "right",
+    "git_status_indicator": true
+  },
+  "proxy": "",
+  "reveal_if_open": true,
+  "show_whitespaces": "selection",
+  "sticky_scroll": {
+    "enabled": false
+  },
+  "tab_size": 2,
+  "tabs": {
+    "git_status": true
+  },
+  "telemetry": {
+    "anthropic_retention": false,
+    "diagnostics": false,
+    "metrics": false
+  },
+  "terminal": {
+    "blinking": "on",
+    "font_fallbacks": [
+      "Noto Sans Mono CJK JP",
+      "Noto Sans Mono CJK KR",
+      "Noto Sans Mono CJK HK",
+      "Noto Sans Mono CJK SC",
+      "Noto Sans Mono CJK TC",
+      "Noto Sans Thai Looped",
+      ".ZedMono",
+      ".SystemUIFont"
+    ],
+    "font_family": "CaskaydiaCove Nerd Font",
+    "font_size": 15,
+    "font_weight": 400,
+    "line_height": {
+      "custom": 1
+    }
+  },
+  "theme": {
+    "dark": "Tokyo Night",
+    "light": "Tokyo Night Light",
+    "mode": "system"
+  },
+  "title_bar": {
+    "button_layout": "platform_default",
+    "open_menus_on_hover": true,
+    "show": "always",
+    "show_branch_status_icon": true,
+    "show_menus": false,
+    "show_user_menu": true,
+    "show_user_picture": true
+  },
+  "ui_font_fallbacks": [
+    "Noto Sans Mono CJK JP",
+    "Noto Sans Mono CJK KR",
+    "Noto Sans Mono CJK HK",
+    "Noto Sans Mono CJK SC",
+    "Noto Sans Mono CJK TC",
+    "Noto Sans Thai Looped",
+    ".ZedMono",
+    ".SystemUIFont"
+  ],
+  "ui_font_family": "Inter",
+  "ui_font_size": 16,
+  "use_system_path_prompts": false,
+  "use_system_prompts": false,
+  "use_system_window_tabs": false,
+  "vim": {
+    "toggle_relative_line_numbers": true,
+    "use_smartcase_find": true
+  },
+  "vim_mode": true,
+  "when_closing_with_no_tabs": "keep_window_open",
+  "which_key": {
+    "enabled": true
+  },
+  "window_decorations": "server"
+}

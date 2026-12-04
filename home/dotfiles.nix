@@ -22,6 +22,9 @@
     # Umbriel
     "umbriel/config.toml".source = mkSymlink "config/umbriel/config.toml";
 
+    # Zed
+    "zed/settings.json".source = mkSymlink "config/zed/settings.json";
+
     # Xdg
     "mimeapps.list".source = mkSymlink "config/mimeapps.list";
   };

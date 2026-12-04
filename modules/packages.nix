@@ -59,6 +59,7 @@ in
     ))
     direnv
     gh
+    nil
     nixd
     nixfmt
     uv
