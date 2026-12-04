@@ -12,6 +12,7 @@ in
   environment.systemPackages = with pkgs; [
     # CLI/TUI
     fd
+    jq
     eza
     fzf
     ncdu

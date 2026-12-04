@@ -189,7 +189,7 @@ launcher_custom_image = "/home/cherr/haruka/assets/images/nix.png"
 launcher_custom_image_colorize = true
 launcher_position = "start"
 margin_edge = 6
-pinned = [ "dev.noctalia.luciole", "brave-origin", "dev.zed.Zed", "spotify", "vesktop" ]
+pinned = [ "dev.noctalia.luciole", "brave-origin", "kitty", "dev.zed.Zed", "md.obsidian.Obsidian", "spotify", "vesktop" ]
 radius = 20
 reserve_space = false
 show_dots = true
@@ -1192,13 +1192,13 @@ transition_on_startup = true
     recursive = true
 
     [wallpaper.default]
-    path = "/home/cherr/Wallpapers/Project Sekai/Tenma Saki/気分はお忍びアイドル？_normal.webp"
+    path = "/home/cherr/Wallpapers/Project Sekai/Kamishiro Rui/投げかける言葉は_after_training.webp"
 
     [wallpaper.last]
-    path = "/home/cherr/Wallpapers/Project Sekai/Tenma Saki/気分はお忍びアイドル？_normal.webp"
+    path = "/home/cherr/Wallpapers/Project Sekai/Kamishiro Rui/投げかける言葉は_after_training.webp"
 
     [wallpaper.monitors.eDP-1]
-    path = "/home/cherr/Wallpapers/Project Sekai/Tenma Saki/気分はお忍びアイドル？_normal.webp"
+    path = "/home/cherr/Wallpapers/Project Sekai/Kamishiro Rui/投げかける言葉は_after_training.webp"
 
 [widget.Icon_Workspace]
 color = "primary"
