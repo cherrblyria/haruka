@@ -17,7 +17,7 @@ xwayland_primary_output = "Chimei Innolux Corporation 0x14D1 Unknown"
 [output."Chimei Innolux Corporation 0x14D1 Unknown"]
 focus_at_startup = true
 bit_depth = 10
-workspaces = ["一","二","三","四","五","六"]
+workspaces = ["一", "二", "三", "四", "五", "六"]
 cyclic_workspaces = true
 
 # --------------------------------------------------------------------- input
@@ -156,8 +156,8 @@ settle_after_pause_s = 0.2
 [animation.springs]
 
 [animation.beziers]
-easeOutQuart = [0.17,0.84,0.44,1]
-easeOutExpo = [0.19,1,0.22,1]
+easeOutQuart = [0.17, 0.84, 0.44, 1]
+easeOutExpo = [0.19, 1, 0.22, 1]
 
 # ------------------------------------------------------------------- effects
 [effects]
@@ -178,12 +178,12 @@ action = "workspace-toggle-show-desktop"
 
 # ------------------------------------------------------------------ keybinds
 [keybinds]
-"Alt+Print" = {action = "spawn noctalia msg screenshot-annotate", repeat = false}
+"Alt+Print" = { action = "spawn noctalia msg screenshot-annotate", repeat = false }
 "Alt+Shift+Tab" = "spawn noctalia msg window-switcher hold reverse"
-"Alt+Space" = {action = "keyboard-layout-next", allow_when_locked=true}
+"Alt+Space" = { action = "keyboard-layout-next", allow_when_locked = true }
 "Alt+Tab" = "spawn noctalia msg window-switcher hold"
 "Ctrl+Alt+Delete" = "spawn noctalia msg panel-toggle session"
-"Ctrl+Print" = {action = "spawn noctalia msg plugin noctalia/screen_recorder:service all toggle", allow_when_locked = true, repeat = false}
+"Ctrl+Print" = { action = "spawn noctalia msg plugin noctalia/screen_recorder:service all toggle", allow_when_locked = true, repeat = false }
 "Ctrl+Shift+Escape" = "spawn noctalia msg panel-toggle control-center system"
 "Mod" = "spawn noctalia msg panel-toggle launcher"
 "Mod+1" = "workspace-switch 1"
@@ -222,28 +222,28 @@ action = "workspace-toggle-show-desktop"
 "Mod+Ctrl+Period" = "window-consume-from-right"
 "Mod+Ctrl+R" = "window-cycle-secondary-extent"
 "Mod+Ctrl+Right" = "column-move-right"
-"Mod+Ctrl+Shift+WheelDown" = {action = "column-move-right", cooldown_ms = 150}
-"Mod+Ctrl+Shift+WheelUp" = {action = "column-move-left", cooldown_ms = 150}
+"Mod+Ctrl+Shift+WheelDown" = { action = "column-move-right", cooldown_ms = 150 }
+"Mod+Ctrl+Shift+WheelUp" = { action = "column-move-left", cooldown_ms = 150 }
 "Mod+Ctrl+Up" = "window-move-up"
-"Mod+Ctrl+WheelDown" = {action = "column-move-to-workspace-next", cooldown_ms = 150}
-"Mod+Ctrl+WheelUp" = {action = "column-move-to-workspace-previous", cooldown_ms = 150}
+"Mod+Ctrl+WheelDown" = { action = "column-move-to-workspace-next", cooldown_ms = 150 }
+"Mod+Ctrl+WheelUp" = { action = "column-move-to-workspace-previous", cooldown_ms = 150 }
 "Mod+Ctrl+Z" = "spawn noctalia msg lockscreen-widgets-toggle-edit"
 "Mod+D" = "spawn noctalia msg panel-toggle control-center home"
 "Mod+Down" = "window-focus-or-workspace-down"
 "Mod+E" = { action = "spawn luciole", repeat = false }
 "Mod+End" = "column-focus-last"
 "Mod+Equal" = "window-modify-primary-extent +0.05"
-"Mod+Escape" = {action = "shortcuts-inhibit-toggle", allow_when_inhibited = true, repeat = false}
+"Mod+Escape" = { action = "shortcuts-inhibit-toggle", allow_when_inhibited = true, repeat = false }
 "Mod+F" = { action = "window-toggle-maximize", repeat = false }
 "Mod+F1" = "window-focus-next"
 "Mod+H" = "window-focus-left"
 "Mod+Home" = "column-focus-first"
-"Mod+I" = {action = "spawn noctalia msg caffeine-toggle", allow_when_locked = true}
+"Mod+I" = { action = "spawn noctalia msg caffeine-toggle", allow_when_locked = true }
 "Mod+J" = "window-focus-or-workspace-down"
 "Mod+K" = "window-focus-or-workspace-up"
 "Mod+L" = "window-focus-right"
 "Mod+Left" = "window-focus-left"
-"Mod+M" = {action = "window-minimize", repeat = false}
+"Mod+M" = { action = "window-minimize", repeat = false }
 "Mod+Minus" = "window-modify-primary-extent -0.05"
 "Mod+MouseMiddle" = "layout-scroll-drag"
 "Mod+N" = "spawn noctalia msg panel-toggle control-center notifications"
@@ -266,11 +266,11 @@ action = "workspace-toggle-show-desktop"
 "Mod+Shift+Minus" = "window-modify-secondary-extent -0.05"
 "Mod+Shift+N" = { action = "spawn noctalia msg notification-dnd-toggle", allow_when_locked = true }
 "Mod+Shift+P" = { action = "dpms-off", repeat = false, allow_when_locked = true }
-"Mod+Shift+Slash" = {action = "spawn noctalia msg panel-toggle 0rz0rz0rz/umbriel-settings:main", repeat = false}
+"Mod+Shift+Slash" = { action = "spawn noctalia msg panel-toggle 0rz0rz0rz/umbriel-settings:main", repeat = false }
 "Mod+Shift+T" = { action = "window-focus-switch-floating", repeat = false }
 "Mod+Shift+W" = "spawn noctalia msg panel-toggle wallpaper"
-"Mod+Shift+WheelDown" = {action = "window-focus-right", cooldown_ms = 150}
-"Mod+Shift+WheelUp" = {action = "window-focus-left", cooldown_ms = 150}
+"Mod+Shift+WheelDown" = { action = "window-focus-right", cooldown_ms = 150 }
+"Mod+Shift+WheelUp" = { action = "window-focus-left", cooldown_ms = 150 }
 "Mod+Shift+Z" = "spawn noctalia msg desktop-widgets-toggle-edit"
 "Mod+Slash" = "cheatsheet-toggle"
 "Mod+Space" = "spawn noctalia msg panel-toggle launcher"
@@ -278,11 +278,11 @@ action = "workspace-toggle-show-desktop"
 "Mod+Up" = "window-focus-or-workspace-up"
 "Mod+V" = "spawn noctalia msg panel-toggle clipboard"
 "Mod+W" = { action = "overview-toggle", repeat = false }
-"Mod+WheelDown" = {action = "workspace-next", cooldown_ms = 150}
-"Mod+WheelUp" = {action = "workspace-previous", cooldown_ms = 150}
+"Mod+WheelDown" = { action = "workspace-next", cooldown_ms = 150 }
+"Mod+WheelUp" = { action = "workspace-previous", cooldown_ms = 150 }
 "Mod+Z" = "spawn noctalia msg desktop-widgets-toggle"
-"Print" = {action = "spawn noctalia msg screenshot-fullscreen", allow_when_locked = true, repeat = false}
-"Shift+Print" = {action = "spawn noctalia msg screenshot-region", repeat = false}
+"Print" = { action = "spawn noctalia msg screenshot-fullscreen", allow_when_locked = true, repeat = false }
+"Shift+Print" = { action = "spawn noctalia msg screenshot-region", repeat = false }
 "Shift+XF86AudioLowerVolume" = { action = "spawn noctalia msg volume-down 1", allow_when_locked = true }
 "Shift+XF86AudioRaiseVolume" = { action = "spawn noctalia msg volume-up 1", allow_when_locked = true }
 "Shift+XF86MonBrightnessDown" = { action = "spawn noctalia msg brightness-down 1", allow_when_locked = true }
@@ -300,18 +300,18 @@ action = "workspace-toggle-show-desktop"
 "XF86Search" = "spawn noctalia msg panel-toggle launcher"
 "Mod+BracketLeft" = "layout-master-count-decrease"
 "Mod+BracketRight" = "layout-master-count-increase"
-"Mod+Alt+1" = {action = "workspace-set-layout scrolling", repeat = false}
-"Mod+Alt+2" = {action = "workspace-set-layout dwindle", repeat = false}
-"Mod+Alt+3" = {action = "workspace-set-layout master", repeat = false}
-"Mod+Alt+4" = {action = "workspace-set-layout stacking", repeat = false}
-"Mod+Ctrl+Q" = {action = "window-kill", repeat = false}
+"Mod+Alt+1" = { action = "workspace-set-layout scrolling", repeat = false }
+"Mod+Alt+2" = { action = "workspace-set-layout dwindle", repeat = false }
+"Mod+Alt+3" = { action = "workspace-set-layout master", repeat = false }
+"Mod+Alt+4" = { action = "workspace-set-layout stacking", repeat = false }
+"Mod+Ctrl+Q" = { action = "window-kill", repeat = false }
 "Mod+X" = "scratchpad-toggle"
-"Mod+Shift+X" = {action = "window-toggle-scratchpad", repeat = false}
+"Mod+Shift+X" = { action = "window-toggle-scratchpad", repeat = false }
 "Mod+Tab" = "workspace-next"
 "Mod+Shift+Tab" = "workspace-previous"
-"Mod+Super+S" = {action = "spawn noctalia msg panel-toggle noctalia/umbriel-companion:panel", repeat = false}
-"Mod+Shift+S" = {action = "spawn noctalia msg panel-toggle noctalia/umbriel-companion:panel", repeat = false}
-"Mod+Shift+C" = {action = "spawn noctalia msg color-pick", repeat = false}
+"Mod+Super+S" = { action = "spawn noctalia msg panel-toggle noctalia/umbriel-companion:panel", repeat = false }
+"Mod+Shift+S" = { action = "spawn noctalia msg panel-toggle noctalia/umbriel-companion:panel", repeat = false }
+"Mod+Shift+C" = { action = "spawn noctalia msg color-pick", repeat = false }
 
 # -------------------------------------------------------------- window rules
 [[window_rule]]
@@ -319,7 +319,7 @@ blur = true
 
 [[window_rule]]
 shadow = false
-match = {is_floating = false}
+match = { is_floating = false }
 
 # GUI rule name: stacking
 [[window_rule]]
@@ -342,65 +342,65 @@ title_bar = "off"
 match.title = "^(Picture-in-Picture|Picture in picture)$"
 default_floating = true
 default_maximize = false
-default_position = {x = 6, y = 6, anchor = "bottom_right"}
+default_position = { x = 6, y = 6, anchor = "bottom_right" }
 title_bar = "off"
 default_pinned = true
-default_floating_size_px = {width = 480, height = 270}
+default_floating_size_px = { width = 480, height = 270 }
 opacity = 1.0
 
 [[window_rule]]
 default_floating = true
-match = {app_id = "^org\\.gnome\\.Calculator$"}
+match = { app_id = "^org\\.gnome\\.Calculator$" }
 
 [[window_rule]]
 default_floating = true
-match = {app_id = "^org\\.gnome\\.Nautilus$",title = "^Open(.*)"}
+match = { app_id = "^org\\.gnome\\.Nautilus$", title = "^Open(.*)" }
 
 [[window_rule]]
 default_floating = true
-match = {app_id = "^org\\.gnome\\.NautilusPreviewer$"}
+match = { app_id = "^org\\.gnome\\.NautilusPreviewer$" }
 
 [[window_rule]]
 default_floating = true
-match = {app_id = "^org\\.gnome\\.clocks$"}
+match = { app_id = "^org\\.gnome\\.clocks$" }
 
 # GUI rule name: blender (app id) ^Preferences$ (title)
 [[window_rule]]
 default_floating = true
-match = {app_id = "^blender$",title = "^Preferences$"}
+match = { app_id = "^blender$", title = "^Preferences$" }
 
 # GUI rule name: staem (app id) ^Friends List$ (title)
 [[window_rule]]
 default_floating = true
-match = {app_id = "^steam$",title = "^Friends List$"}
+match = { app_id = "^steam$", title = "^Friends List$" }
 
 # GUI rule name: steam (app id) ^(.*)\s-\sChat$ (title)
 [[window_rule]]
 default_floating = true
-match = {app_id = "^steam$",title = "^(.*)\\s-\\sChat$"}
+match = { app_id = "^steam$", title = "^(.*)\\s-\\sChat$" }
 
 # GUI rule name: steam (app id) ^Steam\sBig\sPicture\sMode$ (title)
 [[window_rule]]
-match = {app_id = "^steam$",title = "^Steam\\sBig\\sPicture\\sMode$"}
+match = { app_id = "^steam$", title = "^Steam\\sBig\\sPicture\\sMode$" }
 default_fullscreen = true
 
 [[window_rule]]
 block_capture = true
-match = {app_id = "^org\\.keepassxc\\.KeePassXC$"}
+match = { app_id = "^org\\.keepassxc\\.KeePassXC$" }
 
 [[window_rule]]
 block_capture = true
-match = {app_id = "^org\\.gnome\\.World\\.Secrets$"}
+match = { app_id = "^org\\.gnome\\.World\\.Secrets$" }
 
 # GUI rule name: Seahorse (app id)
 [[window_rule]]
 block_capture = true
-match = {app_id = "^org\\.gnome\\.seahorse\\.Application$"}
+match = { app_id = "^org\\.gnome\\.seahorse\\.Application$" }
 
 # GUI rule name: Bitwarden
 [[window_rule]]
 default_floating = true
-match = {app_id = "^brave-nngceckbapebfimnlniiiahkandclblb-Default$"}
+match = { app_id = "^brave-nngceckbapebfimnlniiiahkandclblb-Default$" }
 
 # --------------------------------------------------------------- layer rules
 [[layer_rule]]

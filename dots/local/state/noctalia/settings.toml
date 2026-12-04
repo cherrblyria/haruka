@@ -1192,13 +1192,13 @@ transition_on_startup = true
     recursive = true
 
     [wallpaper.default]
-    path = "/home/cherr/Wallpapers/Project Sekai/Hoshino Ichika/掴めない『想い』_after_training.webp"
+    path = "/home/cherr/Wallpapers/Project Sekai/Akiyama Mizuki/ソリトゥスユートピア_after_training.webp"
 
     [wallpaper.last]
-    path = "/home/cherr/Wallpapers/Project Sekai/Hoshino Ichika/掴めない『想い』_after_training.webp"
+    path = "/home/cherr/Wallpapers/Project Sekai/Akiyama Mizuki/ソリトゥスユートピア_after_training.webp"
 
     [wallpaper.monitors.eDP-1]
-    path = "/home/cherr/Wallpapers/Project Sekai/Hoshino Ichika/掴めない『想い』_after_training.webp"
+    path = "/home/cherr/Wallpapers/Project Sekai/Akiyama Mizuki/ソリトゥスユートピア_after_training.webp"
 
     [wallpaper.monitors.sunshine]
     path = "/home/cherr/Wallpapers/Project Sekai/Akiyama Mizuki/当たり前になった打ち上げ_after_training.webp"
