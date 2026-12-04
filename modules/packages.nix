@@ -11,23 +11,21 @@ in
 {
   environment.systemPackages = with pkgs; [
     # CLI/TUI
-    eza
     fd
+    eza
     fzf
     ncdu
-    imagemagick
-    ripgrep
     wget
+    ripgrep
+    imagemagick
 
     # Desktop Apps
+    krita
     blender
+    czkawka
+    vesktop
     blockbench
     brave-origin
-    czkawka
-    engrampa
-    krita
-    pavucontrol
-    vesktop
 
     # Games
     (gamePkgs.osu-stable.override {
@@ -42,14 +40,15 @@ in
     inputs.freesmlauncher.packages.${pkgs.stdenv.hostPlatform.system}.default
 
     # Gnome-ish
-    decibels
-    gnome-calculator
-    gnome-clocks
-    gnome-text-editor
     loupe
     papers
+    decibels
     showtime
     snapshot
+    pavucontrol
+    gnome-clocks
+    gnome-calculator
+    gnome-text-editor
 
     # Dev
     (python3.withPackages (
@@ -57,12 +56,14 @@ in
         tomlkit
       ]
     ))
-    direnv
     gh
+    uv
+
+    # LSP
+    markdown-oxide
     nil
     nixd
     nixfmt
-    uv
 
     # Archive
     p7zip
@@ -71,32 +72,29 @@ in
 
     # GSteamer
     gst_all_1.gst-libav
+    gst_all_1.gstreamer
     gst_all_1.gst-plugins-bad
     gst_all_1.gst-plugins-base
     gst_all_1.gst-plugins-good
     gst_all_1.gst-plugins-ugly
-    gst_all_1.gstreamer
 
     # Drive
-    smartmontools
     udiskie
     udisks2
     util-linux
+    smartmontools
 
     # Media
-    ffmpeg
-    ffmpegthumbnailer
-    poppler
     resvg
+    ffmpeg
+    poppler
+    ffmpegthumbnailer
     webp-pixbuf-loader
   ];
 
   programs = {
-    # Shell
-    fish.enable = true;
-
-    # Noctalia
-    luciole.enable = true;
+    fish.enable = true; # Shell
+    luciole.enable = true; # File Manager
 
     # Games
     gamemode.enable = true;
@@ -115,22 +113,22 @@ in
       wayland = true;
       windowManagerPatch = true;
       enabledExtensions = with spicePkgs.extensions; [
-        adblockify
-        aiBandBlocker
-        autoSkipExplicit
-        copyToClipboard
-        hidePodcasts
         shuffle
+        adblockify
+        hidePodcasts
+        aiBandBlocker
+        copyToClipboard
+        autoSkipExplicit
       ];
       enabledCustomApps = with spicePkgs.apps; [
         lyricsPlus
         ncsVisualizer
       ];
       enabledSnippets = [
+        "pointer"
+        "prettyLyrics"
         "removeGradient"
         "modernScrollbar"
-        "prettyLyrics"
-        "pointer"
       ];
     };
 

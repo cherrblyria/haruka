@@ -4,6 +4,9 @@
   xsession.enable = true;
   programs.umbriel.enable = true;
 
+  # Keyring
+  services.gnome-keyring.enable = true;
+
   # Xdg
   xdg.portal = {
     enable = true;
@@ -27,7 +30,4 @@
       ];
     };
   };
-
-  # Keyring
-  services.gnome-keyring.enable = true;
 }

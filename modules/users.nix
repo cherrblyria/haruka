@@ -5,12 +5,12 @@
     isNormalUser = true;
     description = "cherr";
     extraGroups = [
-      "dialout"
       "input"
-      "networkmanager"
-      "uinput"
       "video"
       "wheel"
+      "uinput"
+      "dialout"
+      "networkmanager"
     ];
     initialPassword = "password";
   };

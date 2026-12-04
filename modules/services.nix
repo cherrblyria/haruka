@@ -8,12 +8,10 @@
     udev.packages = [
       (pkgs.writeTextFile {
         name = "gravastar-webhid-rules";
-
         text = ''
           KERNEL=="hidraw*", ATTRS{idVendor}=="3554", ATTRS{idProduct}=="fa09", TAG+="uaccess"
           KERNEL=="hidraw*", ATTRS{idVendor}=="258a", ATTRS{idProduct}=="010c", TAG+="uaccess"
         '';
-
         destination = "/etc/udev/rules.d/72-gravastar-webhid.rules";
       })
     ];

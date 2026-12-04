@@ -1,14 +1,13 @@
 { pkgs, ... }:
 {
-
   environment.systemPackages = with pkgs; [
-    mizuki-psekai-cursor # Cursor
     wl-clipboard # Clipboard
+    mizuki-psekai-cursor # Cursor
   ];
 
   programs = {
-    gpu-screen-recorder.enable = true; # Sreenrecorder
     umbriel.enable = true; # Window Manager
+    gpu-screen-recorder.enable = true; # Sreen Recorder
 
     # Noctalia
     noctalia = {

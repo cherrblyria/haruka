@@ -1,32 +1,19 @@
 { mkSymlink, ... }:
 {
   xdg.configFile = {
-    # Krita/OTD
-    "kritarc".source = mkSymlink "config/kritarc";
+    "kritarc".source = mkSymlink "config/kritarc"; # Krita
+    "btop/btop.conf".source = mkSymlink "config/btop/btop.conf"; # btop++
+    "mimeapps.list".source = mkSymlink "config/mimeapps.list"; # MimeApps
+    "starship.toml".source = mkSymlink "config/starship.toml"; # Starship
+    "zed/settings.json".source = mkSymlink "config/zed/settings.json"; # Zed
+    "umbriel/config.toml".source = mkSymlink "config/umbriel/config.toml"; # Umbriel
+    "fastfetch/config.jsonc".source = mkSymlink "config/fastfetch/config.jsonc"; # Fastfetch
     "OpenTabletDriver/settings.json".source = mkSymlink "config/OpenTabletDriver/settings.json";
-
-    # Fastfetch
-    "fastfetch/config.jsonc".source = mkSymlink "config/fastfetch/config.jsonc";
-
-    # Btop
-    "btop/btop.conf".source = mkSymlink "config/btop/btop.conf";
-
-    # Starship
-    "starship.toml".source = mkSymlink "config/starship.toml";
 
     # Yazi
     "yazi/yazi.toml".source = mkSymlink "config/yazi/yazi.toml";
-    "yazi/keymap.toml".source = mkSymlink "config/yazi/keymap.toml";
     "yazi/theme.toml".source = mkSymlink "config/yazi/theme.toml";
-
-    # Umbriel
-    "umbriel/config.toml".source = mkSymlink "config/umbriel/config.toml";
-
-    # Zed
-    "zed/settings.json".source = mkSymlink "config/zed/settings.json";
-
-    # Xdg
-    "mimeapps.list".source = mkSymlink "config/mimeapps.list";
+    "yazi/keymap.toml".source = mkSymlink "config/yazi/keymap.toml";
   };
 
   xdg.stateFile = {

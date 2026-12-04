@@ -1,4 +1,5 @@
 {
+  "restore_on_startup": "launchpad",
   "disable_ai": true,
   "active_pane_modifiers": {
     "border_size": 0,

@@ -23,16 +23,13 @@
     };
 
     # Noctalia
-    noctalia.url = "github:noctalia-dev/noctalia/cachix";
     umbriel.url = "github:noctalia-dev/umbriel/cachix";
-    noctalia-greeter.url = "github:noctalia-dev/noctalia-greeter/cachix";
     luciole.url = "github:noctalia-dev/luciole/cachix";
+    noctalia.url = "github:noctalia-dev/noctalia/cachix";
+    noctalia-greeter.url = "github:noctalia-dev/noctalia-greeter/cachix";
 
-    # Secrets
-    sops-nix.url = "github:Mic92/sops-nix";
-
-    # Moosic
-    spicetify-nix.url = "github:Gerg-L/spicetify-nix";
+    sops-nix.url = "github:Mic92/sops-nix"; # Secrets
+    spicetify-nix.url = "github:Gerg-L/spicetify-nix"; # Moosic
 
     # Gaming
     nix-gaming.url = "github:fufexan/nix-gaming";
@@ -49,17 +46,17 @@
         modules = [
           inputs.home-manager.nixosModules.home-manager
 
-          inputs.noctalia.nixosModules.default
-          inputs.noctalia-greeter.nixosModules.default
           inputs.umbriel.nixosModules.default
           inputs.luciole.nixosModules.default
+          inputs.noctalia.nixosModules.default
+          inputs.noctalia-greeter.nixosModules.default
 
           inputs.sops-nix.nixosModules.sops
           inputs.spicetify-nix.nixosModules.spicetify
 
-          ./hardware-configuration.nix
           ./home
           ./modules
+          ./hardware-configuration.nix
         ];
       };
     };

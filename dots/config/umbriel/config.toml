@@ -50,7 +50,7 @@ hide_on_touch = true
 
 # -------------------------------------------------------------------- colors
 [colors.overview]
-workspace_background = "#00000000"
+workspace_background = "#00000044"
 
 # ---------------------------------------------------------------- appearance
 [appearance]
