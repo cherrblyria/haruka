@@ -109,6 +109,10 @@
       enable = true;
       mutableExtensionsDir = true;
     };
+    zed-editor = {
+      enable = true;
+      defaultEditor = true;
+    };
     kitty = {
       enable = true;
       font = {

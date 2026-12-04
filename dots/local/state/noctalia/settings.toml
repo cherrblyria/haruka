@@ -1184,7 +1184,7 @@ wallpaper_scheme = "m3-content"
 
     [theme.templates]
     builtin_ids = [ "btop", "cava", "gtk3", "gtk4", "kcolorscheme", "kitty", "luciole", "qt", "umbriel" ]
-    community_ids = [ "discord", "papirus-icons", "lazygit", "yazi" ]
+    community_ids = [ "discord", "zed", "papirus-icons", "lazygit", "yazi" ]
 
 [wallpaper]
 directory = "/home/cherr/Wallpapers/Project Sekai"
