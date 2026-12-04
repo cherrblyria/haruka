@@ -24,9 +24,9 @@
 
     # Noctalia
     umbriel.url = "github:noctalia-dev/umbriel/cachix";
-    luciole.url = "github:noctalia-dev/luciole/cachix";
+    luciole.url = "github:noctalia-dev/luciole/v1.0.0";
     noctalia.url = "github:noctalia-dev/noctalia/cachix";
-    noctalia-greeter.url = "github:noctalia-dev/noctalia-greeter/cachix";
+    noctalia-greeter.url = "github:noctalia-dev/noctalia-greeter/v1.7.2";
 
     sops-nix.url = "github:Mic92/sops-nix"; # Secrets
     spicetify-nix.url = "github:Gerg-L/spicetify-nix"; # Moosic

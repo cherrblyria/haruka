@@ -1192,16 +1192,13 @@ transition_on_startup = true
     recursive = true
 
     [wallpaper.default]
-    path = "/home/cherr/Wallpapers/Project Sekai/Momoi Airi/はじめての茶道_after_training.webp"
+    path = "/home/cherr/Wallpapers/Project Sekai/Tenma Saki/気分はお忍びアイドル？_normal.webp"
 
     [wallpaper.last]
-    path = "/home/cherr/Wallpapers/Project Sekai/Momoi Airi/はじめての茶道_after_training.webp"
+    path = "/home/cherr/Wallpapers/Project Sekai/Tenma Saki/気分はお忍びアイドル？_normal.webp"
 
     [wallpaper.monitors.eDP-1]
-    path = "/home/cherr/Wallpapers/Project Sekai/Momoi Airi/はじめての茶道_after_training.webp"
-
-    [wallpaper.monitors.sunshine]
-    path = "/home/cherr/Wallpapers/Project Sekai/Akiyama Mizuki/当たり前になった打ち上げ_after_training.webp"
+    path = "/home/cherr/Wallpapers/Project Sekai/Tenma Saki/気分はお忍びアイドル？_normal.webp"
 
 [widget.Icon_Workspace]
 color = "primary"
