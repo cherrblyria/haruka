@@ -179,13 +179,15 @@ widget_order = [ "desktop-widget-0000000000000006" ]
 [dock]
 active_monitor_only = true
 auto_hide = true
-auto_hide_reveal_delay_ms = 150
+auto_hide_reveal_delay_ms = 100
 background_opacity = 0.54999998770654202
 enabled = true
 icon_saturation = 0.47999998927116394
 inactive_opacity = 0.4999999888241291
 item_spacing = 13
+launcher_custom_image = "/home/cherr/haruka/assets/images/nix.png"
 launcher_custom_image_colorize = true
+launcher_position = "start"
 margin_edge = 6
 pinned = [ "dev.noctalia.luciole", "brave-origin", "code", "spotify", "vesktop" ]
 radius = 20
@@ -623,7 +625,7 @@ widget_order = [
     box_height = 64.0
     box_width = 72.0
     cx = 731.0
-    cy = 704.0
+    cy = 703.99993896484375
     output = "eDP-1"
     placement_height = 768.0
     placement_width = 1366.0
@@ -1070,6 +1072,7 @@ clipboard_history_max_entries = 500
 corner_radius_scale = 2.0
 date_format = "%A, %d %B %Y"
 font_family = "Inter"
+lang = "th"
 panel_anchor_bar = "Main"
 password_style = "random"
 polkit_agent = true
@@ -1195,13 +1198,13 @@ transition_on_startup = true
     recursive = true
 
     [wallpaper.default]
-    path = "/home/cherr/Wallpapers/Project Sekai/Akiyama Mizuki/小さなキミとのささやかな時間_normal.webp"
+    path = "/home/cherr/Wallpapers/Project Sekai/Hoshino Ichika/掴めない『想い』_after_training.webp"
 
     [wallpaper.last]
-    path = "/home/cherr/Wallpapers/Project Sekai/Akiyama Mizuki/小さなキミとのささやかな時間_normal.webp"
+    path = "/home/cherr/Wallpapers/Project Sekai/Hoshino Ichika/掴めない『想い』_after_training.webp"
 
     [wallpaper.monitors.eDP-1]
-    path = "/home/cherr/Wallpapers/Project Sekai/Akiyama Mizuki/小さなキミとのささやかな時間_normal.webp"
+    path = "/home/cherr/Wallpapers/Project Sekai/Hoshino Ichika/掴めない『想い』_after_training.webp"
 
     [wallpaper.monitors.sunshine]
     path = "/home/cherr/Wallpapers/Project Sekai/Akiyama Mizuki/当たり前になった打ち上げ_after_training.webp"
@@ -1372,6 +1375,7 @@ minimal = true
 pinned = [ "brave-origin", "dev.noctalia.luciole", "code", "spotify", "vesktop" ]
 pinned_opacity = 0.29999999999999999
 workspace_group_active_border_color = "outline_variant"
+workspace_group_capsule = false
 workspace_group_inactive_border_color = "surface_container_high"
 workspace_label_placement = "inside"
 

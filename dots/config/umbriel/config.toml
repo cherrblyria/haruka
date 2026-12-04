@@ -311,6 +311,7 @@ action = "workspace-toggle-show-desktop"
 "Mod+Shift+Tab" = "workspace-previous"
 "Mod+Super+S" = {action = "spawn noctalia msg panel-toggle noctalia/umbriel-companion:panel", repeat = false}
 "Mod+Shift+S" = {action = "spawn noctalia msg panel-toggle noctalia/umbriel-companion:panel", repeat = false}
+"Mod+Shift+C" = {action = "spawn noctalia msg color-pick", repeat = false}
 
 # -------------------------------------------------------------- window rules
 [[window_rule]]
