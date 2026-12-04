@@ -7,7 +7,7 @@ files = ["noctalia.toml"]
 
 # ------------------------------------------------------------------- session
 [general]
-autostart = ["noctalia"]
+autostart = ["NOCTALIA_APP_ASSETS_DIR=\"$HOME/Projects/Coding/noctalia/assets\" NOCTALIA_LIBRARY_ASSETS_DIR=\"$HOME/Projects/Coding/noctalia/lib/assets\" NOCTALIA_TRANSLATOR=1 noctalia"]
 xwayland_native_resolution = true
 mod_key = "Super"
 show_cheatsheet = false
