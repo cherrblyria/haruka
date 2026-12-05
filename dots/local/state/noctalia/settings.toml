@@ -1198,13 +1198,13 @@ transition_on_startup = true
     recursive = true
 
     [wallpaper.default]
-    path = "/home/cherr/Wallpapers/Project Sekai/Akiyama Mizuki/とびきりの笑顔を中継！_after_training.webp"
+    path = "/home/cherr/Wallpapers/Project Sekai/Yoisaki Kanade/音が腑に落ちる瞬間_after_training.webp"
 
     [wallpaper.last]
-    path = "/home/cherr/Wallpapers/Project Sekai/Akiyama Mizuki/とびきりの笑顔を中継！_after_training.webp"
+    path = "/home/cherr/Wallpapers/Project Sekai/Yoisaki Kanade/音が腑に落ちる瞬間_after_training.webp"
 
     [wallpaper.monitors.eDP-1]
-    path = "/home/cherr/Wallpapers/Project Sekai/Akiyama Mizuki/とびきりの笑顔を中継！_after_training.webp"
+    path = "/home/cherr/Wallpapers/Project Sekai/Yoisaki Kanade/音が腑に落ちる瞬間_after_training.webp"
 
 [widget.Icon_Workspace]
 color = "primary"

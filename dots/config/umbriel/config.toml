@@ -7,7 +7,9 @@ files = ["noctalia.toml"]
 
 # ------------------------------------------------------------------- session
 [general]
-autostart = ["NOCTALIA_APP_ASSETS_DIR=\"$HOME/Projects/Coding/noctalia/assets\" NOCTALIA_LIBRARY_ASSETS_DIR=\"$HOME/Projects/Coding/noctalia/lib/assets\" NOCTALIA_TRANSLATOR=1 noctalia"]
+autostart = [
+  "NOCTALIA_APP_ASSETS_DIR=\"$HOME/Projects/Coding/noctalia/assets\" NOCTALIA_LIBRARY_ASSETS_DIR=\"$HOME/Projects/Coding/noctalia/lib/assets\" NOCTALIA_TRANSLATOR=1 noctalia",
+]
 xwayland_native_resolution = true
 mod_key = "Super"
 show_cheatsheet = false
@@ -397,9 +399,10 @@ match = { app_id = "^org\\.gnome\\.World\\.Secrets$" }
 block_capture = true
 match = { app_id = "^org\\.gnome\\.seahorse\\.Application$" }
 
-# GUI rule name: Bitwarden
+# GUI rule name: Bitwarden (title)
 [[window_rule]]
 default_floating = true
+block_capture = true
 match = { app_id = "^brave-nngceckbapebfimnlniiiahkandclblb-Default$" }
 
 # --------------------------------------------------------------- layer rules
