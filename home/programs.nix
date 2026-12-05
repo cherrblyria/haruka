@@ -26,7 +26,6 @@
         key = "${config.home.homeDirectory}/.ssh/id_ed25519.pub";
         signByDefault = true;
         format = "ssh";
-        # Trust the same key locally; keep this in sync with ~/.ssh/id_ed25519.pub.
         allowedSigners = ''
           cherrblyria@gmail.com ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIBh6IyI7PjyYW9ykDc3MFVDmsKbeHagS2xR4HsAEgWG6 cherr@nixos
         '';
