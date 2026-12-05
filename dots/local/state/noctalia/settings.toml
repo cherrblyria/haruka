@@ -104,11 +104,17 @@ order = [ "Main", "Windows-11" ]
 [battery]
 warning_threshold = 30
 
+    [battery.device."/org/freedesktop/UPower/devices/keyboard_dev_F0_66_B3_6A_F0_0F"]
+    warning_threshold = 15
+
     [battery.device."/org/freedesktop/UPower/devices/mouse_dev_FF_35_05_27_06_D1"]
     warning_threshold = 10
 
     [battery.device."/org/freedesktop/UPower/devices/mouse_dev_FF_35_07_27_06_D1"]
     warning_threshold = 15
+
+    [battery.device."/org/freedesktop/UPower/devices/phone_dev_B4_6E_10_3F_77_C6"]
+    warning_threshold = 20
 
 [bluetooth]
 connection_notifications = true
@@ -1192,13 +1198,13 @@ transition_on_startup = true
     recursive = true
 
     [wallpaper.default]
-    path = "/home/cherr/Wallpapers/Project Sekai/Asahina Mafuyu/絶望の底のエルピス_normal.webp"
+    path = "/home/cherr/Wallpapers/Project Sekai/Akiyama Mizuki/とびきりの笑顔を中継！_after_training.webp"
 
     [wallpaper.last]
-    path = "/home/cherr/Wallpapers/Project Sekai/Asahina Mafuyu/絶望の底のエルピス_normal.webp"
+    path = "/home/cherr/Wallpapers/Project Sekai/Akiyama Mizuki/とびきりの笑顔を中継！_after_training.webp"
 
     [wallpaper.monitors.eDP-1]
-    path = "/home/cherr/Wallpapers/Project Sekai/Asahina Mafuyu/絶望の底のエルピス_normal.webp"
+    path = "/home/cherr/Wallpapers/Project Sekai/Akiyama Mizuki/とびきりの笑顔を中継！_after_training.webp"
 
 [widget.Icon_Workspace]
 color = "primary"
