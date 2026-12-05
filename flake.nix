@@ -23,16 +23,37 @@
     };
 
     # Noctalia
-    umbriel.url = "github:noctalia-dev/umbriel/cachix";
-    luciole.url = "github:noctalia-dev/luciole/v1.0.0";
-    noctalia.url = "github:noctalia-dev/noctalia/0d4a48d1bc9f95ae8d0e0947af2cd7cba083175d";
-    noctalia-greeter.url = "github:noctalia-dev/noctalia-greeter/v1.7.2";
+    umbriel = {
+      url = "github:noctalia-dev/umbriel/cachix";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+    luciole = {
+      url = "github:noctalia-dev/luciole/v1.0.0";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+    noctalia = {
+      url = "github:noctalia-dev/noctalia/0d4a48d1bc9f95ae8d0e0947af2cd7cba083175d";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+    noctalia-greeter = {
+      url = "github:noctalia-dev/noctalia-greeter/v1.7.2";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
 
-    sops-nix.url = "github:Mic92/sops-nix"; # Secrets
-    spicetify-nix.url = "github:Gerg-L/spicetify-nix"; # Moosic
+    sops-nix = {
+      url = "github:Mic92/sops-nix"; # Secrets
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+    spicetify-nix = {
+      url = "github:Gerg-L/spicetify-nix"; # Moosic
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
 
     # Gaming
-    nix-gaming.url = "github:fufexan/nix-gaming";
+    nix-gaming = {
+      url = "github:fufexan/nix-gaming";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
     freesmlauncher.url = "github:FreesmTeam/FreesmLauncher";
   };
 
