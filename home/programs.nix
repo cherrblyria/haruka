@@ -27,7 +27,7 @@
         signByDefault = true;
         format = "ssh";
         allowedSigners = ''
-          cherrblyria@gmail.com ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIBh6IyI7PjyYW9ykDc3MFVDmsKbeHagS2xR4HsAEgWG6 cherr@nixos
+          cherrblyria@gmail.com ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIBh6IyI7PjyYW9ykDc3MFVDmsKbeHagS2xR4HsAEgWG6
         '';
       };
       settings = {
@@ -142,7 +142,7 @@
         background_opacity = "1.0";
         background_blur = "0";
 
-        include = "${config.home.homeDirectory}/.config/kitty/themes/noctalia.conf";
+        include = "${config.xdg.configHome}/kitty/themes/noctalia.conf";
       };
       enableGitIntegration = true;
       shellIntegration.enableFishIntegration = true;
