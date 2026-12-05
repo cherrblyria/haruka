@@ -27,7 +27,7 @@
       sansSerif = [
         "Inter"
         "Noto Sans"
-        "Noto Sans Thai"
+        "Noto Sans Thai Looped"
         "Caskaydia Cove Nerd Font"
       ];
       monospace = [

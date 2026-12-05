@@ -112,6 +112,8 @@ empty_above = false
 background_blur = false
 workspace_wallpaper = false
 zoom = 0.3
+titles = false
+close_buttons = false
 shortcut_keys = "sdfjkl"
 
 # ----------------------------------------------------------------- animation
