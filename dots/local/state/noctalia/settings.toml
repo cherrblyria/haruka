@@ -17,6 +17,7 @@ order = [ "Main", "Windows-11" ]
     capsule_border = "outline_variant"
     capsule_opacity = 0.24999999441206455
     center = [ "bar", "taskbar", "notifications" ]
+    compositor_blur = false
     end = [ "group:g2", "privacy", "lock_keys", "recorder", "group:g4", "group:g3", "battery" ]
     font_weight = 400
     layer = "auto"
@@ -25,7 +26,7 @@ order = [ "Main", "Windows-11" ]
     radius = 40
     radius_top_left = 0
     radius_top_right = 0
-    start = [ "cat", "group:g1" ]
+    start = [ "cat", "Media_Art", "group:g1" ]
 
         [bar.Main.dead_zone.actions]
         back = "workspace-switch next"
@@ -50,27 +51,13 @@ order = [ "Main", "Windows-11" ]
 
         [[bar.Main.capsule_group]]
         accordion = true
-        accordion_delay_ms = 1000
+        accordion_delay_ms = 2000
         accordion_direction = "end"
         accordion_duration = 250
         border = ""
         border_width = 0.0
-        enabled = true
-        fill = "surface_container"
-        id = "g1"
-        members = [ "media", "active_window" ]
-        opacity = 0.0
-        padding = 0.0
-
-        [[bar.Main.capsule_group]]
-        accordion = true
-        accordion_delay_ms = 1000
-        accordion_direction = "end"
-        accordion_duration = 250
-        border = ""
-        border_width = 0.0
-        enabled = true
-        fill = "surface_container"
+        enabled = false
+        fill = "surface"
         id = "g2"
         members = [ "audio_visualizer", "Idling" ]
         opacity = 0.0
@@ -85,6 +72,20 @@ order = [ "Main", "Windows-11" ]
         fill = "surface_container"
         id = "g3"
         members = [ "clock", "Separator", "date" ]
+        opacity = 0.0
+        padding = 0.0
+
+        [[bar.Main.capsule_group]]
+        accordion = true
+        accordion_delay_ms = 2000
+        accordion_direction = "end"
+        accordion_duration = 250
+        border = ""
+        border_width = 0.0
+        enabled = true
+        fill = "surface"
+        id = "g1"
+        members = [ "bar_2", "media" ]
         opacity = 0.0
         padding = 0.0
 
@@ -160,10 +161,11 @@ widget_order = [ "desktop-widget-0000000000000006" ]
     visible = true
 
     [desktop_widgets.widget.desktop-widget-0000000000000006]
-    box_height = 96.0
+    box_height = 32.0
     box_width = 1360.0
     cx = 683.0
-    cy = 720.0
+    cy = 16.0
+    flip_y = true
     output = "eDP-1"
     placement_height = 768.0
     placement_width = 1366.0
@@ -175,8 +177,8 @@ widget_order = [ "desktop-widget-0000000000000006" ]
         background_opacity = 0.75
         bands = 72
         centered = false
-        color_1 = "primary"
-        color_2 = "surface"
+        color_1 = "on_surface"
+        color_2 = "on_surface_variant"
         mirrored = true
         reversed = false
         show_wave = false
@@ -237,40 +239,19 @@ transition_duration = 1000
 enabled = true
 schema_version = 2
 widget_order = [
-    "lockscreen-widget-0000000000000004",
-    "lockscreen-widget-0000000000000003",
-    "lockscreen-widget-0000000000000016",
-    "lockscreen-widget-0000000000000006",
     "lockscreen-login-box@eDP-1",
-    "lockscreen-widget-0000000000000005",
-    "lockscreen-widget-0000000000000007",
-    "lockscreen-widget-0000000000000009",
-    "lockscreen-widget-0000000000000002",
-    "lockscreen-widget-000000000000000a",
-    "lockscreen-widget-000000000000000b",
-    "lockscreen-widget-000000000000000c",
-    "lockscreen-widget-000000000000000e",
-    "lockscreen-widget-0000000000000010",
-    "lockscreen-widget-0000000000000013",
-    "lockscreen-widget-0000000000000014",
-    "lockscreen-widget-0000000000000015",
-    "lockscreen-widget-0000000000000017",
-    "lockscreen-widget-0000000000000018",
-    "lockscreen-widget-0000000000000008",
-    "lockscreen-widget-0000000000000019",
-    "lockscreen-widget-000000000000001a",
-    "lockscreen-widget-000000000000001b",
-    "lockscreen-widget-000000000000001c",
-    "lockscreen-widget-000000000000001e",
-    "lockscreen-widget-000000000000001d",
-    "lockscreen-widget-000000000000001f",
-    "lockscreen-widget-0000000000000020",
-    "lockscreen-widget-0000000000000021",
-    "lockscreen-widget-0000000000000022",
-    "lockscreen-widget-0000000000000012",
     "lockscreen-login-box@test",
     "lockscreen-login-box@tablet",
-    "lockscreen-login-box@sunshine"
+    "lockscreen-login-box@sunshine",
+    "lockscreen-widget-0000000000000001",
+    "lockscreen-widget-0000000000000002",
+    "lockscreen-widget-0000000000000003",
+    "lockscreen-widget-0000000000000004",
+    "lockscreen-widget-0000000000000006",
+    "lockscreen-widget-0000000000000007",
+    "lockscreen-widget-0000000000000008",
+    "lockscreen-widget-0000000000000009",
+    "lockscreen-widget-000000000000000a"
 ]
 
     [lockscreen_widgets.grid]
@@ -394,594 +375,172 @@ widget_order = [
         show_unlock_hint = true
         show_weather = true
 
-    [lockscreen_widgets.widget.lockscreen-widget-0000000000000002]
-    box_height = 32.0
-    box_width = 632.0
-    cx = 774.56707763671875
-    cy = 40.0
-    output = "eDP-1"
-    placement_height = 768.0
-    placement_width = 1366.0
-    rotation = 0.2617993950843811
-    type = "label"
-
-        [lockscreen_widgets.widget.lockscreen-widget-0000000000000002.settings]
-        background_color = "on_surface"
-        background_opacity = 1.0
-        background_padding = 0
-        background_radius = 0
-        opacity = 0.0
-        shadow = false
-        title = ""
-
-    [lockscreen_widgets.widget.lockscreen-widget-0000000000000003]
-    box_height = 904.0
-    box_width = 448.0
-    cx = 128.35357666015625
-    cy = 369.304931640625
-    output = "eDP-1"
-    placement_height = 768.0
-    placement_width = 1366.0
-    rotation = 0.2617993950843811
-    type = "label"
-
-        [lockscreen_widgets.widget.lockscreen-widget-0000000000000003.settings]
-        background_opacity = 0.94999999999999996
-        background_padding = 0
-        background_radius = 0
-        opacity = 0.0
-        shadow = false
-        title = ""
-
-    [lockscreen_widgets.widget.lockscreen-widget-0000000000000004]
-    box_height = 904.0
-    box_width = 448.0
-    cx = 1229.646484375
-    cy = 424.0
-    output = "eDP-1"
-    placement_height = 768.0
-    placement_width = 1366.0
-    rotation = 0.2617993950843811
-    type = "label"
-
-        [lockscreen_widgets.widget.lockscreen-widget-0000000000000004.settings]
-        background_opacity = 0.94999999999999996
-        background_padding = 0
-        background_radius = 0
-        opacity = 0.0
-        shadow = false
-        title = ""
-
-    [lockscreen_widgets.widget.lockscreen-widget-0000000000000005]
-    box_height = 120.0
-    box_width = 424.0
-    cx = 892.513916015625
-    cy = 0.0
-    output = "eDP-1"
-    placement_height = 768.0
-    placement_width = 1366.0
-    rotation = 0.2617993950843811
-    type = "label"
-
-        [lockscreen_widgets.widget.lockscreen-widget-0000000000000005.settings]
-        background_color = "surface_container"
-        background_opacity = 0.94999999999999996
-        background_padding = 0
-        background_radius = 0
-        opacity = 0.0
-        shadow = false
-        title = ""
-
-    [lockscreen_widgets.widget.lockscreen-widget-0000000000000006]
-    box_height = 113.67270660400391
-    box_width = 429.0787353515625
-    cx = 475.1171875
-    cy = 767.87890625
-    output = "eDP-1"
-    placement_height = 768.0
-    placement_width = 1366.0
-    rotation = 0.2617993950843811
-    type = "label"
-
-        [lockscreen_widgets.widget.lockscreen-widget-0000000000000006.settings]
-        background_color = "surface_container"
-        background_opacity = 0.94999999999999996
-        background_padding = 0
-        background_radius = 0
-        color = "surface_container"
-        opacity = 0.0
-        shadow = false
-        title = ""
-
-    [lockscreen_widgets.widget.lockscreen-widget-0000000000000007]
-    box_height = 112.0
-    box_width = 624.0
-    cx = 599.1048583984375
-    cy = 686.253662109375
-    output = "eDP-1"
-    placement_height = 768.0
-    placement_width = 1366.0
-    rotation = 0.2617993950843811
-    type = "label"
-
-        [lockscreen_widgets.widget.lockscreen-widget-0000000000000007.settings]
-        background_color = "on_surface"
-        background_opacity = 1.0
-        background_padding = 0
-        background_radius = 0
-        opacity = 0.0
-        shadow = false
-        title = ""
-
-    [lockscreen_widgets.widget.lockscreen-widget-0000000000000008]
-    box_height = 744.0
-    box_width = 16.0
-    cx = 979.9326171875
-    cy = 464.0
-    output = "eDP-1"
-    placement_height = 768.0
-    placement_width = 1366.0
-    rotation = 0.2617993950843811
-    type = "label"
-
-        [lockscreen_widgets.widget.lockscreen-widget-0000000000000008.settings]
-        background_color = "on_surface"
-        background_opacity = 1.0
-        background_padding = 0
-        background_radius = 0
-        opacity = 0.0
-        shadow = false
-        title = ""
-
-    [lockscreen_widgets.widget.lockscreen-widget-0000000000000009]
-    box_height = 744.0
-    box_width = 24.0
-    cx = 391.01910400390625
-    cy = 302.9647216796875
-    output = "eDP-1"
-    placement_height = 768.0
-    placement_width = 1366.0
-    rotation = 0.2617993950843811
-    type = "label"
-
-        [lockscreen_widgets.widget.lockscreen-widget-0000000000000009.settings]
-        background_color = "on_surface"
-        background_opacity = 1.0
-        background_padding = 0
-        background_radius = 0
-        opacity = 0.0
-        shadow = false
-        title = ""
-
-    [lockscreen_widgets.widget.lockscreen-widget-000000000000000a]
-    box_height = 32.0
-    box_width = 160.0
-    cx = 812.4151611328125
-    cy = 740.16033935546875
-    output = "eDP-1"
-    placement_height = 768.0
-    placement_width = 1366.0
-    rotation = 0.2617993950843811
-    type = "clock"
-
-        [lockscreen_widgets.widget.lockscreen-widget-000000000000000a.settings]
-        background = false
-        center_text = true
-        color = "on_secondary"
-        font_family = "Send Flowers"
-        format = "{:%d/%m/%y}"
-
-    [lockscreen_widgets.widget.lockscreen-widget-000000000000000b]
-    box_height = 96.0
-    box_width = 176.0
-    cx = 206.12109375
-    cy = 147.0
-    output = "eDP-1"
-    placement_height = 768.0
-    placement_width = 1366.0
-    rotation = 0.0
-    type = "clock"
-
-        [lockscreen_widgets.widget.lockscreen-widget-000000000000000b.settings]
-        background = false
-        color = "secondary"
-        font_family = "Send Flowers"
-        shadow = true
-
-    [lockscreen_widgets.widget.lockscreen-widget-000000000000000c]
-    box_height = 56.0
-    box_width = 344.0
-    cx = 488.38616943359375
-    cy = 656.32440185546875
-    output = "eDP-1"
-    placement_height = 768.0
-    placement_width = 1366.0
-    rotation = 0.2617993950843811
-    type = "audio_visualizer"
-
-        [lockscreen_widgets.widget.lockscreen-widget-000000000000000c.settings]
-        background = false
-        bands = 16
-        centered = true
-        color_1 = "surface"
-        color_2 = "surface"
-        mirrored = true
-        reversed = false
-        show_wave = false
-        show_when_idle = true
-
-    [lockscreen_widgets.widget.lockscreen-widget-000000000000000e]
-    box_height = 56.0
-    box_width = 112.0
-    cx = 683.0
-    cy = 384.0
-    enabled = false
-    output = "eDP-1"
-    placement_height = 768.0
-    placement_width = 1366.0
-    rotation = 0.0
-    type = "label"
-
-        [lockscreen_widgets.widget.lockscreen-widget-000000000000000e.settings]
-        background_color = "error"
-        background_opacity = 0.5
-        title = ""
-
-    [lockscreen_widgets.widget.lockscreen-widget-0000000000000010]
-    box_height = 64.0
-    box_width = 72.0
-    cx = 731.0
-    cy = 703.99993896484375
-    output = "eDP-1"
-    placement_height = 768.0
-    placement_width = 1366.0
-    rotation = 0.52359879016876221
-    type = "sticker"
-
-        [lockscreen_widgets.widget.lockscreen-widget-0000000000000010.settings]
-        background = false
-        image_path = "/home/cherr/haruka/assets/images/herta_1.png"
-        opacity = 1.0
-
-    [lockscreen_widgets.widget.lockscreen-widget-0000000000000012]
-    box_height = 128.0
-    box_width = 288.0
-    cx = 1179.0
-    cy = 608.0
+    [lockscreen_widgets.widget.lockscreen-widget-0000000000000001]
+    box_height = 336.0
+    box_width = 208.0
+    cx = 1171.0
+    cy = 344.0
     output = "eDP-1"
     placement_height = 768.0
     placement_width = 1366.0
     rotation = 0.0
     type = "media_player"
 
-        [lockscreen_widgets.widget.lockscreen-widget-0000000000000012.settings]
-        album_art_background = true
-        audio_visualizer = true
+        [lockscreen_widgets.widget.lockscreen-widget-0000000000000001.settings]
+        album_art_background = false
+        audio_visualizer = false
         background = true
         background_opacity = 1.0
-        background_padding = 10
-        background_radius = 18
-        color = "on_surface"
+        background_radius = 32
         font_family = ""
-        hide_when_no_media = true
         layout = "horizontal"
-        shadow = true
+        shadow = false
 
-    [lockscreen_widgets.widget.lockscreen-widget-0000000000000013]
-    box_height = 72.0
-    box_width = 176.0
-    cx = 99.0
-    cy = 708.0
-    output = "eDP-1"
-    placement_height = 768.0
-    placement_width = 1366.0
-    rotation = -0.0
-    type = "weather"
-
-        [lockscreen_widgets.widget.lockscreen-widget-0000000000000013.settings]
-        background = false
-        color = "outline_variant"
-        font_family = "Send Flowers"
-        forecast_days = 3
-        shadow = true
-        show_forecast = false
-
-    [lockscreen_widgets.widget.lockscreen-widget-0000000000000014]
-    box_height = 72.0
-    box_width = 296.0
-    cx = 207.0
-    cy = 76.0
+    [lockscreen_widgets.widget.lockscreen-widget-0000000000000002]
+    box_height = 181.62161254882812
+    box_width = 208.00001525878906
+    cx = 1171.0
+    cy = 461.189208984375
     output = "eDP-1"
     placement_height = 768.0
     placement_width = 1366.0
     rotation = 0.0
     type = "label"
 
-        [lockscreen_widgets.widget.lockscreen-widget-0000000000000014.settings]
-        background = false
-        color = "primary"
-        font_family = "Rouge Script"
-        title = " Welcome Back "
+        [lockscreen_widgets.widget.lockscreen-widget-0000000000000002.settings]
+        background_opacity = 1.0
+        background_radius = 32
+        title = ""
 
-    [lockscreen_widgets.widget.lockscreen-widget-0000000000000015]
-    box_height = 40.0
-    box_width = 152.0
-    cx = 821.1827392578125
-    cy = 717.385986328125
-    output = "eDP-1"
-    placement_height = 768.0
-    placement_width = 1366.0
-    rotation = 0.2617993950843811
-    type = "clock"
-
-        [lockscreen_widgets.widget.lockscreen-widget-0000000000000015.settings]
-        background = false
-        color = "on_secondary"
-        font_family = "Send Flowers"
-        format = "{:%A}"
-
-    [lockscreen_widgets.widget.lockscreen-widget-0000000000000016]
-    box_height = 48.0
-    box_width = 288.0
-    cx = 203.0
-    cy = 152.0
+    [lockscreen_widgets.widget.lockscreen-widget-0000000000000003]
+    box_height = 304.0
+    box_width = 320.0
+    cx = 1170.995361328125
+    cy = 456.0
     output = "eDP-1"
     placement_height = 768.0
     placement_width = 1366.0
     rotation = 0.0
     type = "label"
 
-        [lockscreen_widgets.widget.lockscreen-widget-0000000000000016.settings]
+        [lockscreen_widgets.widget.lockscreen-widget-0000000000000003.settings]
         background = false
-        color = "secondary"
-        font_family = "Rouge Script"
-        title = " It's                    now."
-
-    [lockscreen_widgets.widget.lockscreen-widget-0000000000000017]
-    box_height = 32.0
-    box_width = 376.0
-    cx = 468.977294921875
-    cy = 727.88720703125
-    output = "eDP-1"
-    placement_height = 768.0
-    placement_width = 1366.0
-    rotation = -2.8797934055328369
-    type = "label"
-
-        [lockscreen_widgets.widget.lockscreen-widget-0000000000000017.settings]
-        background = false
-        color = "outline_variant"
-        font_family = "JuliaMono Light"
+        font_family = "CaskaydiaCove Nerd Font Mono"
         shadow = false
-        title = "L   O   C   K   E   D"
+        title = ""
 
-    [lockscreen_widgets.widget.lockscreen-widget-0000000000000018]
-    box_height = 24.0
-    box_width = 80.0
-    cx = 1043.0
-    cy = 80.661178588867188
-    output = "eDP-1"
-    placement_height = 768.0
-    placement_width = 1366.0
-    rotation = 0.2617993950843811
-    type = "sysmon"
-
-        [lockscreen_widgets.widget.lockscreen-widget-0000000000000018.settings]
-        background = false
-        color = "outline_variant"
-        color2 = "surface_container"
-        display = "gauge"
-        font_family = "JuliaMono Light"
-        gauge_layout = "horizontal"
-        label_min_width = 0
-        show_label = true
-        stat = "ram_pct"
-        stat2 = ""
-
-    [lockscreen_widgets.widget.lockscreen-widget-0000000000000019]
-    box_height = 24.0
-    box_width = 80.0
-    cx = 873.2247314453125
-    cy = 35.933174133300781
-    output = "eDP-1"
-    placement_height = 768.0
-    placement_width = 1366.0
-    rotation = 0.2617993950843811
-    type = "sysmon"
-
-        [lockscreen_widgets.widget.lockscreen-widget-0000000000000019.settings]
-        background = false
-        color = "outline_variant"
-        color2 = "surface_container"
-        display = "gauge"
-        font_family = "JuliaMono Light"
-        gauge_layout = "horizontal"
-        label_min_width = 0
-        show_label = true
-        stat = "cpu_usage"
-        stat2 = ""
-
-    [lockscreen_widgets.widget.lockscreen-widget-000000000000001a]
-    box_height = 24.0
-    box_width = 80.0
-    cx = 959.5142822265625
-    cy = 58.717300415039062
-    output = "eDP-1"
-    placement_height = 768.0
-    placement_width = 1366.0
-    rotation = 0.2617993950843811
-    type = "sysmon"
-
-        [lockscreen_widgets.widget.lockscreen-widget-000000000000001a.settings]
-        background = false
-        color = "outline_variant"
-        color2 = "surface_container"
-        display = "gauge"
-        font_family = "JuliaMono Light"
-        gauge_layout = "horizontal"
-        label_min_width = 0
-        show_label = true
-        stat = "cpu_temp"
-        stat2 = ""
-
-    [lockscreen_widgets.widget.lockscreen-widget-000000000000001b]
-    box_height = 8.0
-    box_width = 272.0
-    cx = 954.84307861328125
-    cy = 626.76556396484375
-    output = "eDP-1"
-    placement_height = 768.0
-    placement_width = 1366.0
-    rotation = 1.8325958251953125
-    type = "label"
-
-        [lockscreen_widgets.widget.lockscreen-widget-000000000000001b.settings]
-        background_color = "on_surface_variant"
-        background_opacity = 0.5
-        background_padding = 0
-        background_radius = 32
-        color = "primary"
-        opacity = 0.0
-        shadow = false
-        title = ""
-
-    [lockscreen_widgets.widget.lockscreen-widget-000000000000001c]
-    box_height = 8.0
-    box_width = 144.0
-    cx = 947.0
-    cy = 713.4180908203125
-    output = "eDP-1"
-    placement_height = 768.0
-    placement_width = 1366.0
-    rotation = 1.8325958251953125
-    type = "label"
-
-        [lockscreen_widgets.widget.lockscreen-widget-000000000000001c.settings]
-        background_color = "primary"
-        background_opacity = 0.5
-        background_padding = 0
-        background_radius = 32
-        color = "primary"
-        opacity = 0.0
-        shadow = false
-        title = ""
-
-    [lockscreen_widgets.widget.lockscreen-widget-000000000000001d]
-    box_height = 256.0
-    box_width = 8.0
-    cx = 1351.0
-    cy = 141.98930358886719
-    output = "eDP-1"
-    placement_height = 768.0
-    placement_width = 1366.0
-    rotation = -0.0
-    type = "label"
-
-        [lockscreen_widgets.widget.lockscreen-widget-000000000000001d.settings]
-        background_color = "on_surface_variant"
-        background_opacity = 0.20000000000000001
-        background_padding = 0
-        background_radius = 32
-        opacity = 0.0
-        shadow = false
-        title = ""
-
-    [lockscreen_widgets.widget.lockscreen-widget-000000000000001e]
-    box_height = 184.0
-    box_width = 8.0
-    cx = 724.90045166015625
-    cy = 0.0
-    output = "eDP-1"
-    placement_height = 768.0
-    placement_width = 1366.0
-    rotation = 1.8325958251953125
-    type = "label"
-
-        [lockscreen_widgets.widget.lockscreen-widget-000000000000001e.settings]
-        background_color = "on_surface_variant"
-        background_opacity = 0.20000000000000001
-        background_padding = 0
-        background_radius = 32
-        color = "secondary"
-        opacity = 0.0
-        shadow = false
-        title = ""
-
-    [lockscreen_widgets.widget.lockscreen-widget-000000000000001f]
-    box_height = 160.0
-    box_width = 8.0
-    cx = 1335.0
-    cy = 64.0
-    output = "eDP-1"
-    placement_height = 768.0
-    placement_width = 1366.0
-    rotation = 0.0
-    type = "label"
-
-        [lockscreen_widgets.widget.lockscreen-widget-000000000000001f.settings]
-        background_color = "on_surface_variant"
-        background_opacity = 0.10000000000000001
-        background_padding = 0
-        background_radius = 32
-        opacity = 0.0
-        shadow = false
-        title = ""
-
-    [lockscreen_widgets.widget.lockscreen-widget-0000000000000020]
-    box_height = 80.0
-    box_width = 8.0
-    cx = 19.0
-    cy = 736.16033935546875
-    output = "eDP-1"
-    placement_height = 768.0
-    placement_width = 1366.0
-    rotation = 1.5707963705062866
-    type = "label"
-
-        [lockscreen_widgets.widget.lockscreen-widget-0000000000000020.settings]
-        background_color = "on_surface_variant"
-        background_opacity = 0.10000000000000001
-        background_padding = 0
-        background_radius = 32
-        opacity = 0.0
-        shadow = false
-        title = ""
-
-    [lockscreen_widgets.widget.lockscreen-widget-0000000000000021]
-    box_height = 160.0
-    box_width = 8.0
-    cx = 91.0
-    cy = 753.7127685546875
-    output = "eDP-1"
-    placement_height = 768.0
-    placement_width = 1366.0
-    rotation = 1.5707963705062866
-    type = "label"
-
-        [lockscreen_widgets.widget.lockscreen-widget-0000000000000021.settings]
-        background_color = "on_surface_variant"
-        background_opacity = 0.20000000000000001
-        background_padding = 0
-        background_radius = 32
-        opacity = 0.0
-        shadow = false
-        title = ""
-
-    [lockscreen_widgets.widget.lockscreen-widget-0000000000000022]
-    box_height = 120.0
+    [lockscreen_widgets.widget.lockscreen-widget-0000000000000004]
+    box_height = 136.0
     box_width = 120.0
-    cx = 1257.640625
-    cy = 607.28125
+    cx = 1170.995361328125
+    cy = 456.0
     output = "eDP-1"
     placement_height = 768.0
     placement_width = 1366.0
-    rotation = -0.0
-    type = "sticker"
+    rotation = 3.0994415283203125e-05
+    type = "label"
 
-        [lockscreen_widgets.widget.lockscreen-widget-0000000000000022.settings]
+        [lockscreen_widgets.widget.lockscreen-widget-0000000000000004.settings]
         background = false
-        image_path = "/home/cherr/haruka/assets/images/Kemomimi-chan.gif"
-        opacity = 0.71999999999999997
+        color = "surface"
+        font_family = "CaskaydiaCove Nerd Font Mono"
+        shadow = false
+        title = ""
+
+    [lockscreen_widgets.widget.lockscreen-widget-0000000000000006]
+    box_height = 0.0
+    box_width = 0.0
+    cx = 1171.0
+    cy = 404.0
+    output = "eDP-1"
+    placement_height = 768.0
+    placement_width = 1366.0
+    rotation = 0.0
+    type = "button"
+
+        [lockscreen_widgets.widget.lockscreen-widget-0000000000000006.settings]
+        background = false
+        color = "surface"
+        command = "noctalia msg media next-player"
+        glyph = "layout-grid-filled"
+        label = ""
+        variant = "default"
+
+    [lockscreen_widgets.widget.lockscreen-widget-0000000000000007]
+    box_height = 0.0
+    box_width = 0.0
+    cx = 1223.0
+    cy = 456.0
+    output = "eDP-1"
+    placement_height = 768.0
+    placement_width = 1366.0
+    rotation = 0.0
+    type = "button"
+
+        [lockscreen_widgets.widget.lockscreen-widget-0000000000000007.settings]
+        background = false
+        color = "surface"
+        command = "noctalia msg media next"
+        glyph = "media-next"
+        label = ""
+        variant = "default"
+
+    [lockscreen_widgets.widget.lockscreen-widget-0000000000000008]
+    box_height = 0.0
+    box_width = 0.0
+    cx = 1119.0
+    cy = 456.0
+    output = "eDP-1"
+    placement_height = 768.0
+    placement_width = 1366.0
+    rotation = 0.0
+    type = "button"
+
+        [lockscreen_widgets.widget.lockscreen-widget-0000000000000008.settings]
+        background = false
+        color = "surface"
+        command = "noctalia msg media previous"
+        glyph = "media-prev"
+        label = ""
+        variant = "default"
+
+    [lockscreen_widgets.widget.lockscreen-widget-0000000000000009]
+    box_height = 0.0
+    box_width = 0.0
+    cx = 1183.0
+    cy = 508.0
+    output = "eDP-1"
+    placement_height = 768.0
+    placement_width = 1366.0
+    rotation = 0.0
+    type = "button"
+
+        [lockscreen_widgets.widget.lockscreen-widget-0000000000000009.settings]
+        background = false
+        color = "surface"
+        command = "noctalia msg media toggle"
+        glyph = "media-pause"
+        label = ""
+        variant = "default"
+
+    [lockscreen_widgets.widget.lockscreen-widget-000000000000000a]
+    box_height = 0.0
+    box_width = 0.0
+    cx = 1163.0
+    cy = 508.0
+    output = "eDP-1"
+    placement_height = 768.0
+    placement_width = 1366.0
+    rotation = 0.0
+    type = "button"
+
+        [lockscreen_widgets.widget.lockscreen-widget-000000000000000a.settings]
+        background = false
+        color = "surface"
+        command = "noctalia msg media toggle"
+        glyph = "media-play"
+        label = ""
+        variant = "default"
 
 [nightlight]
 enabled = true
@@ -1042,6 +601,10 @@ panel_open_near_click = false
 launcher_exec_command = "freesmlauncher"
 prism_path = "~/.local/share/FreesmLauncher"
 
+[plugin_settings."soul/umbriel-keybinds"]
+config_path = "/home/cherr/haruka/dots/config/umbriel/config.toml"
+scan_includes = true
+
 [plugins]
 auto_update = "official"
 enabled = [
@@ -1052,7 +615,8 @@ enabled = [
     "aristides/udiskie",
     "nightwatch75/file-search",
     "noctalia/umbriel-companion",
-    "0rz0rz0rz/umbriel-settings"
+    "0rz0rz0rz/umbriel-settings",
+    "noctalia/lyrics"
 ]
 
     [[plugins.source]]
@@ -1064,6 +628,11 @@ enabled = [
     kind = "git"
     location = "https://github.com/noctalia-dev/community-plugins"
     name = "community"
+
+    [[plugins.source]]
+    kind = "path"
+    location = "/home/cherr/Projects/Coding/Umbriel-Settings/noctalia-plugin"
+    name = "umbriel-settings"
 
 [shell]
 avatar_path = "/home/cherr/Pictures/Saved/Anime/✿͜𓏼  𓈒◌  🎀 mizuki akiyama 𓈒   Ი 𓈒ᰍ (1).jpeg"
@@ -1178,7 +747,7 @@ umbriel_audio_provider_enabled = true
 [theme]
 builtin = "Rosé Pine"
 community_palette = "Monochrome"
-mode = "dark"
+mode = "light"
 source = "wallpaper"
 wallpaper_scheme = "m3-content"
 
@@ -1198,13 +767,13 @@ transition_on_startup = true
     recursive = true
 
     [wallpaper.default]
-    path = "/home/cherr/Wallpapers/Project Sekai/Yoisaki Kanade/音が腑に落ちる瞬間_after_training.webp"
+    path = "/home/cherr/Wallpapers/Project Sekai/Asahina Mafuyu/本気のイカ焼きを味わって_after_training.webp"
 
     [wallpaper.last]
-    path = "/home/cherr/Wallpapers/Project Sekai/Yoisaki Kanade/音が腑に落ちる瞬間_after_training.webp"
+    path = "/home/cherr/Wallpapers/Project Sekai/Asahina Mafuyu/本気のイカ焼きを味わって_after_training.webp"
 
     [wallpaper.monitors.eDP-1]
-    path = "/home/cherr/Wallpapers/Project Sekai/Yoisaki Kanade/音が腑に落ちる瞬間_after_training.webp"
+    path = "/home/cherr/Wallpapers/Project Sekai/Asahina Mafuyu/本気のイカ焼きを味わって_after_training.webp"
 
 [widget.Icon_Workspace]
 color = "primary"
@@ -1218,6 +787,10 @@ font_family = "CaskaydiaCove NF SemiLight"
 interactive = false
 text = "so quiet..."
 type = "text"
+
+[widget.Media_Art]
+album_art_only = true
+type = "media"
 
 [widget.Separator]
 color = "outline_variant"
@@ -1246,7 +819,6 @@ type = "volume"
 
 [widget.active_window]
 color = "on_surface_variant"
-colorize_icons = true
 interactive = false
 max_length = 350
 
@@ -1268,6 +840,23 @@ capsule_border = "surface_container_high"
 color = "outline_variant"
 icon_color = "outline_variant"
 type = "noctalia/umbriel-companion:bar"
+
+[widget.bar_2]
+auto_size = true
+color = "outline_variant"
+display_mode = "lyrics"
+hide_when_loading = true
+hide_when_no_lyrics = true
+show_glyph = false
+type = "noctalia/lyrics:bar"
+
+    [widget.bar_2.actions]
+    back = "exec noctalia msg plugin noctalia/lyrics:service all offset -200"
+    forward = "exec noctalia msg plugin noctalia/lyrics:service all offset +200"
+    left = "panel-toggle control-center media"
+    middle = "exec noctalia msg plugin noctalia/lyrics:service all offset reset"
+    scroll_down = "media volume-down 5"
+    scroll_up = "media volume-up 5"
 
 [widget.battery]
 device = "/org/freedesktop/UPower/devices/battery_BAT0"
@@ -1323,11 +912,10 @@ show_scroll_lock = true
 [widget.media]
 art_size = 20
 artist_first = true
-circular_album_art = true
 color = "on_surface_variant"
+hide_album_art = true
 hide_when_no_media = true
 max_length = 350
-rotate_album_art = true
 title_scroll = "on_hover"
 
     [widget.media.actions]

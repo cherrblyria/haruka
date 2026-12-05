@@ -280,7 +280,7 @@ action = "workspace-toggle-show-desktop"
 "Mod+T" = { action = "window-toggle-floating" }
 "Mod+Up" = { action = "window-focus-or-workspace-up" }
 "Mod+V" = { action = "spawn noctalia msg panel-toggle clipboard" }
-"Mod+W" = { action = "overview-toggle spread" }
+"Mod+W" = "overview-open spread"
 "Mod+WheelDown" = {action = "workspace-next", cooldown_ms = 100}
 "Mod+WheelUp" = {action = "workspace-previous", cooldown_ms = 100}
 "Mod+Z" = { action = "spawn noctalia msg desktop-widgets-toggle" }

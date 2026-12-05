@@ -51,10 +51,17 @@ in
     gnome-calculator
     gnome-text-editor
 
+    # GTK
+    gtk3
+    gtk4
+    gobject-introspection
+
     # Dev
     (python3.withPackages (
       ps: with ps; [
         tomlkit
+        pygobject3
+        dbus-python
       ]
     ))
     gh
