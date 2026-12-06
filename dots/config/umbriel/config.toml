@@ -21,6 +21,7 @@ focus_at_startup = true
 bit_depth = 10
 workspaces = ["一", "二", "三", "四", "五", "六"]
 cyclic_workspaces = true
+position = [0, 0]
 
 # --------------------------------------------------------------------- input
 [input.keyboard]
@@ -41,8 +42,6 @@ follows_mouse = "sloppy"
 follows_mouse_max_scroll = 0.33
 hover_raises = false
 
-[input.drag_edge_scroll]
-
 [input.cursor]
 theme = "mizuki-psekai-cursor"
 size = 32
@@ -56,13 +55,11 @@ workspace_background = "#00000044"
 
 # ---------------------------------------------------------------- appearance
 [appearance]
-border_width = 0
-corner_radius = 20
-
-[appearance.blur]
+corner_radius = 0
+border_width = 1
 
 [appearance.shadow]
-softness = 15
+softness = 8
 offset_x = 0
 offset_y = 0
 
@@ -71,8 +68,8 @@ height = 26
 font = "Inter Medium 10"
 title_align = "center"
 button_position = "left"
-button_gap = 6
 button_padding = 10
+button_gap = 2
 
 [appearance.tab_bar]
 style = "indicator"
@@ -89,8 +86,6 @@ extent_presets = [0.5, 0.75, 0.93, 1.00]
 [layout.dwindle]
 preserve_split = false
 new_toward_cursor = true
-
-[layout.stacking]
 
 [layout.master]
 default_width_fraction = 0.60
@@ -112,7 +107,7 @@ empty_above = false
 background_blur = false
 workspace_wallpaper = false
 zoom = 0.3
-titles = false
+titles = true
 close_buttons = false
 shortcut_keys = "sdfjkl"
 
@@ -127,12 +122,6 @@ style = "zoom"
 [animation.windows_out]
 style = "zoom"
 
-[animation.windows_move]
-
-[animation.windows_resize]
-
-[animation.windows_opacity]
-
 [animation.workspaces]
 curve = "easeOutExpo"
 duration_ms = 600
@@ -140,10 +129,6 @@ duration_ms = 600
 [animation.overview]
 curve = "easeOutExpo"
 duration_ms = 600
-
-[animation.dialogs]
-
-[animation.dim_unfocused]
 
 [animation.layers]
 enabled = true
@@ -163,22 +148,16 @@ settle_after_pause_s = 0.2
 easeOutQuart = [0.17, 0.84, 0.44, 1]
 easeOutExpo = [0.19, 1, 0.22, 1]
 
-# ------------------------------------------------------------------- effects
-[effects]
-
 # --------------------------------------------------------------- hot corners
 [hot_corners.top_left]
 enabled = true
 delay_ms = 100
 action = "overview-open"
 
-[hot_corners.top_right]
-
-[hot_corners.bottom_left]
-
 [hot_corners.bottom_right]
-enabled = true
 action = "workspace-toggle-show-desktop"
+delay_ms = 200
+enabled = true
 
 # ------------------------------------------------------------------ keybinds
 [keybinds]
@@ -269,7 +248,7 @@ action = "workspace-toggle-show-desktop"
 "Mod+Shift+Minus" = { action = "window-modify-secondary-extent -0.05" }
 "Mod+Shift+N" = { action = "spawn noctalia msg notification-dnd-toggle", allow_when_locked = true }
 "Mod+Shift+P" = { action = "dpms-off", allow_when_locked = true }
-"Mod+Shift+Slash" = { action = "spawn noctalia msg panel-toggle 0rz0rz0rz/umbriel-settings:main" }
+"Mod+Shift+Slash" = "spawn umbrielmod"
 "Mod+Shift+T" = { action = "window-focus-switch-floating" }
 "Mod+Shift+W" = { action = "spawn noctalia msg panel-toggle wallpaper" }
 "Mod+Shift+WheelDown" = {action = "window-focus-right", cooldown_ms = 100}
@@ -316,6 +295,12 @@ action = "workspace-toggle-show-desktop"
 "Mod+Shift+C" = { action = "spawn noctalia msg color-pick" }
 "Mod+O" = { action = "overview-toggle spread" }
 "Mod+Ctrl+W" = "overview-open spread"
+"Mod+G" = "column-toggle-tabbed"
+"Mod+Alt+Tab" = "column-focus-tab-next"
+"Mod+Alt+Shift+ISO_Left_Tab" = "column-focus-tab-previous"
+"Mod+Ctrl+Alt+Tab" = "column-move-tab-next"
+"Mod+Ctrl+Alt+Shift+ISO_Left_Tab" = "column-move-tab-previous"
+"Mod+Shift+G" = "column-toggle-tab-bar"
 
 # -------------------------------------------------------------- window rules
 [[window_rule]]
