@@ -280,7 +280,7 @@ action = "workspace-toggle-show-desktop"
 "Mod+T" = { action = "window-toggle-floating" }
 "Mod+Up" = { action = "window-focus-or-workspace-up" }
 "Mod+V" = { action = "spawn noctalia msg panel-toggle clipboard" }
-"Mod+W" = "overview-open spread"
+"Mod+W" = "overview-toggle"
 "Mod+WheelDown" = {action = "workspace-next", cooldown_ms = 100}
 "Mod+WheelUp" = {action = "workspace-previous", cooldown_ms = 100}
 "Mod+Z" = { action = "spawn noctalia msg desktop-widgets-toggle" }
@@ -315,7 +315,7 @@ action = "workspace-toggle-show-desktop"
 "Mod+Shift+S" = { action = "spawn noctalia msg panel-toggle noctalia/umbriel-companion:panel" }
 "Mod+Shift+C" = { action = "spawn noctalia msg color-pick" }
 "Mod+O" = { action = "overview-toggle spread" }
-"Mod+Ctrl+W" = "overview-open"
+"Mod+Ctrl+W" = "overview-open spread"
 
 # -------------------------------------------------------------- window rules
 [[window_rule]]
