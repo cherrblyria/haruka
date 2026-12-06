@@ -1,8 +1,9 @@
-{ pkgs, ... }:
+{ pkgs, inputs, ... }:
 {
   environment.systemPackages = with pkgs; [
     wl-clipboard # Clipboard
     mizuki-psekai-cursor # Cursor
+    inputs.umbrielmod.packages.${pkgs.stdenv.hostPlatform.system}.default # Umbriel GUI Setting
   ];
 
   programs = {

@@ -27,6 +27,10 @@
       url = "github:noctalia-dev/umbriel/cachix";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    umbrielmod = {
+      url = "github:dMopp/umbrielmod";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
     luciole = {
       url = "github:noctalia-dev/luciole/v1.0.0";
       inputs.nixpkgs.follows = "nixpkgs";

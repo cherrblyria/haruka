@@ -274,7 +274,8 @@
         "noctalia-greeter": "noctalia-greeter",
         "sops-nix": "sops-nix",
         "spicetify-nix": "spicetify-nix",
-        "umbriel": "umbriel"
+        "umbriel": "umbriel",
+        "umbrielmod": "umbrielmod"
       }
     },
     "sops-nix": {
@@ -352,6 +353,26 @@
         "owner": "noctalia-dev",
         "ref": "cachix",
         "repo": "umbriel",
+        "type": "github"
+      }
+    },
+    "umbrielmod": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796497890,
+        "narHash": "sha256-ubruLrDDMPxs6GDd3mJDAuUi6nWDIm7Mtsg9jmk2J7Y=",
+        "owner": "dMopp",
+        "repo": "umbrielmod",
+        "rev": "599357d0e844dd1213551a61b2b9a8d46d83c6a6",
+        "type": "github"
+      },
+      "original": {
+        "owner": "dMopp",
+        "repo": "umbrielmod",
         "type": "github"
       }
     },
