@@ -2,6 +2,13 @@ scratchpad = []
 input.device = []
 
 # ------------------------------------------------------------------ includes
+[include]
+files = [
+    "shaders/community/screen/vignette/effect.toml",
+    "shaders/community/screen/film-grain/effect.toml",
+    "shaders/community/screen/christmas-snow/effect.toml",
+]
+
 [include.optional]
 files = ["noctalia.toml"]
 
@@ -400,3 +407,8 @@ blur_ignore_alpha = 0.5
 blur_popups = true
 blur_optimized = false
 blur = true
+
+[effects]
+max_fps = 12
+screen = "christmas.christmas-snow"
+
