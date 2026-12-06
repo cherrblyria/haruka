@@ -120,6 +120,8 @@ in
       enable = true;
       wayland = true;
       windowManagerPatch = true;
+      theme = spicePkgs.themes.text;
+      colorScheme = "RosePineDawn";
       enabledExtensions = with spicePkgs.extensions; [
         shuffle
         adblockify
