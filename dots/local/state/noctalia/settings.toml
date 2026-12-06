@@ -10,7 +10,7 @@ blur_intensity = 0.12999999709427357
 enabled = true
 
 [bar]
-order = [ "Main", "Windows-11" ]
+order = [ "Main" ]
 
     [bar.Main]
     background_opacity = 0.89999997988343239
@@ -18,14 +18,13 @@ order = [ "Main", "Windows-11" ]
     capsule_opacity = 0.24999999441206455
     center = [ "bar", "taskbar", "notifications" ]
     compositor_blur = false
+    concave_edge_corners = false
     end = [ "group:g2", "privacy", "lock_keys", "recorder", "group:g4", "group:g3", "battery" ]
     font_weight = 400
     layer = "auto"
     margin_ends = 0
     panel_overlap = 0
-    radius = 40
-    radius_top_left = 0
-    radius_top_right = 0
+    radius = 0
     start = [ "cat", "Media_Art", "group:g1" ]
 
         [bar.Main.dead_zone.actions]
@@ -45,7 +44,7 @@ order = [ "Main", "Windows-11" ]
         enabled = true
         fill = "surface_container"
         id = "g4"
-        members = [ "tray", "Separator", "settings_2", "status", "Separator", "brightness", "volume" ]
+        members = [ "tray", "Separator", "status", "Separator", "brightness", "volume" ]
         opacity = 0.0
         padding = 0.0
 
@@ -88,19 +87,6 @@ order = [ "Main", "Windows-11" ]
         members = [ "bar_2", "media" ]
         opacity = 0.0
         padding = 0.0
-
-    [bar.Windows-11]
-    background_opacity = 0.89999997988343239
-    center = [ "launcher", "file-search", "taskbar" ]
-    concave_edge_corners = false
-    enabled = false
-    end = [ "tray", "Win11_Network", "Win11_Volume", "Win11_Battery", "Win11_Clock", "Win11_Notifications" ]
-    layer = "auto"
-    margin_ends = 0
-    position = "bottom"
-    radius = 0
-    start = [ "weather" ]
-    thickness = 36
 
 [battery]
 warning_threshold = 30
@@ -413,7 +399,10 @@ scale = 0.85000000521540642
 
 [plugin_settings."aristides/udiskie"]
 auto_open_filemanager = true
-manager_placement = "attached"
+manager_position = "center"
+
+[plugin_settings."dotnetrob/cat"]
+panel_placement = "floating"
 
 [plugin_settings."gustav0ar/drive-health"]
 drives_open_near_click = false
@@ -426,6 +415,8 @@ wallpaper_dir = "/home/cherr/Wallpapers"
 
 [plugin_settings."nightwatch75/file-search"]
 panel_open_near_click = false
+panel_placement = "floating"
+panel_position = "center"
 show_hidden = true
 space_enabled = false
 
@@ -438,11 +429,15 @@ color_range = "full"
 hide_inactive = true
 video_source = "focused"
 
+[plugin_settings."noctalia/umbriel-companion"]
+panel_placement = "floating"
+panel_position = "center"
+
 [plugin_settings."noctalia/wallhaven"]
 download_dir = "/home/cherr/Wallpapers/Wallheaven"
 
 [plugin_settings."noctalia/world_clock"]
-panel_open_near_click = false
+panel_placement = "floating"
 
 [plugin_settings."radimous/prismlauncher-instances"]
 launcher_exec_command = "freesmlauncher"
@@ -462,7 +457,6 @@ enabled = [
     "aristides/udiskie",
     "nightwatch75/file-search",
     "noctalia/umbriel-companion",
-    "0rz0rz0rz/umbriel-settings",
     "noctalia/lyrics",
     "cherr/nowplaying"
 ]
@@ -477,18 +471,15 @@ enabled = [
     location = "https://github.com/noctalia-dev/community-plugins"
     name = "community"
 
-    [[plugins.source]]
-    kind = "path"
-    location = "/home/cherr/Projects/Coding/Umbriel-Settings/noctalia-plugin"
-    name = "umbriel-settings"
-
 [shell]
-avatar_path = "/home/cherr/Pictures/Saved/Anime/✿͜𓏼  𓈒◌  🎀 mizuki akiyama 𓈒   Ი 𓈒ᰍ (1).jpeg"
+app_icon_color = "primary_container"
+avatar_path = "/home/cherr/Pictures/Saved/Anime/_ 𑁤 ݁˖𝐴n𝑔e𝑙i𝑐 ༉‧₊˚.jpeg"
+circular_avatar = false
 clipboard_auto_paste = "off"
 clipboard_history_max_entries = 500
-corner_radius_scale = 2.0
+corner_radius_scale = 0.0
 date_format = "%A, %d %B %Y"
-font_family = "Inter"
+font_family = "Inter Light"
 panel_anchor_bar = "Main"
 password_style = "random"
 polkit_agent = true
@@ -507,7 +498,6 @@ umbriel_audio_provider_enabled = true
     auto_paste = "off"
     category_icons_only = true
     layout = "simple"
-    search_position = "top"
 
         [shell.launcher.providers.calculator]
         global = true
@@ -523,17 +513,16 @@ umbriel_audio_provider_enabled = true
         prefix = "w"
 
     [shell.panel]
-    clipboard_placement = "attached"
+    control_center_placement = "floating"
+    control_center_position = "center"
     floating_offset = 6
-    launcher_placement = "attached"
     list_item_background = true
-    polkit_placement = "attached"
+    open_near_click_control_center = true
+    session_placement = "floating"
     session_position = "center"
     transparency_mode = "soft"
-
-    [shell.screen_corners]
-    enabled = true
-    size = 40
+    wallpaper_placement = "floating"
+    wallpaper_position = "center"
 
     [shell.screenshot]
     confirm_region = true
@@ -584,12 +573,13 @@ umbriel_audio_provider_enabled = true
     variant = "destructive"
 
     [shell.shadow]
+    alpha = 0.24999999441206455
     direction = "center"
 
     [shell.window_switcher]
     mru = true
     show_count = false
-    style = "grid"
+    style = "icons"
 
 [theme]
 builtin = "Rosé Pine"
@@ -612,13 +602,13 @@ transition = [ "diamond", "disc", "honeycomb", "melt", "pixel", "stripes", "wipe
     recursive = true
 
     [wallpaper.default]
-    path = "/home/cherr/Wallpapers/Project Sekai/Yoisaki Kanade/思い出を取り戻して_after_training.webp"
+    path = "/home/cherr/Wallpapers/Project Sekai/Yoisaki Kanade/鏡の中の、見知らぬわたし_after_training.webp"
 
     [wallpaper.last]
-    path = "/home/cherr/Wallpapers/Project Sekai/Yoisaki Kanade/思い出を取り戻して_after_training.webp"
+    path = "/home/cherr/Wallpapers/Project Sekai/Yoisaki Kanade/鏡の中の、見知らぬわたし_after_training.webp"
 
     [wallpaper.monitors.eDP-1]
-    path = "/home/cherr/Wallpapers/Project Sekai/Yoisaki Kanade/思い出を取り戻して_after_training.webp"
+    path = "/home/cherr/Wallpapers/Project Sekai/Yoisaki Kanade/鏡の中の、見知らぬわたし_after_training.webp"
 
 [widget.Icon_Workspace]
 color = "primary"
@@ -639,28 +629,10 @@ type = "media"
 
 [widget.Separator]
 color = "outline_variant"
+enabled = false
 interactive = false
 text = "|"
 type = "text"
-
-[widget.Win11_Battery]
-show_label = false
-type = "battery"
-
-[widget.Win11_Clock]
-format = "{:%H:%M\\n%m/%d/%Y}"
-type = "clock"
-
-[widget.Win11_Network]
-show_label = false
-type = "network"
-
-[widget.Win11_Notifications]
-type = "notifications"
-
-[widget.Win11_Volume]
-show_label = false
-type = "volume"
 
 [widget.active_window]
 color = "on_surface_variant"
@@ -783,10 +755,6 @@ type = "noctalia/screen_recorder:recorder"
 [widget.session]
 color = "error"
 
-[widget.settings_2]
-icon = "settings-2"
-type = "0rz0rz0rz/umbriel-settings:settings"
-
 [widget.status]
 type = "aristides/udiskie:status"
 
@@ -813,7 +781,9 @@ workspace_label_placement = "inside"
 color = "on_surface"
 
 [widget.tray]
+detached_panel = true
 drawer = true
+drawer_background_opacity = 0.90000000000000002
 drawer_columns = 5
 drawer_item_size = 18.0
 
