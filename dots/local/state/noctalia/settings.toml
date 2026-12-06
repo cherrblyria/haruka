@@ -117,6 +117,7 @@ enabled = true
     type = "google"
 
 [control_center]
+sidebar_section = "none"
 width = 800
 
     [[control_center.shortcuts]]
