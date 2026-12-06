@@ -613,13 +613,13 @@ transition = [ "diamond", "disc", "honeycomb", "melt", "pixel", "stripes", "wipe
     recursive = true
 
     [wallpaper.default]
-    path = "/home/cherr/Wallpapers/Project Sekai/Hatsune Miku/絶たれた糸_after_training.webp"
+    path = "/home/cherr/Wallpapers/Project Sekai/Yoisaki Kanade/まだ何も知らない_after_training.webp"
 
     [wallpaper.last]
-    path = "/home/cherr/Wallpapers/Project Sekai/Hatsune Miku/絶たれた糸_after_training.webp"
+    path = "/home/cherr/Wallpapers/Project Sekai/Yoisaki Kanade/まだ何も知らない_after_training.webp"
 
     [wallpaper.monitors.eDP-1]
-    path = "/home/cherr/Wallpapers/Project Sekai/Hatsune Miku/絶たれた糸_after_training.webp"
+    path = "/home/cherr/Wallpapers/Project Sekai/Yoisaki Kanade/まだ何も知らない_after_training.webp"
 
 [widget.Icon_Workspace]
 color = "primary"
