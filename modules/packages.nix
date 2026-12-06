@@ -5,7 +5,6 @@
   ...
 }:
 let
-  gamePkgs = inputs.nix-gaming.packages.${pkgs.stdenv.hostPlatform.system};
   spicePkgs = inputs.spicetify-nix.legacyPackages.${pkgs.stdenv.hostPlatform.system};
 in
 {
@@ -29,16 +28,8 @@ in
     brave-origin
 
     # Games
-    (gamePkgs.osu-stable.override {
-      tricks = [
-        "gdiplus"
-        "dotnet48"
-        "meiryo"
-      ];
-      useGameMode = true;
-      inherit (gamePkgs) wine-discord-ipc-bridge;
-    })
     inputs.freesmlauncher.packages.${pkgs.stdenv.hostPlatform.system}.default
+    lutris
 
     # Gnome-ish
     loupe

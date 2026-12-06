@@ -183,7 +183,16 @@ launcher_custom_image = "/home/cherr/haruka/assets/images/nix.png"
 launcher_custom_image_colorize = true
 launcher_position = "start"
 margin_edge = 6
-pinned = [ "dev.noctalia.luciole", "brave-origin", "kitty", "dev.zed.Zed", "md.obsidian.Obsidian", "spotify", "vesktop" ]
+pinned = [
+    "dev.noctalia.luciole",
+    "brave-origin",
+    "kitty",
+    "dev.zed.Zed",
+    "md.obsidian.Obsidian",
+    "spotify",
+    "vesktop",
+    "net.lutris.Lutris"
+]
 radius = 20
 reserve_space = false
 show_dots = true

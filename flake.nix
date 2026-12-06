@@ -53,11 +53,7 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    # Gaming
-    nix-gaming = {
-      url = "github:fufexan/nix-gaming";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
+    # Minecraft
     freesmlauncher.url = "github:FreesmTeam/FreesmLauncher";
   };
 
