@@ -144,11 +144,6 @@ enabled = true
 blur = false
 dim = 0.5
 
-[animation.windows_drag]
-stiffness = 1000.0
-damping = 100.0
-settle_after_pause_s = 0.2
-
 [animation.springs]
 
 [animation.beziers]
@@ -156,6 +151,10 @@ easeOutQuart = [0.17, 0.84, 0.44, 1]
 easeOutExpo = [0.19, 1, 0.22, 1]
 
 # --------------------------------------------------------------- hot corners
+
+[animation.windows_minimize]
+scale = 0.3
+
 [hot_corners.top_left]
 enabled = true
 delay_ms = 100
