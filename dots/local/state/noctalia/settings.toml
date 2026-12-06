@@ -121,7 +121,7 @@ warning_threshold = 30
 connection_notifications = true
 
 [brightness]
-minimum_brightness = 0.0099999997764825821
+minimum_brightness = 0.01
 
 [calendar]
 enabled = true
@@ -243,15 +243,7 @@ widget_order = [
     "lockscreen-login-box@test",
     "lockscreen-login-box@tablet",
     "lockscreen-login-box@sunshine",
-    "lockscreen-widget-0000000000000001",
-    "lockscreen-widget-0000000000000002",
-    "lockscreen-widget-0000000000000003",
-    "lockscreen-widget-0000000000000004",
-    "lockscreen-widget-0000000000000006",
-    "lockscreen-widget-0000000000000007",
-    "lockscreen-widget-0000000000000008",
-    "lockscreen-widget-0000000000000009",
-    "lockscreen-widget-000000000000000a"
+    "lockscreen-widget-000000000000000d"
 ]
 
     [lockscreen_widgets.grid]
@@ -263,7 +255,7 @@ widget_order = [
     box_height = 70.0
     box_width = 264.0
     cx = 1183.0
-    cy = 721.253662109375
+    cy = 720.0
     output = "eDP-1"
     placement_height = 768.0
     placement_width = 1366.0
@@ -375,172 +367,27 @@ widget_order = [
         show_unlock_hint = true
         show_weather = true
 
-    [lockscreen_widgets.widget.lockscreen-widget-0000000000000001]
-    box_height = 336.0
-    box_width = 208.0
-    cx = 1171.0
-    cy = 344.0
+    [lockscreen_widgets.widget.lockscreen-widget-000000000000000d]
+    box_height = 56.0
+    box_width = 384.0
+    cx = 282.10763549804688
+    cy = 268.55926513671875
     output = "eDP-1"
     placement_height = 768.0
     placement_width = 1366.0
-    rotation = 0.0
-    type = "media_player"
+    rotation = -0.0029134452342987061
+    type = "cherr/nowplaying:desktop"
 
-        [lockscreen_widgets.widget.lockscreen-widget-0000000000000001.settings]
-        album_art_background = false
-        audio_visualizer = false
-        background = true
-        background_opacity = 1.0
-        background_radius = 32
+        [lockscreen_widgets.widget.lockscreen-widget-000000000000000d.settings]
+        artist_color = "#4F4634"
+        background = false
         font_family = ""
-        layout = "horizontal"
+        font_size = 14
+        layout = "stacked"
         shadow = false
-
-    [lockscreen_widgets.widget.lockscreen-widget-0000000000000002]
-    box_height = 181.62161254882812
-    box_width = 208.00001525878906
-    cx = 1171.0
-    cy = 461.189208984375
-    output = "eDP-1"
-    placement_height = 768.0
-    placement_width = 1366.0
-    rotation = 0.0
-    type = "label"
-
-        [lockscreen_widgets.widget.lockscreen-widget-0000000000000002.settings]
-        background_opacity = 1.0
-        background_radius = 32
-        title = ""
-
-    [lockscreen_widgets.widget.lockscreen-widget-0000000000000003]
-    box_height = 304.0
-    box_width = 320.0
-    cx = 1170.995361328125
-    cy = 456.0
-    output = "eDP-1"
-    placement_height = 768.0
-    placement_width = 1366.0
-    rotation = 0.0
-    type = "label"
-
-        [lockscreen_widgets.widget.lockscreen-widget-0000000000000003.settings]
-        background = false
-        font_family = "CaskaydiaCove Nerd Font Mono"
-        shadow = false
-        title = ""
-
-    [lockscreen_widgets.widget.lockscreen-widget-0000000000000004]
-    box_height = 136.0
-    box_width = 120.0
-    cx = 1170.995361328125
-    cy = 456.0
-    output = "eDP-1"
-    placement_height = 768.0
-    placement_width = 1366.0
-    rotation = 3.0994415283203125e-05
-    type = "label"
-
-        [lockscreen_widgets.widget.lockscreen-widget-0000000000000004.settings]
-        background = false
-        color = "surface"
-        font_family = "CaskaydiaCove Nerd Font Mono"
-        shadow = false
-        title = ""
-
-    [lockscreen_widgets.widget.lockscreen-widget-0000000000000006]
-    box_height = 0.0
-    box_width = 0.0
-    cx = 1171.0
-    cy = 404.0
-    output = "eDP-1"
-    placement_height = 768.0
-    placement_width = 1366.0
-    rotation = 0.0
-    type = "button"
-
-        [lockscreen_widgets.widget.lockscreen-widget-0000000000000006.settings]
-        background = false
-        color = "surface"
-        command = "noctalia msg media next-player"
-        glyph = "layout-grid-filled"
-        label = ""
-        variant = "default"
-
-    [lockscreen_widgets.widget.lockscreen-widget-0000000000000007]
-    box_height = 0.0
-    box_width = 0.0
-    cx = 1223.0
-    cy = 456.0
-    output = "eDP-1"
-    placement_height = 768.0
-    placement_width = 1366.0
-    rotation = 0.0
-    type = "button"
-
-        [lockscreen_widgets.widget.lockscreen-widget-0000000000000007.settings]
-        background = false
-        color = "surface"
-        command = "noctalia msg media next"
-        glyph = "media-next"
-        label = ""
-        variant = "default"
-
-    [lockscreen_widgets.widget.lockscreen-widget-0000000000000008]
-    box_height = 0.0
-    box_width = 0.0
-    cx = 1119.0
-    cy = 456.0
-    output = "eDP-1"
-    placement_height = 768.0
-    placement_width = 1366.0
-    rotation = 0.0
-    type = "button"
-
-        [lockscreen_widgets.widget.lockscreen-widget-0000000000000008.settings]
-        background = false
-        color = "surface"
-        command = "noctalia msg media previous"
-        glyph = "media-prev"
-        label = ""
-        variant = "default"
-
-    [lockscreen_widgets.widget.lockscreen-widget-0000000000000009]
-    box_height = 0.0
-    box_width = 0.0
-    cx = 1183.0
-    cy = 508.0
-    output = "eDP-1"
-    placement_height = 768.0
-    placement_width = 1366.0
-    rotation = 0.0
-    type = "button"
-
-        [lockscreen_widgets.widget.lockscreen-widget-0000000000000009.settings]
-        background = false
-        color = "surface"
-        command = "noctalia msg media toggle"
-        glyph = "media-pause"
-        label = ""
-        variant = "default"
-
-    [lockscreen_widgets.widget.lockscreen-widget-000000000000000a]
-    box_height = 0.0
-    box_width = 0.0
-    cx = 1163.0
-    cy = 508.0
-    output = "eDP-1"
-    placement_height = 768.0
-    placement_width = 1366.0
-    rotation = 0.0
-    type = "button"
-
-        [lockscreen_widgets.widget.lockscreen-widget-000000000000000a.settings]
-        background = false
-        color = "surface"
-        command = "noctalia msg media toggle"
-        glyph = "media-play"
-        label = ""
-        variant = "default"
+        text_align = "center"
+        title_color = "#201B12"
+        width = 230
 
 [nightlight]
 enabled = true
@@ -616,7 +463,8 @@ enabled = [
     "nightwatch75/file-search",
     "noctalia/umbriel-companion",
     "0rz0rz0rz/umbriel-settings",
-    "noctalia/lyrics"
+    "noctalia/lyrics",
+    "cherr/nowplaying"
 ]
 
     [[plugins.source]]
@@ -641,7 +489,6 @@ clipboard_history_max_entries = 500
 corner_radius_scale = 2.0
 date_format = "%A, %d %B %Y"
 font_family = "Inter"
-lang = "th"
 panel_anchor_bar = "Main"
 password_style = "random"
 polkit_agent = true
@@ -759,21 +606,19 @@ wallpaper_scheme = "m3-content"
 directory = "/home/cherr/Wallpapers/Project Sekai"
 edge_smoothness = 0.0
 transition = [ "diamond", "disc", "honeycomb", "melt", "pixel", "stripes", "wipe" ]
-transition_on_startup = true
 
     [wallpaper.automation]
-    enabled = true
     pause_on_fullscreen = true
     recursive = true
 
     [wallpaper.default]
-    path = "/home/cherr/Wallpapers/Project Sekai/Asahina Mafuyu/本気のイカ焼きを味わって_after_training.webp"
+    path = "/home/cherr/Wallpapers/Project Sekai/Yoisaki Kanade/思い出を取り戻して_after_training.webp"
 
     [wallpaper.last]
-    path = "/home/cherr/Wallpapers/Project Sekai/Asahina Mafuyu/本気のイカ焼きを味わって_after_training.webp"
+    path = "/home/cherr/Wallpapers/Project Sekai/Yoisaki Kanade/思い出を取り戻して_after_training.webp"
 
     [wallpaper.monitors.eDP-1]
-    path = "/home/cherr/Wallpapers/Project Sekai/Asahina Mafuyu/本気のイカ焼きを味わって_after_training.webp"
+    path = "/home/cherr/Wallpapers/Project Sekai/Yoisaki Kanade/思い出を取り戻して_after_training.webp"
 
 [widget.Icon_Workspace]
 color = "primary"
