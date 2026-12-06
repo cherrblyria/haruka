@@ -307,6 +307,8 @@ enabled = true
 "Mod+Ctrl+Alt+Tab" = "column-move-tab-next"
 "Mod+Ctrl+Alt+Shift+ISO_Left_Tab" = "column-move-tab-previous"
 "Mod+Shift+G" = "column-toggle-tab-bar"
+"Mod+B" = "spawn noctalia msg panel-toggle control-center bluetooth"
+"Mod+A" = "spawn noctalia msg panel-toggle control-center audio"
 
 # -------------------------------------------------------------- window rules
 [[window_rule]]
