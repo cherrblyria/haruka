@@ -226,7 +226,8 @@ address = "Nakhon Pathom"
 [lockscreen]
 blur_intensity = 0.0
 edge_smoothness = 0.0
-tint_intensity = 0.0
+tint_color = "shadow"
+tint_intensity = 0.99999997764825821
 transition = [ "crt" ]
 transition_duration = 1000
 
@@ -249,8 +250,8 @@ widget_order = [
     [lockscreen_widgets.widget."lockscreen-login-box@eDP-1"]
     box_height = 70.0
     box_width = 264.0
-    cx = 1183.0
-    cy = 720.0
+    cx = 683.0
+    cy = 733.0
     output = "eDP-1"
     placement_height = 768.0
     placement_width = 1366.0
@@ -258,12 +259,12 @@ widget_order = [
     type = "login_box"
 
         [lockscreen_widgets.widget."lockscreen-login-box@eDP-1".settings]
-        background_color = "surface"
+        background_color = "shadow"
         background_opacity = 0.0
-        background_radius = 32.0
+        background_radius = 0.0
         center_password_text = true
-        input_opacity = 0.75
-        input_radius = 32.0
+        input_opacity = 1.0
+        input_radius = 0.0
         layout = "compact"
         show_caps_lock = true
         show_keyboard_layout = true
