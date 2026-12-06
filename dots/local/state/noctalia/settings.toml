@@ -17,12 +17,12 @@ order = [ "Main" ]
     capsule_border = "outline_variant"
     capsule_opacity = 0.24999999441206455
     center = [ "bar", "taskbar", "notifications" ]
-    compositor_blur = false
     concave_edge_corners = false
     end = [ "group:g2", "privacy", "lock_keys", "recorder", "group:g4", "group:g3", "battery" ]
     font_weight = 400
     layer = "auto"
-    margin_ends = 0
+    margin_edge = 6
+    margin_ends = 6
     panel_overlap = 0
     radius = 0
     start = [ "cat", "Media_Art", "group:g1" ]
@@ -150,21 +150,21 @@ widget_order = [ "desktop-widget-0000000000000006" ]
     box_height = 32.0
     box_width = 1360.0
     cx = 683.0
-    cy = 16.0
+    cy = 56.0
     flip_y = true
     output = "eDP-1"
     placement_height = 768.0
     placement_width = 1366.0
-    rotation = -0.0
+    rotation = 0.0
     type = "audio_visualizer"
 
         [desktop_widgets.widget.desktop-widget-0000000000000006.settings]
         background = false
         background_opacity = 0.75
-        bands = 72
+        bands = 108
         centered = false
-        color_1 = "on_surface"
-        color_2 = "on_surface_variant"
+        color_1 = "primary_container"
+        color_2 = "secondary_container"
         mirrored = true
         reversed = false
         show_wave = false
@@ -602,13 +602,13 @@ transition = [ "diamond", "disc", "honeycomb", "melt", "pixel", "stripes", "wipe
     recursive = true
 
     [wallpaper.default]
-    path = "/home/cherr/Wallpapers/Project Sekai/Yoisaki Kanade/鏡の中の、見知らぬわたし_after_training.webp"
+    path = "/home/cherr/Wallpapers/Project Sekai/Hatsune Miku/絶たれた糸_after_training.webp"
 
     [wallpaper.last]
-    path = "/home/cherr/Wallpapers/Project Sekai/Yoisaki Kanade/鏡の中の、見知らぬわたし_after_training.webp"
+    path = "/home/cherr/Wallpapers/Project Sekai/Hatsune Miku/絶たれた糸_after_training.webp"
 
     [wallpaper.monitors.eDP-1]
-    path = "/home/cherr/Wallpapers/Project Sekai/Yoisaki Kanade/鏡の中の、見知らぬわたし_after_training.webp"
+    path = "/home/cherr/Wallpapers/Project Sekai/Hatsune Miku/絶たれた糸_after_training.webp"
 
 [widget.Icon_Workspace]
 color = "primary"
