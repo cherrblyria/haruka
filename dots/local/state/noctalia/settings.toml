@@ -636,6 +636,7 @@ type = "text"
 
 [widget.Media_Art]
 album_art_only = true
+hide_when_no_media = true
 type = "media"
 
 [widget.Separator]
