@@ -1,4 +1,5 @@
 {
+  "diff_view_style": "unified",
   "restore_on_startup": "launchpad",
   "disable_ai": true,
   "active_pane_modifiers": {
