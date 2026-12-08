@@ -173,16 +173,15 @@ widget_order = [ "desktop-widget-0000000000000006" ]
 
 [dock]
 active_monitor_only = true
-auto_hide = true
+active_scale = 0.85000001266598701
 auto_hide_reveal_delay_ms = 100
-background_opacity = 0.54999998770654202
+background_opacity = 0.0
+cross_axis_padding = 0
 enabled = true
-icon_saturation = 0.47999998927116394
-inactive_opacity = 0.4999999888241291
-item_spacing = 13
-launcher_custom_image = "/home/cherr/haruka/assets/images/nix.png"
-launcher_custom_image_colorize = true
+icon_shadow = true
+launcher_icon = "snowflake"
 launcher_position = "start"
+main_axis_padding = 0
 margin_edge = 6
 pinned = [
     "dev.noctalia.luciole",
@@ -192,11 +191,13 @@ pinned = [
     "md.obsidian.Obsidian",
     "spotify",
     "vesktop",
+    "steam",
     "net.lutris.Lutris"
 ]
-radius = 20
+radius = 0
 reserve_space = false
 show_dots = true
+smart_auto_hide = true
 
 [hot_corners.bottom_left]
 command = "umbriel msg window-focus-left"
