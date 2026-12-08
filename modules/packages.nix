@@ -111,23 +111,18 @@ in
       enable = true;
       wayland = true;
       windowManagerPatch = true;
-      theme = spicePkgs.themes.text;
-      colorScheme = "RosePineDawn";
       enabledExtensions = with spicePkgs.extensions; [
         shuffle
         adblockify
         hidePodcasts
         aiBandBlocker
         copyToClipboard
-        autoSkipExplicit
       ];
       enabledCustomApps = with spicePkgs.apps; [
         lyricsPlus
-        ncsVisualizer
       ];
       enabledSnippets = [
         "pointer"
-        "prettyLyrics"
         "removeGradient"
         "modernScrollbar"
       ];
