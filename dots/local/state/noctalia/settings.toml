@@ -107,7 +107,7 @@ warning_threshold = 30
 connection_notifications = true
 
 [brightness]
-minimum_brightness = 0.01
+minimum_brightness = 0
 
 [calendar]
 enabled = true
@@ -514,7 +514,6 @@ enabled = [
     name = "community"
 
 [shell]
-app_icon_color = "primary_container"
 avatar_path = "/home/cherr/Pictures/Saved/Anime/_ 𑁤 ݁˖𝐴n𝑔e𝑙i𝑐 ༉‧₊˚.jpeg"
 circular_avatar = false
 clipboard_auto_paste = "off"
