@@ -27,10 +27,18 @@ xwayland_primary_output = "Chimei Innolux Corporation 0x14D1 Unknown"
 focus_at_startup = true
 bit_depth = 10
 workspaces = ["一", "二", "三", "四", "五", "六"]
-cyclic_workspaces = true
-position = [0, 0]
+position = [1280, 0]
+[output.second]
+workspaces = ["一"]
+transform = "normal"
+position = [0, 48]
+tearing = true
+scale = 1.5
+mode = "1920x1080@0"
+[output.second.layout]
+mode = "master"
 
-# --------------------------------------------------------------------- input
+
 [input.keyboard]
 layout = "us,th"
 repeat_delay = 400
