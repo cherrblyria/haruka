@@ -125,6 +125,10 @@ zoom = 0.3
 titles = true
 close_buttons = false
 shortcut_keys = "sdfjkl"
+[overview.spread]
+all_workspaces = false
+all_outputs = false
+
 
 # ----------------------------------------------------------------- animation
 [animation]
@@ -138,10 +142,6 @@ style = "zoom"
 style = "zoom"
 
 [animation.workspaces]
-curve = "easeOutExpo"
-duration_ms = 600
-
-[animation.overview]
 curve = "easeOutExpo"
 duration_ms = 600
 
@@ -163,6 +163,10 @@ easeOutExpo = [0.19, 1, 0.22, 1]
 [animation.windows_minimize]
 scale = 0.3
 
+[animation.overview]
+duration_ms = 600
+curve = "easeOutExpo"
+
 [hot_corners.top_left]
 enabled = true
 delay_ms = 100
@@ -182,7 +186,7 @@ enabled = true
 "Ctrl+Alt+Delete" = { action = "spawn noctalia msg panel-toggle session" }
 "Ctrl+Print" = { action = "spawn noctalia msg plugin noctalia/screen_recorder:service all toggle", allow_when_locked = true }
 "Ctrl+Shift+Escape" = { action = "spawn noctalia msg panel-toggle control-center system" }
-"Mod" = { action = "spawn noctalia msg panel-toggle launcher" }
+"Mod" = "overview-toggle spread"
 "Mod+1" = { action = "workspace-switch 1" }
 "Mod+2" = { action = "workspace-switch 2" }
 "Mod+3" = { action = "workspace-switch 3" }
@@ -308,7 +312,6 @@ enabled = true
 "Mod+Shift+S" = { action = "spawn noctalia msg panel-toggle noctalia/umbriel-companion:panel" }
 "Mod+Shift+C" = { action = "spawn noctalia msg color-pick" }
 "Mod+O" = { action = "overview-toggle spread" }
-"Mod+Ctrl+W" = "overview-open spread"
 "Mod+G" = "column-toggle-tabbed"
 "Mod+Alt+Tab" = "column-focus-tab-next"
 "Mod+Alt+Shift+ISO_Left_Tab" = "column-focus-tab-previous"
