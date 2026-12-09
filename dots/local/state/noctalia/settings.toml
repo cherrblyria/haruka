@@ -44,7 +44,7 @@ order = [ "Main" ]
         enabled = true
         fill = "surface_container"
         id = "g4"
-        members = [ "tray", "Separator", "status", "Separator", "brightness", "volume" ]
+        members = [ "tray", "status", "brightness", "volume" ]
         opacity = 0.0
         padding = 0.0
 
@@ -199,6 +199,9 @@ reserve_space = false
 show_dots = true
 smart_auto_hide = true
 
+[hooks]
+started = "umbriel msg overview-toggle spread; noctalia msg notification-show \"Welcome back ~\" \"I've been waiting for you <3\""
+
 [hot_corners.bottom_left]
 command = "umbriel msg window-focus-left"
 
@@ -226,10 +229,9 @@ pre_action_fade_seconds = 0
 address = "Nakhon Pathom"
 
 [lockscreen]
-blur_intensity = 0.0
+blur_intensity = 0.24999999441206455
 edge_smoothness = 0.0
-tint_color = "shadow"
-tint_intensity = 0.99999997764825821
+tint_intensity = 0.099999997764825821
 transition = [ "crt" ]
 transition_duration = 1000
 
@@ -242,7 +244,12 @@ widget_order = [
     "lockscreen-login-box@tablet",
     "lockscreen-login-box@sunshine",
     "lockscreen-widget-000000000000000d",
-    "lockscreen-login-box@second"
+    "lockscreen-login-box@second",
+    "lockscreen-widget-000000000000000e",
+    "lockscreen-widget-000000000000000f",
+    "lockscreen-widget-0000000000000010",
+    "lockscreen-widget-0000000000000011",
+    "lockscreen-widget-0000000000000012"
 ]
 
     [lockscreen_widgets.grid]
@@ -253,8 +260,8 @@ widget_order = [
     [lockscreen_widgets.widget."lockscreen-login-box@eDP-1"]
     box_height = 70.0
     box_width = 264.0
-    cx = 683.0
-    cy = 733.0
+    cx = 1219.23828125
+    cy = 718.12109375
     output = "eDP-1"
     placement_height = 768.0
     placement_width = 1366.0
@@ -417,6 +424,100 @@ widget_order = [
         title_color = "#201B12"
         width = 230
 
+    [lockscreen_widgets.widget.lockscreen-widget-000000000000000e]
+    box_height = 136.0
+    box_width = 408.0
+    cx = 683.0
+    cy = 276.0
+    output = "eDP-1"
+    placement_height = 768.0
+    placement_width = 1366.0
+    rotation = 0.0
+    type = "clock"
+
+        [lockscreen_widgets.widget.lockscreen-widget-000000000000000e.settings]
+        background = false
+        center_text = true
+        clock_style = "digital"
+        color = "on_surface"
+        font_family = "Unifont"
+        shadow = false
+
+    [lockscreen_widgets.widget.lockscreen-widget-000000000000000f]
+    box_height = 32.0
+    box_width = 176.0
+    cx = 675.0
+    cy = 344.0
+    output = "eDP-1"
+    placement_height = 768.0
+    placement_width = 1366.0
+    rotation = 0.0
+    type = "clock"
+
+        [lockscreen_widgets.widget.lockscreen-widget-000000000000000f.settings]
+        background = false
+        center_text = true
+        clock_style = "digital"
+        font_family = "Unifont"
+        format = "{:%a %d %b}"
+        shadow = false
+
+    [lockscreen_widgets.widget.lockscreen-widget-0000000000000010]
+    box_height = 0.0
+    box_width = 0.0
+    cx = 683.0
+    cy = 664.0
+    output = "eDP-1"
+    placement_height = 768.0
+    placement_width = 1366.0
+    rotation = 0.0
+    type = "noctalia/lyrics:desktop"
+
+        [lockscreen_widgets.widget.lockscreen-widget-0000000000000010.settings]
+        active_color = "on_surface"
+        background = false
+        color = "outline_variant"
+        hide_when_no_media = true
+        line_count = 5
+        shadow = false
+        width = 642
+
+    [lockscreen_widgets.widget.lockscreen-widget-0000000000000011]
+    box_height = 0.0
+    box_width = 0.0
+    cx = 172.0
+    cy = 688.0
+    output = "eDP-1"
+    placement_height = 768.0
+    placement_width = 1366.0
+    rotation = 0.0
+    type = "media_player"
+
+        [lockscreen_widgets.widget.lockscreen-widget-0000000000000011.settings]
+        album_art_background = false
+        audio_visualizer = true
+        background = false
+        layout = "horizontal"
+        shadow = false
+
+    [lockscreen_widgets.widget.lockscreen-widget-0000000000000012]
+    box_height = 56.0
+    box_width = 240.0
+    cx = 1219.0
+    cy = 668.0
+    output = "eDP-1"
+    placement_height = 768.0
+    placement_width = 1366.0
+    rotation = -0.0
+    type = "audio_visualizer"
+
+        [lockscreen_widgets.widget.lockscreen-widget-0000000000000012.settings]
+        background = false
+        bands = 16
+        centered = false
+        mirrored = true
+        show_when_idle = false
+
 [nightlight]
 enabled = true
 temperature_night = 5400
@@ -521,12 +622,14 @@ clipboard_history_max_entries = 500
 corner_radius_scale = 0.0
 date_format = "%A, %d %B %Y"
 font_family = "Inter Light"
+lang = "th"
 panel_anchor_bar = "Main"
 password_style = "random"
 polkit_agent = true
 screen_time_enabled = true
 settings_expand_all_groups = true
 umbriel_audio_provider_enabled = true
+umbriel_overview_close_on_launch_enabled = true
 
     [shell.animation]
     speed = 0.60000000894069672
@@ -619,40 +722,44 @@ umbriel_audio_provider_enabled = true
 
     [shell.window_switcher]
     mru = true
-    show_count = false
-    style = "icons"
+    show_all_outputs = false
+    style = "grid"
 
 [theme]
 builtin = "Rosé Pine"
 community_palette = "Monochrome"
 mode = "light"
 source = "wallpaper"
-wallpaper_scheme = "m3-content"
+wallpaper_scheme = "muted"
 
     [theme.templates]
     builtin_ids = [ "btop", "cava", "gtk3", "gtk4", "kcolorscheme", "kitty", "luciole", "qt", "umbriel" ]
-    community_ids = [ "discord", "zed", "papirus-icons", "lazygit", "yazi" ]
+    community_ids = [ "discord", "papirus-icons", "yazi" ]
 
 [wallpaper]
 directory = "/home/cherr/Wallpapers/Project Sekai"
+directory_dark = "/home/cherr/Wallpapers/Dark/Project Sekai"
+directory_light = "/home/cherr/Wallpapers/Light/Project Sekai"
 edge_smoothness = 0.0
 transition = [ "diamond", "disc", "honeycomb", "melt", "pixel", "stripes", "wipe" ]
+transition_on_startup = true
 
     [wallpaper.automation]
+    enabled = true
     pause_on_fullscreen = true
     recursive = true
 
     [wallpaper.default]
-    path = "/home/cherr/Wallpapers/Project Sekai/Asahina Mafuyu/あたたかな時間_after_training.webp"
+    path = "/home/cherr/Wallpapers/Light/Project Sekai/Yoisaki Kanade/想定外のスピード！？_after_training.webp"
 
     [wallpaper.last]
-    path = "/home/cherr/Wallpapers/Project Sekai/Asahina Mafuyu/あたたかな時間_after_training.webp"
+    path = "/home/cherr/Wallpapers/Light/Project Sekai/Yoisaki Kanade/想定外のスピード！？_after_training.webp"
 
     [wallpaper.monitors.eDP-1]
-    path = "/home/cherr/Wallpapers/Project Sekai/Asahina Mafuyu/あたたかな時間_after_training.webp"
+    path = "/home/cherr/Wallpapers/Light/Project Sekai/Yoisaki Kanade/想定外のスピード！？_after_training.webp"
 
     [wallpaper.monitors.second]
-    path = "/home/cherr/Wallpapers/Project Sekai/Asahina Mafuyu/あたたかな時間_after_training.webp"
+    path = "/home/cherr/Wallpapers/Light/Project Sekai/Akiyama Mizuki/気づいてしまった想い_normal.webp"
 
 [widget.Icon_Workspace]
 color = "primary"
@@ -674,7 +781,7 @@ type = "media"
 
 [widget.Separator]
 color = "outline_variant"
-enabled = false
+font_family = "CaskaydiaCove Nerd Font"
 interactive = false
 text = "|"
 type = "text"
@@ -716,7 +823,7 @@ type = "noctalia/lyrics:bar"
     back = "exec noctalia msg plugin noctalia/lyrics:service all offset -200"
     forward = "exec noctalia msg plugin noctalia/lyrics:service all offset +200"
     left = "panel-toggle control-center media"
-    middle = "exec noctalia msg plugin noctalia/lyrics:service all offset reset"
+    middle = "exec noctalia msg plugin noctalia/lyrics:service all status"
     scroll_down = "media volume-down 5"
     scroll_up = "media volume-up 5"
 

@@ -31,7 +31,7 @@
 
 - No test suite, CI/workflows, git hooks, or `opencode.json`; don't assume hidden automation. `nix flake show` (quick) and `nix flake check` (from repo root, evaluates only) are the cheap sanity checks; neither catches build/runtime failures.
 - Apply: `nh os test` (temporary) / `nh os switch` (persistent); works from any directory because `programs.nh.flake = ~/haruka`. Equivalent: `nixos-rebuild test|switch --flake .#yozora` from repo root.
-- Format touched Nix files with `nixfmt`; `nixfmt --check` fails on generated `hardware-configuration.nix`, so don't format that one. `.prettierrc` (`trailingComma: none`) is editor config only — no Prettier dependency/script.
+- Format touched Nix files with `nixfmt` (no flake `formatter` output / `nix fmt`); `nixfmt --check` fails on generated `hardware-configuration.nix`, so don't format that one. `.prettierrc` (`trailingComma: none`) is editor config only — no Prettier dependency/script.
 - Build/VM artifacts are gitignored (`result`, `result-*`, `.direnv`, `**/.nixos-test-history`, `**/*.qcow2`); don't commit them. A `result` symlink in the repo root is a build output.
 
 ## Commit messages
