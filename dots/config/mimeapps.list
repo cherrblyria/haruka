@@ -28,6 +28,7 @@ video/x-matroska=org.gnome.Showtime.desktop;
 video/ogg=org.gnome.Showtime.desktop;
 text/x-c++src=dev.zed.Zed.desktop
 application/json=dev.zed.Zed.desktop
+x-scheme-handler/discord-1216669957799018608=discord-1216669957799018608.desktop
 
 [Added Associations]
 application/pdf=org.gnome.Papers.desktop
