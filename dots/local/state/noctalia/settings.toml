@@ -730,7 +730,7 @@ builtin = "Rosé Pine"
 community_palette = "Monochrome"
 mode = "light"
 source = "wallpaper"
-wallpaper_scheme = "muted"
+wallpaper_scheme = "m3-content"
 
     [theme.templates]
     builtin_ids = [ "btop", "cava", "gtk3", "gtk4", "kcolorscheme", "kitty", "luciole", "qt", "umbriel" ]
