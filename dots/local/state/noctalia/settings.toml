@@ -82,7 +82,7 @@ order = [ "Main" ]
         border = ""
         border_width = 0.0
         enabled = true
-        fill = "surface"
+        fill = "surface_container"
         id = "g1"
         members = [ "bar_2", "media" ]
         opacity = 0.0
@@ -811,9 +811,8 @@ icon_color = "outline_variant"
 type = "noctalia/umbriel-companion:bar"
 
 [widget.bar_2]
+active_color = "on_surface"
 auto_size = true
-color = "outline_variant"
-display_mode = "lyrics"
 hide_when_loading = true
 hide_when_no_lyrics = true
 show_glyph = false
@@ -822,7 +821,6 @@ type = "noctalia/lyrics:bar"
     [widget.bar_2.actions]
     back = "exec noctalia msg plugin noctalia/lyrics:service all offset -200"
     forward = "exec noctalia msg plugin noctalia/lyrics:service all offset +200"
-    left = "panel-toggle control-center media"
     middle = "exec noctalia msg plugin noctalia/lyrics:service all status"
     scroll_down = "media volume-down 5"
     scroll_up = "media volume-up 5"
