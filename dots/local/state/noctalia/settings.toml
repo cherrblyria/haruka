@@ -750,13 +750,13 @@ transition_on_startup = true
     recursive = true
 
     [wallpaper.default]
-    path = "/home/cherr/Wallpapers/Light/Project Sekai/Yoisaki Kanade/想定外のスピード！？_after_training.webp"
+    path = "/home/cherr/Wallpapers/Light/Project Sekai/Asahina Mafuyu/Happy Birthday！！_normal.webp"
 
     [wallpaper.last]
-    path = "/home/cherr/Wallpapers/Light/Project Sekai/Yoisaki Kanade/想定外のスピード！？_after_training.webp"
+    path = "/home/cherr/Wallpapers/Light/Project Sekai/Asahina Mafuyu/Happy Birthday！！_normal.webp"
 
     [wallpaper.monitors.eDP-1]
-    path = "/home/cherr/Wallpapers/Light/Project Sekai/Yoisaki Kanade/想定外のスピード！？_after_training.webp"
+    path = "/home/cherr/Wallpapers/Light/Project Sekai/Asahina Mafuyu/Happy Birthday！！_normal.webp"
 
     [wallpaper.monitors.second]
     path = "/home/cherr/Wallpapers/Light/Project Sekai/Akiyama Mizuki/気づいてしまった想い_normal.webp"
