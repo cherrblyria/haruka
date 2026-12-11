@@ -29,6 +29,7 @@ in
 
     # Games
     inputs.freesmlauncher.packages.${pkgs.stdenv.hostPlatform.system}.default
+    osu-lazer-bin
     lutris
 
     # Gnome-ish
