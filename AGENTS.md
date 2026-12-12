@@ -29,8 +29,8 @@
 
 ## Commands
 
-- No test suite, CI/workflows, git hooks, or `opencode.json`; don't assume hidden automation. `nix flake show` (quick) and `nix flake check` (from repo root, evaluates only) are the cheap sanity checks; neither catches build/runtime failures.
-- Apply: `nh os test` (temporary) / `nh os switch` (persistent); works from any directory because `programs.nh.flake = ~/haruka`. Equivalent: `nixos-rebuild test|switch --flake .#yozora` from repo root.
+- No test suite, CI/workflows, git hooks, Makefile/justfile, or `opencode.json`; don't assume hidden automation. `nix flake show` (quick) and `nix flake check` (from repo root, evaluates only) are the cheap sanity checks; neither catches build/runtime failures.
+- Apply: `nh os test` (temporary) / `nh os switch` (persistent); works from any directory because `programs.nh.flake = ~/haruka` (`modules/packages.nix`). Equivalent: `nixos-rebuild test|switch --flake .#yozora` from repo root.
 - Format touched Nix files with `nixfmt` (no flake `formatter` output / `nix fmt`); `nixfmt --check` fails on generated `hardware-configuration.nix`, so don't format that one. `.prettierrc` (`trailingComma: none`) is editor config only — no Prettier dependency/script.
 - Build/VM artifacts are gitignored (`result`, `result-*`, `.direnv`, `**/.nixos-test-history`, `**/*.qcow2`); don't commit them. A `result` symlink in the repo root is a build output.
 
@@ -50,7 +50,7 @@ Use Conventional Commits: `<type>(<scope>): <imperative summary>`.
 
 ## Don't break
 
-- Keep the three Cachix `extra-substituters` + `extra-trusted-public-keys` in `flake.nix` and `nix.settings.accept-flake-config = true` in `modules/system.nix`; together they trust caches and avoid source builds.
+- Keep the two Cachix `extra-substituters` + `extra-trusted-public-keys` in `flake.nix` and `nix.settings.accept-flake-config = true` in `modules/system.nix`; together they trust caches and avoid source builds.
 - `nixpkgs.config.allowUnfree = true` is deliberate (Steam, Proton GE, Obsidian, Brave).
 - `system.stateVersion` and `home.stateVersion` are both `26.11`; keep in sync, bump only for an intentional migration.
 - `networking.firewall.enable = false` and `initialPassword = "password"` are intentional single-machine choices; don't "harden" them in unrelated edits.
