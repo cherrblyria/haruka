@@ -4,12 +4,10 @@
   nixConfig = {
     extra-substituters = [
       "https://noctalia.cachix.org"
-      "https://nix-gaming.cachix.org"
       "https://freesmlauncher.cachix.org"
     ];
     extra-trusted-public-keys = [
       "noctalia.cachix.org-1:pCOR47nnMEo5thcxNDtzWpOxNFQsBRglJzxWPp3dkU4="
-      "nix-gaming.cachix.org-1:nbjlureqMbRAxR1gJ/f3hxemL9svXaZF/Ees8vCUUs4="
       "freesmlauncher.cachix.org-1:Jcp5Q9wiLL+EDv8Mh7c6L9xGk+lXr7/otpKxMOuBuDs="
     ];
   };
@@ -24,7 +22,7 @@
 
     # Noctalia
     umbriel = {
-      url = "github:noctalia-dev/umbriel/cachix";
+      url = "github:noctalia-dev/umbriel/v1.0.0";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     umbrielmod = {
@@ -32,11 +30,11 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     luciole = {
-      url = "github:noctalia-dev/luciole/v1.0.0";
+      url = "github:noctalia-dev/luciole/v1.1.0";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     noctalia = {
-      url = "github:noctalia-dev/noctalia/0d4a48d1bc9f95ae8d0e0947af2cd7cba083175d";
+      url = "github:noctalia-dev/noctalia/e5c771ee5f3956628a093ed2b9e2f89224aded33";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     noctalia-greeter = {

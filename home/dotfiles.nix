@@ -8,7 +8,6 @@
     "zed/settings.json".source = mkSymlink "config/zed/settings.json"; # Zed
     "umbriel/config.toml".source = mkSymlink "config/umbriel/config.toml"; # Umbriel
     "fastfetch/config.jsonc".source = mkSymlink "config/fastfetch/config.jsonc"; # Fastfetch
-    "OpenTabletDriver/settings.json".source = mkSymlink "config/OpenTabletDriver/settings.json";
 
     # Yazi
     "yazi/yazi.toml".source = mkSymlink "config/yazi/yazi.toml";

@@ -201,6 +201,7 @@ smart_auto_hide = true
 
 [hooks]
 started = "umbriel msg overview-toggle spread; noctalia msg notification-show \"Welcome back ~\" \"I've been waiting for you <3\""
+wallpaper_changed = "ln -sf \"$NOCTALIA_WALLPAPER_PATH\" \"$HOME\"/.cache/wallpaper.png"
 
 [hot_corners.bottom_left]
 command = "umbriel msg window-focus-left"
@@ -249,7 +250,8 @@ widget_order = [
     "lockscreen-widget-000000000000000f",
     "lockscreen-widget-0000000000000010",
     "lockscreen-widget-0000000000000011",
-    "lockscreen-widget-0000000000000012"
+    "lockscreen-widget-0000000000000012",
+    "lockscreen-widget-0000000000000013"
 ]
 
     [lockscreen_widgets.grid]
@@ -428,7 +430,7 @@ widget_order = [
     box_height = 136.0
     box_width = 408.0
     cx = 683.0
-    cy = 276.0
+    cy = 303.87890625
     output = "eDP-1"
     placement_height = 768.0
     placement_width = 1366.0
@@ -447,7 +449,7 @@ widget_order = [
     box_height = 32.0
     box_width = 176.0
     cx = 675.0
-    cy = 344.0
+    cy = 366.0
     output = "eDP-1"
     placement_height = 768.0
     placement_width = 1366.0
@@ -458,6 +460,7 @@ widget_order = [
         background = false
         center_text = true
         clock_style = "digital"
+        color = "on_surface_variant"
         font_family = "Unifont"
         format = "{:%a %d %b}"
         shadow = false
@@ -466,7 +469,7 @@ widget_order = [
     box_height = 0.0
     box_width = 0.0
     cx = 683.0
-    cy = 705.0
+    cy = 683.12109375
     output = "eDP-1"
     placement_height = 768.0
     placement_width = 1366.0
@@ -477,6 +480,7 @@ widget_order = [
         active_color = "on_surface"
         background = false
         color = "on_surface_variant"
+        hide_when_idle = false
         hide_when_no_media = true
         line_count = 3
         shadow = false
@@ -485,8 +489,8 @@ widget_order = [
     [lockscreen_widgets.widget.lockscreen-widget-0000000000000011]
     box_height = 0.0
     box_width = 0.0
-    cx = 172.0
-    cy = 692.0
+    cx = 178.0
+    cy = 686.12109375
     output = "eDP-1"
     placement_height = 768.0
     placement_width = 1366.0
@@ -497,6 +501,8 @@ widget_order = [
         album_art_background = false
         audio_visualizer = true
         background = false
+        font_family = "Unifont"
+        hide_when_no_media = true
         layout = "horizontal"
         shadow = false
 
@@ -517,6 +523,23 @@ widget_order = [
         centered = false
         mirrored = true
         show_when_idle = false
+
+    [lockscreen_widgets.widget.lockscreen-widget-0000000000000013]
+    box_height = 64.0
+    box_width = 128.0
+    cx = 1287.23828125
+    cy = 48.0
+    output = "eDP-1"
+    placement_height = 768.0
+    placement_width = 1366.0
+    rotation = 0.0
+    type = "weather"
+
+        [lockscreen_widgets.widget.lockscreen-widget-0000000000000013.settings]
+        background = false
+        color = "on_surface_variant"
+        font_family = "Unifont"
+        shadow = false
 
 [nightlight]
 enabled = true
@@ -578,6 +601,10 @@ panel_position = "center"
 
 [plugin_settings."noctalia/wallhaven"]
 download_dir = "/home/cherr/Wallpapers/Wallheaven"
+
+[plugin_settings."noctalia/wallpaper_depth"]
+manager_placement = "floating"
+threshold = 35
 
 [plugin_settings."noctalia/world_clock"]
 panel_placement = "floating"
@@ -745,18 +772,17 @@ transition = [ "diamond", "disc", "honeycomb", "melt", "pixel", "stripes", "wipe
 transition_on_startup = true
 
     [wallpaper.automation]
-    enabled = true
     pause_on_fullscreen = true
     recursive = true
 
     [wallpaper.default]
-    path = "/home/cherr/Wallpapers/Light/Project Sekai/Asahina Mafuyu/Happy Birthday！！_normal.webp"
+    path = "/home/cherr/Wallpapers/Light/Project Sekai/Shinonome Ena/諦めたくないから_after_training.webp"
 
     [wallpaper.last]
-    path = "/home/cherr/Wallpapers/Light/Project Sekai/Asahina Mafuyu/Happy Birthday！！_normal.webp"
+    path = "/home/cherr/Wallpapers/Light/Project Sekai/Shinonome Ena/諦めたくないから_after_training.webp"
 
     [wallpaper.monitors.eDP-1]
-    path = "/home/cherr/Wallpapers/Light/Project Sekai/Asahina Mafuyu/Happy Birthday！！_normal.webp"
+    path = "/home/cherr/Wallpapers/Light/Project Sekai/Shinonome Ena/諦めたくないから_after_training.webp"
 
     [wallpaper.monitors.second]
     path = "/home/cherr/Wallpapers/Light/Project Sekai/Akiyama Mizuki/気づいてしまった想い_normal.webp"
@@ -878,8 +904,6 @@ show_scroll_lock = true
 
 [widget.media]
 art_size = 20
-artist_first = true
-color = "on_surface_variant"
 hide_album_art = true
 hide_when_no_media = true
 max_length = 350
