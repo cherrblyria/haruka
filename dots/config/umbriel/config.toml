@@ -1,14 +1,3 @@
-scratchpad = []
-input.device = []
-
-# ------------------------------------------------------------------ includes
-[include]
-files = [
-    "shaders/community/screen/vignette/effect.toml",
-    "shaders/community/screen/film-grain/effect.toml",
-    "shaders/community/screen/christmas-snow/effect.toml",
-]
-
 [include.optional]
 files = ["noctalia.toml"]
 
@@ -24,20 +13,8 @@ xwayland_primary_output = "Chimei Innolux Corporation 0x14D1 Unknown"
 
 # ------------------------------------------------------------------- outputs
 [output."Chimei Innolux Corporation 0x14D1 Unknown"]
-focus_at_startup = true
 bit_depth = 10
 workspaces = ["一", "二", "三", "四", "五", "六"]
-position = [1280, 0]
-[output.second]
-workspaces = ["一"]
-transform = "normal"
-position = [0, 48]
-tearing = true
-scale = 1.5
-mode = "1920x1080@0"
-[output.second.layout]
-mode = "master"
-
 
 [input.keyboard]
 layout = "us,th"
@@ -65,6 +42,10 @@ hide_timeout_ms = 5000
 hide_on_touch = true
 
 # -------------------------------------------------------------------- colors
+
+[input.drag_edge_scroll]
+max_speed = 3000.0
+
 [colors.overview]
 workspace_background = "#00000044"
 
@@ -113,6 +94,11 @@ center_on_overview_select = true
 middle_click_closes = true
 
 # ---------------------------------------------------------------- workspaces
+
+
+[layout.stacking.drop_zone_actions]
+top = "maximize"
+
 [workspaces]
 back_and_forth = true
 empty_above = false
@@ -120,11 +106,11 @@ empty_above = false
 # ------------------------------------------------------------------ overview
 [overview]
 background_blur = false
-workspace_wallpaper = false
 zoom = 0.3
 titles = true
 close_buttons = false
 shortcut_keys = "sdfjkl"
+workspace_wallpaper = false
 [overview.spread]
 all_workspaces = false
 all_outputs = false
@@ -149,7 +135,6 @@ duration_ms = 600
 enabled = true
 
 [animation.scratchpad]
-blur = false
 dim = 0.5
 
 [animation.springs]
@@ -187,15 +172,12 @@ enabled = true
 "Ctrl+Print" = { action = "spawn noctalia msg plugin noctalia/screen_recorder:service all toggle", allow_when_locked = true }
 "Ctrl+Shift+Escape" = { action = "spawn noctalia msg panel-toggle control-center system" }
 "Mod" = "overview-toggle spread"
-"Mod+1" = { action = "workspace-switch 1" }
-"Mod+2" = { action = "workspace-switch 2" }
-"Mod+3" = { action = "workspace-switch 3" }
-"Mod+4" = { action = "workspace-switch 4" }
-"Mod+5" = { action = "workspace-switch 5" }
-"Mod+6" = { action = "workspace-switch 6" }
-"Mod+7" = { action = "workspace-switch 7" }
-"Mod+8" = { action = "workspace-switch 8" }
-"Mod+9" = { action = "workspace-switch 9" }
+"Mod+1" = "workspace-switch 一"
+"Mod+2" = "workspace-switch 二"
+"Mod+3" = "workspace-switch 三"
+"Mod+4" = "workspace-switch 四"
+"Mod+5" = "workspace-switch 五"
+"Mod+6" = "workspace-switch 六"
 "Mod+Alt+L" = { action = "spawn noctalia msg session lock", allow_when_locked = true }
 "Mod+Alt+W" = { action = "spawn noctalia msg wallpaper-random", allow_when_locked = true }
 "Mod+C" = { action = "spawn umbriel msg column-center; umbriel msg window-center" }
@@ -312,9 +294,9 @@ enabled = true
 "Mod+O" = { action = "overview-toggle spread" }
 "Mod+G" = "column-toggle-tabbed"
 "Mod+Alt+Tab" = "column-focus-tab-next"
-"Mod+Alt+Shift+ISO_Left_Tab" = "column-focus-tab-previous"
+"Mod+Alt+Shift+Tab" = "column-focus-tab-previous"
 "Mod+Ctrl+Alt+Tab" = "column-move-tab-next"
-"Mod+Ctrl+Alt+Shift+ISO_Left_Tab" = "column-move-tab-previous"
+"Mod+Ctrl+Alt+Shift+Tab" = "column-move-tab-previous"
 "Mod+Shift+G" = "column-toggle-tab-bar"
 "Mod+B" = "spawn noctalia msg panel-toggle control-center bluetooth"
 "Mod+A" = "spawn noctalia msg panel-toggle control-center audio"
@@ -334,7 +316,6 @@ blur = true
 shadow = false
 match = { is_floating = false }
 
-# GUI rule name: stacking
 [[window_rule]]
 match.layout = "stacking"
 title_bar = "negotiated"
@@ -377,22 +358,18 @@ match = { app_id = "^org\\.gnome\\.NautilusPreviewer$" }
 default_floating = true
 match = { app_id = "^org\\.gnome\\.clocks$" }
 
-# GUI rule name: blender (app id) ^Preferences$ (title)
 [[window_rule]]
 default_floating = true
 match = { app_id = "^blender$", title = "^Preferences$" }
 
-# GUI rule name: staem (app id) ^Friends List$ (title)
 [[window_rule]]
 default_floating = true
 match = { app_id = "^steam$", title = "^Friends List$" }
 
-# GUI rule name: steam (app id) ^(.*)\s-\sChat$ (title)
 [[window_rule]]
 default_floating = true
 match = { app_id = "^steam$", title = "^(.*)\\s-\\sChat$" }
 
-# GUI rule name: steam (app id) ^Steam\sBig\sPicture\sMode$ (title)
 [[window_rule]]
 match = { app_id = "^steam$", title = "^Steam\\sBig\\sPicture\\sMode$" }
 default_fullscreen = true
@@ -405,26 +382,19 @@ match = { app_id = "^org\\.keepassxc\\.KeePassXC$" }
 block_capture = true
 match = { app_id = "^org\\.gnome\\.World\\.Secrets$" }
 
-# GUI rule name: Seahorse (app id)
 [[window_rule]]
 block_capture = true
 match = { app_id = "^org\\.gnome\\.seahorse\\.Application$" }
 
-# GUI rule name: Bitwarden
 [[window_rule]]
 default_floating = true
 block_capture = true
 match = { app_id = "^brave-nngceckbapebfimnlniiiahkandclblb-Default$" }
 
 # --------------------------------------------------------------- layer rules
-# GUI rule name: bar-[^"]+
 [[layer_rule]]
 match.namespace = "^noctalia-(notification|dock|panel|attached-panel|osd|desktop-widget-[^\"]*)$"
 blur_ignore_alpha = 0.5
 blur_popups = true
 blur_optimized = false
 blur = true
-
-[effects]
-max_fps = 12
-
