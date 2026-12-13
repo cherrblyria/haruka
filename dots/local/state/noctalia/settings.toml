@@ -2,6 +2,7 @@ config_version = 20
 
 [audio]
 enable_sounds = true
+sound_theme = "blue-archive-sounds"
 sound_volume = 0.89999997988343239
 spectrum_frame_rate = 30
 
@@ -18,7 +19,7 @@ order = [ "Main" ]
     capsule_opacity = 0.24999999441206455
     center = [ "bar", "taskbar", "notifications" ]
     concave_edge_corners = false
-    end = [ "group:g2", "privacy", "lock_keys", "recorder", "group:g4", "group:g3", "battery" ]
+    end = [ "privacy", "lock_keys", "recorder", "group:g4", "group:g3", "battery" ]
     font_weight = 400
     layer = "auto"
     margin_edge = 6
@@ -49,20 +50,6 @@ order = [ "Main" ]
         padding = 0.0
 
         [[bar.Main.capsule_group]]
-        accordion = true
-        accordion_delay_ms = 2000
-        accordion_direction = "end"
-        accordion_duration = 250
-        border = ""
-        border_width = 0.0
-        enabled = false
-        fill = "surface"
-        id = "g2"
-        members = [ "audio_visualizer", "Idling" ]
-        opacity = 0.0
-        padding = 0.0
-
-        [[bar.Main.capsule_group]]
         accordion = false
         accordion_direction = "end"
         border = ""
@@ -84,7 +71,7 @@ order = [ "Main" ]
         enabled = true
         fill = "surface_container"
         id = "g1"
-        members = [ "bar_2", "media" ]
+        members = [ "bar_2", "media", "audio_visualizer", "Idling" ]
         opacity = 0.0
         padding = 0.0
 
@@ -179,28 +166,34 @@ background_opacity = 0.0
 cross_axis_padding = 0
 enabled = true
 icon_shadow = true
-launcher_icon = "snowflake"
+launcher_custom_image = "/home/cherr/haruka/assets/images/herta_1.png"
 launcher_position = "start"
+magnification_scale = 2.0
 main_axis_padding = 0
-margin_edge = 6
 pinned = [
     "dev.noctalia.luciole",
-    "brave-origin",
     "kitty",
+    "brave-origin",
     "dev.zed.Zed",
     "md.obsidian.Obsidian",
+    "blender",
+    "org.kde.krita",
     "spotify",
     "vesktop",
     "steam",
     "net.lutris.Lutris"
 ]
-radius = 0
 reserve_space = false
 show_dots = true
 smart_auto_hide = true
 
 [hooks]
-started = "umbriel msg overview-toggle spread; noctalia msg notification-show \"Welcome back ~\" \"I've been waiting for you <3\""
+logging_out = "canberra-gtk-play --id=\"desktop-logout\""
+rebooting = "canberra-gtk-play --id=\"dialog-warning\""
+session_locked = "canberra-gtk-play --id=\"service-login\""
+session_unlocked = "canberra-gtk-play --id=\"service-logout\""
+shutting_down = "canberra-gtk-play --id=\"dialog-error\""
+started = "umbriel msg overview-toggle spread; noctalia msg notification-show \"Welcome back ~\" \"I've been waiting for you <3\" && canberra-gtk-play --id=\"desktop-login\""
 wallpaper_changed = "ln -sf \"$NOCTALIA_WALLPAPER_PATH\" \"$HOME\"/.cache/wallpaper.png"
 
 [hot_corners.bottom_left]
@@ -549,6 +542,7 @@ temperature_night = 5400
 background_opacity = 0.89999997988343239
 follow_focused_output = true
 layer = "overlay"
+newest_on_edge = true
 offset_x = 6
 offset_y = 6
 
@@ -650,7 +644,6 @@ corner_radius_scale = 0.0
 date_format = "%A, %d %B %Y"
 font_family = "Inter Light"
 lang = "th"
-panel_anchor_bar = "Main"
 password_style = "random"
 polkit_agent = true
 screen_time_enabled = true
@@ -699,7 +692,9 @@ umbriel_overview_close_on_launch_enabled = true
     confirm_region = true
     directory = "/home/cherr/Pictures/Screenshots"
     filename_pattern = "Screenshot_%Y%m%d_%H%M%S"
-    skip_annotate_on_copy_save = true
+    region_border_width = 1.0
+    region_dim_opacity = 0.4999999888241291
+    region_modifier = "space"
 
     [[shell.session.actions]]
     action = "lock"
@@ -776,13 +771,13 @@ transition_on_startup = true
     recursive = true
 
     [wallpaper.default]
-    path = "/home/cherr/Wallpapers/Light/Project Sekai/Shinonome Ena/諦めたくないから_after_training.webp"
+    path = "/home/cherr/Wallpapers/Light/Project Sekai/Yoisaki Kanade/思い出を取り戻して_after_training.webp"
 
     [wallpaper.last]
-    path = "/home/cherr/Wallpapers/Light/Project Sekai/Shinonome Ena/諦めたくないから_after_training.webp"
+    path = "/home/cherr/Wallpapers/Light/Project Sekai/Yoisaki Kanade/思い出を取り戻して_after_training.webp"
 
     [wallpaper.monitors.eDP-1]
-    path = "/home/cherr/Wallpapers/Light/Project Sekai/Shinonome Ena/諦めたくないから_after_training.webp"
+    path = "/home/cherr/Wallpapers/Light/Project Sekai/Yoisaki Kanade/思い出を取り戻して_after_training.webp"
 
     [wallpaper.monitors.second]
     path = "/home/cherr/Wallpapers/Light/Project Sekai/Akiyama Mizuki/気づいてしまった想い_normal.webp"
