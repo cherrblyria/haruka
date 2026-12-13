@@ -42,6 +42,8 @@ in
     gnome-clocks
     gnome-calculator
     gnome-text-editor
+    glib
+    gsettings-desktop-schemas
 
     # GTK
     gtk3
@@ -95,6 +97,7 @@ in
   programs = {
     fish.enable = true; # Shell
     luciole.enable = true; # File Manager
+    dconf.enable = true;
 
     # Games
     gamemode.enable = true;
