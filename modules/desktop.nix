@@ -3,7 +3,13 @@
   environment.systemPackages = with pkgs; [
     wl-clipboard # Clipboard
     mizuki-psekai-cursor # Cursor
+    blue-archive-sounds # Sounds theme
     inputs.umbrielmod.packages.${pkgs.stdenv.hostPlatform.system}.default # Umbriel GUI Setting
+
+    # Sounds
+    libcanberra
+    libcanberra-gtk3
+    libcanberra_kde
   ];
 
   programs = {
@@ -17,6 +23,7 @@
     };
   };
 
+  xdg.sounds.enable = true;
   services.gnome.gnome-keyring.enable = true;
   security.pam.services.greetd.enableGnomeKeyring = true;
 

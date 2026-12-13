@@ -13,6 +13,13 @@
     };
   };
 
+  # Sounds
+  dconf.settings = {
+    "org/gnome/desktop/sound" = {
+      theme-name = "blue-archive-sounds";
+    };
+  };
+
   # GTK
   gtk = {
     enable = true;
