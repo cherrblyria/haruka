@@ -9,12 +9,7 @@
       noto-fonts-cjk-sans
       noto-fonts-cjk-serif
       noto-fonts-color-emoji
-
-      # Install fonts from assets dir
-      (pkgs.runCommand "haruka-font-pack" { } ''
-        mkdir -p $out/share/fonts/truetype
-        cp -r ${../assets/fonts}/* $out/share/fonts/truetype/
-      '')
+      haruka-font-pack # Font from assets/fonts
     ];
 
     # Default fonts fallback

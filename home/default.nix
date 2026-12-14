@@ -19,7 +19,7 @@ in
         home = {
           username = "cherr";
           inherit homeDirectory;
-          stateVersion = "26.11";
+          stateVersion = "27.05";
         };
         imports = [
           inputs.umbriel.homeModules.default

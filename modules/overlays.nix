@@ -12,6 +12,11 @@
         mkdir -p $out/share/sounds/blue-archive-sounds
         cp -r ${../assets/sounds/blue-archive-sounds}/* $out/share/sounds/blue-archive-sounds/
       '';
+
+      haruka-font-pack = prev.runCommand "haruka-font-pack" { } ''
+        mkdir -p $out/share/fonts/truetype
+        cp -r ${../assets/fonts}/* $out/share/fonts/truetype/
+      '';
     })
   ];
 }
