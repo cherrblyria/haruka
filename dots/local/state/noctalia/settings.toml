@@ -3,77 +3,63 @@ config_version = 20
 [audio]
 enable_sounds = true
 sound_theme = "blue-archive-sounds"
-sound_volume = 0.89999997988343239
+sound_volume = 0.9
 spectrum_frame_rate = 30
 
 [backdrop]
-blur_intensity = 0.12999999709427357
+blur_intensity = 0.13
 enabled = true
 
 [bar]
 order = [ "Main" ]
 
     [bar.Main]
-    background_opacity = 0.89999997988343239
+    background_opacity = 0.0
+    capsule = true
     capsule_border = "outline_variant"
-    capsule_opacity = 0.24999999441206455
-    center = [ "bar", "taskbar", "notifications" ]
+    capsule_fill = "surface"
+    capsule_radius = 0
+    capsule_thickness = 0.9999999813735485
+    center = [ "workspaces", "notifications" ]
+    compositor_blur = false
     concave_edge_corners = false
-    end = [ "privacy", "lock_keys", "recorder", "group:g4", "group:g3", "battery" ]
+    end = [ "group:g2", "tray", "group:g3" ]
     font_weight = 400
     layer = "auto"
     margin_edge = 6
     margin_ends = 6
+    padding = 0
     panel_overlap = 0
     radius = 0
-    start = [ "cat", "Media_Art", "group:g1" ]
+    start = [ "battery", "media" ]
 
-        [bar.Main.dead_zone.actions]
-        back = "workspace-switch next"
-        forward = "workspace-switch prev"
-        middle = "annotate"
-        scroll_down = "workspace-switch next"
-        scroll_up = "workspace-switch prev"
-
-        [[bar.Main.capsule_group]]
-        accordion = true
-        accordion_delay_ms = 0
-        accordion_direction = "start"
-        accordion_duration = 250
-        border = ""
-        border_width = 0.0
-        enabled = true
-        fill = "surface_container"
-        id = "g4"
-        members = [ "tray", "status", "brightness", "volume" ]
-        opacity = 0.0
-        padding = 0.0
+        [bar.Main.dead_zone]
+        click_through = true
 
         [[bar.Main.capsule_group]]
         accordion = false
         accordion_direction = "end"
-        border = ""
-        border_width = 0.0
+        border = "outline_variant"
+        border_width = 1.0
         enabled = true
-        fill = "surface_container"
+        fill = "surface"
         id = "g3"
         members = [ "clock", "Separator", "date" ]
-        opacity = 0.0
-        padding = 0.0
+        opacity = 1.0
+        padding = 6.0
 
         [[bar.Main.capsule_group]]
-        accordion = true
-        accordion_delay_ms = 2000
+        accordion = false
         accordion_direction = "end"
-        accordion_duration = 250
-        border = ""
-        border_width = 0.0
+        border = "outline_variant"
+        border_width = 1.0
         enabled = true
-        fill = "surface_container"
-        id = "g1"
-        members = [ "bar_2", "media", "audio_visualizer", "Idling" ]
-        opacity = 0.0
-        padding = 0.0
+        fill = "surface"
+        id = "g2"
+        members = [ "privacy", "lock_keys", "recorder" ]
+        opacity = 1.0
+        padding = 6.0
+        radius = 0.0
 
 [battery]
 warning_threshold = 30
@@ -127,40 +113,18 @@ width = 800
 
 [desktop_widgets]
 schema_version = 2
-widget_order = [ "desktop-widget-0000000000000006" ]
+widget_order = []
 
     [desktop_widgets.grid]
     cell_size = 8
     major_interval = 4
-    visible = true
+    visible = false
 
-    [desktop_widgets.widget.desktop-widget-0000000000000006]
-    box_height = 32.0
-    box_width = 1360.0
-    cx = 683.0
-    cy = 56.0
-    flip_y = true
-    output = "eDP-1"
-    placement_height = 768.0
-    placement_width = 1366.0
-    rotation = 0.0
-    type = "audio_visualizer"
-
-        [desktop_widgets.widget.desktop-widget-0000000000000006.settings]
-        background = false
-        background_opacity = 0.75
-        bands = 108
-        centered = false
-        color_1 = "primary_container"
-        color_2 = "secondary_container"
-        mirrored = true
-        reversed = false
-        show_wave = false
-        show_when_idle = false
+    [desktop_widgets.widget]
 
 [dock]
 active_monitor_only = true
-active_scale = 0.85000001266598701
+active_scale = 0.85
 auto_hide_reveal_delay_ms = 100
 background_opacity = 0.0
 cross_axis_padding = 0
@@ -223,9 +187,9 @@ pre_action_fade_seconds = 0
 address = "Nakhon Pathom"
 
 [lockscreen]
-blur_intensity = 0.24999999441206455
+blur_intensity = 0.25
 edge_smoothness = 0.0
-tint_intensity = 0.099999997764825821
+tint_intensity = 0.1
 transition = [ "crt" ]
 transition_duration = 1000
 
@@ -234,14 +198,9 @@ enabled = true
 schema_version = 2
 widget_order = [
     "lockscreen-login-box@eDP-1",
-    "lockscreen-login-box@test",
-    "lockscreen-login-box@tablet",
-    "lockscreen-login-box@sunshine",
     "lockscreen-widget-000000000000000d",
-    "lockscreen-login-box@second",
     "lockscreen-widget-000000000000000e",
     "lockscreen-widget-000000000000000f",
-    "lockscreen-widget-0000000000000010",
     "lockscreen-widget-0000000000000011",
     "lockscreen-widget-0000000000000012",
     "lockscreen-widget-0000000000000013"
@@ -400,12 +359,12 @@ widget_order = [
     [lockscreen_widgets.widget.lockscreen-widget-000000000000000d]
     box_height = 56.0
     box_width = 384.0
-    cx = 282.10763549804688
+    cx = 282.1076354980469
     cy = 268.55926513671875
     output = "eDP-1"
     placement_height = 768.0
     placement_width = 1366.0
-    rotation = -0.0029134452342987061
+    rotation = 0
     type = "cherr/nowplaying:desktop"
 
         [lockscreen_widgets.widget.lockscreen-widget-000000000000000d.settings]
@@ -457,27 +416,6 @@ widget_order = [
         font_family = "Unifont"
         format = "{:%a %d %b}"
         shadow = false
-
-    [lockscreen_widgets.widget.lockscreen-widget-0000000000000010]
-    box_height = 0.0
-    box_width = 0.0
-    cx = 683.0
-    cy = 683.12109375
-    output = "eDP-1"
-    placement_height = 768.0
-    placement_width = 1366.0
-    rotation = 0.0
-    type = "noctalia/lyrics:desktop"
-
-        [lockscreen_widgets.widget.lockscreen-widget-0000000000000010.settings]
-        active_color = "on_surface"
-        background = false
-        color = "on_surface_variant"
-        hide_when_idle = false
-        hide_when_no_media = true
-        line_count = 3
-        shadow = false
-        width = 642
 
     [lockscreen_widgets.widget.lockscreen-widget-0000000000000011]
     box_height = 0.0
@@ -539,7 +477,7 @@ enabled = true
 temperature_night = 5400
 
 [notification]
-background_opacity = 0.89999997988343239
+background_opacity = 0.9
 follow_focused_output = true
 layer = "overlay"
 newest_on_edge = true
@@ -547,7 +485,7 @@ offset_x = 6
 offset_y = 6
 
 [osd]
-background_opacity = 0.89999997988343239
+background_opacity = 0.9
 follow_focused_output = true
 hide_delay_ms = 1000
 offset_x = 6
@@ -555,7 +493,7 @@ offset_y = 6
 orientation = "vertical"
 position = "bottom_center"
 position_vertical = "center_right"
-scale = 0.85000000521540642
+scale = 0.85
 
 [plugin_settings."aristides/udiskie"]
 auto_open_filemanager = true
@@ -564,25 +502,12 @@ manager_position = "center"
 [plugin_settings."dotnetrob/cat"]
 panel_placement = "floating"
 
-[plugin_settings."gustav0ar/drive-health"]
-drives_open_near_click = false
-drives_placement = "attached"
-
-[plugin_settings."ishan0121/wallpaper-deck"]
-extra_wallpaper_dir = "/home/cherr/Wallpapers"
-include_wallhaven_downloads = false
-wallpaper_dir = "/home/cherr/Wallpapers"
-
 [plugin_settings."nightwatch75/file-search"]
 panel_open_near_click = false
 panel_placement = "floating"
 panel_position = "center"
 show_hidden = true
 space_enabled = false
-
-[plugin_settings."noctalia/notes"]
-notes_dir = "/home/cherr/Documents/Cherr's Sanctuary/00 Notes"
-panel_open_near_click = true
 
 [plugin_settings."noctalia/screen_recorder"]
 color_range = "full"
@@ -596,32 +521,18 @@ panel_position = "center"
 [plugin_settings."noctalia/wallhaven"]
 download_dir = "/home/cherr/Wallpapers/Wallheaven"
 
-[plugin_settings."noctalia/wallpaper_depth"]
-manager_placement = "floating"
-threshold = 35
-
 [plugin_settings."noctalia/world_clock"]
 panel_placement = "floating"
-
-[plugin_settings."radimous/prismlauncher-instances"]
-launcher_exec_command = "freesmlauncher"
-prism_path = "~/.local/share/FreesmLauncher"
-
-[plugin_settings."soul/umbriel-keybinds"]
-config_path = "/home/cherr/haruka/dots/config/umbriel/config.toml"
-scan_includes = true
 
 [plugins]
 auto_update = "official"
 enabled = [
-    "dotnetrob/cat",
     "noctalia/kaomoji",
     "noctalia/screen_recorder",
     "noctalia/world_clock",
     "aristides/udiskie",
     "nightwatch75/file-search",
     "noctalia/umbriel-companion",
-    "noctalia/lyrics",
     "cherr/nowplaying"
 ]
 
@@ -642,7 +553,6 @@ clipboard_auto_paste = "off"
 clipboard_history_max_entries = 500
 corner_radius_scale = 0.0
 date_format = "%A, %d %B %Y"
-font_family = "Inter Light"
 lang = "th"
 password_style = "random"
 polkit_agent = true
@@ -652,7 +562,7 @@ umbriel_audio_provider_enabled = true
 umbriel_overview_close_on_launch_enabled = true
 
     [shell.animation]
-    speed = 0.60000000894069672
+    speed = 0.6
 
     [shell.greeter_sync]
     auto_sync = true
@@ -693,7 +603,7 @@ umbriel_overview_close_on_launch_enabled = true
     directory = "/home/cherr/Pictures/Screenshots"
     filename_pattern = "Screenshot_%Y%m%d_%H%M%S"
     region_border_width = 1.0
-    region_dim_opacity = 0.4999999888241291
+    region_dim_opacity = 0.5
     region_modifier = "space"
 
     [[shell.session.actions]]
@@ -739,7 +649,7 @@ umbriel_overview_close_on_launch_enabled = true
     variant = "destructive"
 
     [shell.shadow]
-    alpha = 0.24999999441206455
+    alpha = 0.25
     direction = "center"
 
     [shell.window_switcher]
@@ -752,7 +662,8 @@ builtin = "Rosé Pine"
 community_palette = "Monochrome"
 mode = "light"
 source = "wallpaper"
-wallpaper_scheme = "m3-content"
+terminal_colors = "standard"
+wallpaper_scheme = "muted"
 
     [theme.templates]
     builtin_ids = [ "btop", "cava", "gtk3", "gtk4", "kcolorscheme", "kitty", "luciole", "qt", "umbriel" ]
@@ -779,27 +690,6 @@ transition_on_startup = true
     [wallpaper.monitors.eDP-1]
     path = "/home/cherr/Wallpapers/Light/Project Sekai/Yoisaki Kanade/思い出を取り戻して_after_training.webp"
 
-    [wallpaper.monitors.second]
-    path = "/home/cherr/Wallpapers/Light/Project Sekai/Akiyama Mizuki/気づいてしまった想い_normal.webp"
-
-[widget.Icon_Workspace]
-color = "primary"
-glyph = "layout-grid"
-interactive = false
-type = "custom_button"
-
-[widget.Idling]
-color = "outline_variant"
-font_family = "CaskaydiaCove NF SemiLight"
-interactive = false
-text = "so quiet..."
-type = "text"
-
-[widget.Media_Art]
-album_art_only = true
-hide_when_no_media = true
-type = "media"
-
 [widget.Separator]
 color = "outline_variant"
 font_family = "CaskaydiaCove Nerd Font"
@@ -825,31 +715,8 @@ width = 112
     scroll_down = "media previous"
     scroll_up = "media next"
 
-[widget.bar]
-capsule_border = "surface_container_high"
-color = "outline_variant"
-icon_color = "outline_variant"
-type = "noctalia/umbriel-companion:bar"
-
-[widget.bar_2]
-active_color = "on_surface"
-auto_size = true
-hide_when_loading = true
-hide_when_no_lyrics = true
-show_glyph = false
-type = "noctalia/lyrics:bar"
-
-    [widget.bar_2.actions]
-    back = "exec noctalia msg plugin noctalia/lyrics:service all offset -200"
-    forward = "exec noctalia msg plugin noctalia/lyrics:service all offset +200"
-    middle = "exec noctalia msg plugin noctalia/lyrics:service all status"
-    scroll_down = "media volume-down 5"
-    scroll_up = "media volume-up 5"
-
 [widget.battery]
-device = "/org/freedesktop/UPower/devices/battery_BAT0"
-display_mode = "graphic"
-font_family = "CaskaydiaCove NF Light"
+font_family = "CaskaydiaCove NF SemiLight"
 hide_when_full = true
 
 [widget.brightness]
@@ -860,10 +727,6 @@ show_label = false
 
 [widget.caffeine]
 enabled = false
-
-[widget.cat]
-cat_size = 40
-type = "dotnetrob/cat:cat"
 
 [widget.clock]
 capsule_radius = "auto"
@@ -887,29 +750,27 @@ type = "nightwatch75/file-search:file-search"
 custom_image = "/home/cherr/haruka/assets/images/nix.png"
 custom_image_colorize = true
 icon_color = "secondary"
-scale = 1.4000000000000001
+scale = 1.4
 
 [widget.lock_keys]
 display = "full"
 hide_when_off = true
 interactive = false
-scale = 0.90000000000000013
+scale = 0.9
 show_num_lock = false
 show_scroll_lock = true
 
 [widget.media]
-art_size = 20
-hide_album_art = true
+art_size = 24
+artist_first = true
+circular_album_art = true
 hide_when_no_media = true
 max_length = 350
-title_scroll = "on_hover"
+title_scroll = "while_playing"
 
     [widget.media.actions]
     scroll_down = "media volume-down 5"
     scroll_up = "media volume-up 5"
-
-[widget.notes]
-type = "noctalia/notes:notes"
 
 [widget.notifications]
 hide_when_no_unread = true
@@ -924,37 +785,28 @@ type = "noctalia/screen_recorder:recorder"
 [widget.session]
 color = "error"
 
-[widget.status]
-type = "aristides/udiskie:status"
-
 [widget.sysmon]
 show_value = false
 stat = "gpu_usage"
 
 [widget.taskbar]
+anchor = true
 font_family = "Noto Sans Mono CJK JP"
-font_scale = 1.6099999999999999
+font_scale = 1.6
 group_by_workspace = true
 group_single_icon_per_app = true
-icon_scale = 1.1000000000000001
+icon_scale = 1.1
 inactive_opacity = 0.5
 minimal = true
-pinned = [ "brave-origin", "dev.noctalia.luciole", "dev.zed.Zed", "spotify", "vesktop" ]
-pinned_opacity = 0.29999999999999999
-workspace_group_active_border_color = "outline_variant"
+pinned_opacity = 0.3
 workspace_group_capsule = false
-workspace_group_inactive_border_color = "surface_container_high"
 workspace_label_placement = "inside"
 
 [widget.theme_mode]
 color = "on_surface"
 
 [widget.tray]
-detached_panel = true
-drawer = true
-drawer_background_opacity = 0.90000000000000002
-drawer_columns = 5
-drawer_item_size = 18.0
+hide_passive = false
 
 [widget.volume]
 show_label = false
@@ -967,9 +819,15 @@ show_label = false
 show_temperature = false
 
 [widget.workspaces]
-font_weight = 700
+active_pill_size = 2.0
+anchor = true
+empty_color = "surface"
+occupied_color = "surface_container_highest"
+scale = 1.2
 show_icons = false
 
     [widget.workspaces.actions]
     back = "workspace-switch next"
     forward = "workspace-switch prev"
+    middle = "panel-open noctalia/umbriel-companion:panel"
+    right = "panel-open control-center home"
