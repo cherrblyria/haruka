@@ -22,7 +22,7 @@
 
     # Noctalia
     umbriel = {
-      url = "github:noctalia-dev/umbriel/v1.0.0";
+      url = "github:noctalia-dev/umbriel/v1.1.0";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     umbrielmod = {
@@ -30,7 +30,7 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     luciole = {
-      url = "github:noctalia-dev/luciole/v1.1.0";
+      url = "github:noctalia-dev/luciole/v1.2.0";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     noctalia = {
@@ -43,11 +43,11 @@
     };
 
     sops-nix = {
-      url = "github:Mic92/sops-nix"; # Secrets
+      url = "github:Mic92/sops-nix";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     spicetify-nix = {
-      url = "github:Gerg-L/spicetify-nix"; # Moosic
+      url = "github:Gerg-L/spicetify-nix";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
