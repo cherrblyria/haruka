@@ -34,7 +34,7 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     noctalia = {
-      url = "github:noctalia-dev/noctalia/e5c771ee5f3956628a093ed2b9e2f89224aded33";
+      url = "github:noctalia-dev/noctalia/v5.8.0";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     noctalia-greeter = {
