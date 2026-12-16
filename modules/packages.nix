@@ -23,7 +23,8 @@ in
     krita
     blender
     czkawka
-    vesktop
+    discord
+    vencord
     blockbench
     brave-origin
 
