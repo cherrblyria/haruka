@@ -1,4 +1,4 @@
-![](docs/images/haruka-logo-desc.svg)
+![](docs/images/haruka-banner.jpg)
 
 This is _my_ daily driver NixOS configuration.\
 It's just a simple one machine config w/ flake and simple modular configs.
