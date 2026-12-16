@@ -26,7 +26,7 @@ As I said at the beginning I make this for _myself_ so just take what you want, 
 
 | Asset                                                                      | Source                                                                                                                                                         |
 | -------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [icon.jpg](icon.jpg)                                                       | [Hatsune Miku: Colorful Stage!](https://www.colorfulstage.com/media/download)                                                                                  |
+| [icon.png](icon.png)                                                       | [Hatsune Miku: Colorful Stage!](https://www.colorfulstage.com/media/download)                                                                                  |
 | [assets/images/herta\*](assets/images)                                     | [Honkai: Star Rail](https://hsr.hoyoverse.com/en-us/)                                                                                                          |
 | [assets/cursors/mizuki-psekai-cursor](assets/cursors/mizuki-psekai-cursor) | [Hatsune Miku: Colorful Stage!](https://www.colorfulstage.com/media/download)                                                                                  |
 | [assets/sounds/blue-archive-sounds](assets/sounds/blue-archive-sounds)     | [Blue Archive Theme KDE Plasma](https://github.com/Sadowski-Krystian/Blue-Archive-Theme-KDE-Plasma)                                                            |
