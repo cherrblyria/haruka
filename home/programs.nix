@@ -100,6 +100,14 @@
     };
 
     # Desktop Apps
+    discord = {
+      enable = true;
+      package = (
+        pkgs.discord.override {
+          withVencord = true;
+        }
+      );
+    };
     obsidian = {
       enable = true;
       cli.enable = true;
