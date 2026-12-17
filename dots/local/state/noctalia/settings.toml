@@ -547,7 +547,7 @@ enabled = [
     name = "community"
 
 [shell]
-avatar_path = "/home/cherr/Pictures/Saved/Anime/_ 𑁤 ݁˖𝐴n𝑔e𝑙i𝑐 ༉‧₊˚.jpeg"
+avatar_path = "/home/cherr/haruka/assets/images/icon.png"
 circular_avatar = false
 clipboard_auto_paste = "off"
 clipboard_history_max_entries = 500
