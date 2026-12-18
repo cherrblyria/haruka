@@ -5,10 +5,12 @@
     extra-substituters = [
       "https://noctalia.cachix.org"
       "https://freesmlauncher.cachix.org"
+      "https://sonora.cachix.org"
     ];
     extra-trusted-public-keys = [
       "noctalia.cachix.org-1:pCOR47nnMEo5thcxNDtzWpOxNFQsBRglJzxWPp3dkU4="
       "freesmlauncher.cachix.org-1:Jcp5Q9wiLL+EDv8Mh7c6L9xGk+lXr7/otpKxMOuBuDs="
+      "sonora.cachix.org-1:qbPeDsvZPbwUWHpQS5Oe0bjz5oHAVscHem+MCzwrc9Q="
     ];
   };
 
@@ -50,6 +52,7 @@
       url = "github:Gerg-L/spicetify-nix";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    sonora.url = "github:sonorahq/sonora/stable";
 
     # Minecraft
     freesmlauncher.url = "github:FreesmTeam/FreesmLauncher";
@@ -72,6 +75,7 @@
 
           inputs.sops-nix.nixosModules.sops
           inputs.spicetify-nix.nixosModules.spicetify
+          inputs.sonora.nixosModules.default
 
           ./home
           ./modules
