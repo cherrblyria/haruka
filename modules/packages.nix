@@ -111,6 +111,7 @@ in
       ];
     };
 
+    sonora.enable = true;
     # Spicetify
     spicetify = {
       enable = true;
