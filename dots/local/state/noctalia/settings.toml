@@ -684,13 +684,13 @@ transition_on_startup = true
     recursive = true
 
     [wallpaper.default]
-    path = "/home/cherr/Wallpapers/Light/Project Sekai/Asahina Mafuyu/本気のイカ焼きを味わって_after_training.webp"
+    path = "/home/cherr/Wallpapers/Light/Project Sekai/Asahina Mafuyu/ミクとだからわかること_normal.webp"
 
     [wallpaper.last]
-    path = "/home/cherr/Wallpapers/Light/Project Sekai/Asahina Mafuyu/本気のイカ焼きを味わって_after_training.webp"
+    path = "/home/cherr/Wallpapers/Light/Project Sekai/Asahina Mafuyu/ミクとだからわかること_normal.webp"
 
     [wallpaper.monitors.eDP-1]
-    path = "/home/cherr/Wallpapers/Light/Project Sekai/Asahina Mafuyu/本気のイカ焼きを味わって_after_training.webp"
+    path = "/home/cherr/Wallpapers/Light/Project Sekai/Asahina Mafuyu/ミクとだからわかること_normal.webp"
 
 [widget.Separator]
 color = "outline_variant"
