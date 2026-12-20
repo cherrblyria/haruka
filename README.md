@@ -17,7 +17,8 @@ As I said at the beginning I make this for _myself_ so just take what you want, 
 
 <h3>Extra</h3>
 
-- [user css](https://gist.github.com/cherrblyria/cb611a1625d0e34ea0a1bdbf2f33bde1/raw)
+- [Browser user css](https://gist.github.com/cherrblyria/cb611a1625d0e34ea0a1bdbf2f33bde1)
+- [Obsidian user css](https://gist.github.com/cherrblyria/c6dfe168cc9e036562162e5fc694e05b)
 - [Blockbench theme](https://gist.github.com/cherrblyria/60a77d2e35ddb212c8c97041e7afbf7d?permalink_comment_id=6378842#gistcomment-6378842)
 
 <h2 align="center">• Acknowledgment •</h2>
