@@ -118,7 +118,7 @@ widget_order = []
     [desktop_widgets.grid]
     cell_size = 8
     major_interval = 4
-    visible = false
+    visible = true
 
     [desktop_widgets.widget]
 
@@ -662,10 +662,10 @@ umbriel_overview_close_on_launch_enabled = true
 [theme]
 builtin = "Rosé Pine"
 community_palette = "Monochrome"
-mode = "light"
+mode = "dark"
 source = "wallpaper"
 terminal_colors = "standard"
-wallpaper_scheme = "muted"
+wallpaper_scheme = "m3-content"
 
     [theme.templates]
     builtin_ids = [ "btop", "cava", "gtk3", "gtk4", "kcolorscheme", "kitty", "luciole", "qt", "umbriel" ]
@@ -684,13 +684,13 @@ transition_on_startup = true
     recursive = true
 
     [wallpaper.default]
-    path = "/home/cherr/Wallpapers/Light/Project Sekai/Asahina Mafuyu/ミクとだからわかること_normal.webp"
+    path = "/home/cherr/Wallpapers/Dark/Project Sekai/Kusanagi Nene/あなたのような“わたし”に_after_training.webp"
 
     [wallpaper.last]
-    path = "/home/cherr/Wallpapers/Light/Project Sekai/Asahina Mafuyu/ミクとだからわかること_normal.webp"
+    path = "/home/cherr/Wallpapers/Dark/Project Sekai/Kusanagi Nene/あなたのような“わたし”に_after_training.webp"
 
     [wallpaper.monitors.eDP-1]
-    path = "/home/cherr/Wallpapers/Light/Project Sekai/Asahina Mafuyu/ミクとだからわかること_normal.webp"
+    path = "/home/cherr/Wallpapers/Dark/Project Sekai/Kusanagi Nene/あなたのような“わたし”に_after_training.webp"
 
 [widget.Separator]
 color = "outline_variant"
@@ -767,7 +767,7 @@ art_size = 24
 artist_first = true
 circular_album_art = true
 hide_when_no_media = true
-max_length = 350
+max_length = 450
 title_scroll = "while_playing"
 
     [widget.media.actions]

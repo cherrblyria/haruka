@@ -15,6 +15,11 @@ It's just a simple one machine config w/ flake and simple modular configs.
 
 As I said at the beginning I make this for _myself_ so just take what you want, you will have to modify it anyway.
 
+<h3>Extra</h3>
+
+- [user css](https://gist.github.com/cherrblyria/cb611a1625d0e34ea0a1bdbf2f33bde1/raw)
+- [Blockbench theme](https://gist.github.com/cherrblyria/60a77d2e35ddb212c8c97041e7afbf7d?permalink_comment_id=6378842#gistcomment-6378842)
+
 <h2 align="center">• Acknowledgment •</h2>
 
 - [@cherrblyria](https://github.com/cherrblyria): ...
@@ -24,12 +29,12 @@ As I said at the beginning I make this for _myself_ so just take what you want, 
 
 <h2 align="center">• Credits •</h2>
 
-| Asset                                                                      | Source                                                                                                                                                                  |
-| -------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [icon.png](icon.png)                                                       | [Hatsune Miku: Colorful Stage!](https://www.colorfulstage.com/media/download)                                                                                           |
-| [docs/images/haruka-banner.jpg](docs/images/haruka-banner.jpg)             | Made by [@cherrblyria](https://github.com/cherrblyria), assets from [Hatsune Miku: Colorful Stage!](https://www.colorfulstage.com/) and [Canva](https://www.canva.com/) |
-| [assets/images/herta\*](assets/images)                                     | [Honkai: Star Rail](https://hsr.hoyoverse.com/en-us/)                                                                                                                   |
-| [assets/cursors/mizuki-psekai-cursor](assets/cursors/mizuki-psekai-cursor) | [Hatsune Miku: Colorful Stage!](https://www.colorfulstage.com/media/download)                                                                                           |
-| [assets/sounds/blue-archive-sounds](assets/sounds/blue-archive-sounds)     | [Blue Archive Theme KDE Plasma](https://github.com/Sadowski-Krystian/Blue-Archive-Theme-KDE-Plasma)                                                                     |
-| [assets/arts](assets/arts)                                                 | [textfancy](https://textfancy.com/text-art/), [emojicombos](https://emojicombos.com/dot-art-generator), [cuteinternet](https://www.cuteinternet.com/aesthetic)          |
-| [assets/fonts](assets/fonts)                                               | [Google Fonts](https://fonts.google.com/)                                                                                                                               |
+| Asset                                                    | Source                                                                                                                                                         |
+| -------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [Project icon](icon.png)                                 | [Hatsune Miku: Colorful Stage!](https://www.colorfulstage.com/media/download)                                                                                  |
+| [Readme banner](docs/images/haruka-banner.jpg)           | Made by [me](https://github.com/cherrblyria), assets from [Hatsune Miku: Colorful Stage!](https://www.colorfulstage.com/) and [Canva](https://www.canva.com/)  |
+| [Herta images](assets/images)                            | [Honkai: Star Rail](https://hsr.hoyoverse.com/en-us/)                                                                                                          |
+| [Mizuki cursor](assets/cursors/mizuki-psekai-cursor)     | [Hatsune Miku: Colorful Stage!](https://www.colorfulstage.com/media/download)                                                                                  |
+| [Blue Archive sounds](assets/sounds/blue-archive-sounds) | [Blue Archive Theme KDE Plasma](https://github.com/Sadowski-Krystian/Blue-Archive-Theme-KDE-Plasma)                                                            |
+| [ASCII arts](assets/arts)                                | [textfancy](https://textfancy.com/text-art/), [emojicombos](https://emojicombos.com/dot-art-generator), [cuteinternet](https://www.cuteinternet.com/aesthetic) |
+| [Fonts](assets/fonts)                                    | [Google Fonts](https://fonts.google.com/)                                                                                                                      |
