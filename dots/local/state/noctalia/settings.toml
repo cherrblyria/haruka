@@ -31,7 +31,7 @@ order = [ "Main" ]
     padding = 0
     panel_overlap = 0
     radius = 0
-    start = [ "battery", "media" ]
+    start = [ "battery", "group:g1" ]
 
         [bar.Main.dead_zone]
         click_through = true
@@ -57,6 +57,21 @@ order = [ "Main" ]
         fill = "surface"
         id = "g2"
         members = [ "privacy", "lock_keys", "recorder" ]
+        opacity = 1.0
+        padding = 6.0
+        radius = 0.0
+
+        [[bar.Main.capsule_group]]
+        accordion = true
+        accordion_delay_ms = 2000
+        accordion_direction = "end"
+        accordion_duration = 250
+        border = "outline_variant"
+        border_width = 1.0
+        enabled = true
+        fill = "surface"
+        id = "g1"
+        members = [ "media", "audio_visualizer" ]
         opacity = 1.0
         padding = 6.0
         radius = 0.0
@@ -555,7 +570,6 @@ clipboard_auto_paste = "off"
 clipboard_history_max_entries = 500
 corner_radius_scale = 0.0
 date_format = "%A, %d %B %Y"
-lang = "th"
 password_style = "random"
 polkit_agent = true
 screen_time_enabled = true
@@ -684,13 +698,13 @@ transition_on_startup = true
     recursive = true
 
     [wallpaper.default]
-    path = "/home/cherr/Wallpapers/Dark/Project Sekai/Kusanagi Nene/あなたのような“わたし”に_after_training.webp"
+    path = "/home/cherr/Wallpapers/Dark/Project Sekai/Hatsune Miku/せめて、わたしに_after_training.webp"
 
     [wallpaper.last]
-    path = "/home/cherr/Wallpapers/Dark/Project Sekai/Kusanagi Nene/あなたのような“わたし”に_after_training.webp"
+    path = "/home/cherr/Wallpapers/Dark/Project Sekai/Hatsune Miku/せめて、わたしに_after_training.webp"
 
     [wallpaper.monitors.eDP-1]
-    path = "/home/cherr/Wallpapers/Dark/Project Sekai/Kusanagi Nene/あなたのような“わたし”に_after_training.webp"
+    path = "/home/cherr/Wallpapers/Dark/Project Sekai/Hatsune Miku/せめて、わたしに_after_training.webp"
 
 [widget.Separator]
 color = "outline_variant"
