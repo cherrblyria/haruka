@@ -27,10 +27,6 @@
       url = "github:noctalia-dev/umbriel/v1.1.0";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-    umbrielmod = {
-      url = "github:dMopp/umbrielmod";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
     luciole = {
       url = "github:noctalia-dev/luciole/v1.3.0";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -44,6 +40,12 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    umbrielmod = {
+      url = "github:dMopp/umbrielmod";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
+    # Music
     sops-nix = {
       url = "github:Mic92/sops-nix";
       inputs.nixpkgs.follows = "nixpkgs";
