@@ -32,7 +32,7 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     luciole = {
-      url = "github:noctalia-dev/luciole/v1.2.0";
+      url = "github:noctalia-dev/luciole/v1.3.0";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     noctalia = {
@@ -40,7 +40,7 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     noctalia-greeter = {
-      url = "github:noctalia-dev/noctalia-greeter/v1.7.2";
+      url = "github:noctalia-dev/noctalia-greeter/v1.7.3";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
