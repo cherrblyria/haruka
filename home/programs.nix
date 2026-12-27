@@ -4,7 +4,6 @@
     # TUI
     btop.enable = true;
     cava.enable = true;
-    opencode.enable = true;
     yazi = {
       enable = true;
       enableFishIntegration = true;

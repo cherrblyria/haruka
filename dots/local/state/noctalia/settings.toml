@@ -698,13 +698,13 @@ transition_on_startup = true
     recursive = true
 
     [wallpaper.default]
-    path = "/home/cherr/Wallpapers/Dark/Project Sekai/Hatsune Miku/せめて、わたしに_after_training.webp"
+    path = "/home/cherr/Wallpapers/Dark/Project Sekai/Akiyama Mizuki/待ち望んだ通知_after_training.webp"
 
     [wallpaper.last]
-    path = "/home/cherr/Wallpapers/Dark/Project Sekai/Hatsune Miku/せめて、わたしに_after_training.webp"
+    path = "/home/cherr/Wallpapers/Dark/Project Sekai/Akiyama Mizuki/待ち望んだ通知_after_training.webp"
 
     [wallpaper.monitors.eDP-1]
-    path = "/home/cherr/Wallpapers/Dark/Project Sekai/Hatsune Miku/せめて、わたしに_after_training.webp"
+    path = "/home/cherr/Wallpapers/Dark/Project Sekai/Akiyama Mizuki/待ち望んだ通知_after_training.webp"
 
 [widget.Separator]
 color = "outline_variant"
