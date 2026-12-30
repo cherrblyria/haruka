@@ -12,10 +12,10 @@
     sops-nix.url = "github:Mic92/sops-nix";
 
     # Noctalia
-    umbriel.url = "github:noctalia-dev/umbriel";
-    luciole.url = "github:noctalia-dev/luciole";
-    noctalia.url = "github:noctalia-dev/noctalia";
-    noctalia-greeter.url = "github:noctalia-dev/noctalia-greeter";
+    umbriel.url = "github:noctalia-dev/umbriel/v1.1.0";
+    luciole.url = "github:noctalia-dev/luciole/v1.3.0";
+    noctalia.url = "github:noctalia-dev/noctalia/v5.8.0";
+    noctalia-greeter.url = "github:noctalia-dev/noctalia-greeter/v1.7.3";
 
     umbrielmod.url = "github:dMopp/umbrielmod";
 
