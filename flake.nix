@@ -8,8 +8,10 @@
       url = "github:nix-community/home-manager";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-    ncro.url = "github:manic-systems/ncro";
     sops-nix.url = "github:Mic92/sops-nix";
+
+    # Manic Systems
+    ncro.url = "github:manic-systems/ncro";
 
     # Noctalia
     umbriel.url = "github:noctalia-dev/umbriel/v1.1.0";

@@ -96,8 +96,9 @@ in
   ];
 
   programs = {
-    fish.enable = true; # Shell
-    luciole.enable = true; # File Manager
+    fish.enable = true;
+    luciole.enable = true;
+    sonora.enable = true;
     dconf.enable = true;
 
     # Games
@@ -111,7 +112,6 @@ in
       ];
     };
 
-    sonora.enable = true;
     # Spicetify
     spicetify = {
       enable = true;
@@ -135,6 +135,7 @@ in
     };
 
     # Nix/NixOS
+    tack.enable = true;
     nix-ld.enable = true;
     nh = {
       enable = true;
