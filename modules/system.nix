@@ -1,4 +1,4 @@
-{ pkgs, ... }:
+{ lib, pkgs, ... }:
 {
   # NixOS
   networking.hostName = "yozora";
@@ -6,6 +6,7 @@
   nixpkgs.config.allowUnfree = true;
 
   nix.settings = {
+    substituters = lib.mkForce [ "http://localhost:8081" ];
     experimental-features = [
       "flakes"
       "nix-command"

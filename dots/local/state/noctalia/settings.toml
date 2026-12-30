@@ -698,13 +698,13 @@ transition_on_startup = true
     recursive = true
 
     [wallpaper.default]
-    path = "/home/cherr/Wallpapers/Dark/Project Sekai/Akiyama Mizuki/待ち望んだ通知_after_training.webp"
+    path = "/home/cherr/Wallpapers/Dark/Project Sekai/Shinonome Ena/藍に咲く花_normal.webp"
 
     [wallpaper.last]
-    path = "/home/cherr/Wallpapers/Dark/Project Sekai/Akiyama Mizuki/待ち望んだ通知_after_training.webp"
+    path = "/home/cherr/Wallpapers/Dark/Project Sekai/Shinonome Ena/藍に咲く花_normal.webp"
 
     [wallpaper.monitors.eDP-1]
-    path = "/home/cherr/Wallpapers/Dark/Project Sekai/Akiyama Mizuki/待ち望んだ通知_after_training.webp"
+    path = "/home/cherr/Wallpapers/Dark/Project Sekai/Shinonome Ena/藍に咲く花_normal.webp"
 
 [widget.Separator]
 color = "outline_variant"

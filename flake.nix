@@ -1,19 +1,6 @@
 {
   description = "Cherrblyria's NixOS config";
 
-  nixConfig = {
-    extra-substituters = [
-      "https://noctalia.cachix.org"
-      "https://freesmlauncher.cachix.org"
-      "https://sonora.cachix.org"
-    ];
-    extra-trusted-public-keys = [
-      "noctalia.cachix.org-1:pCOR47nnMEo5thcxNDtzWpOxNFQsBRglJzxWPp3dkU4="
-      "freesmlauncher.cachix.org-1:Jcp5Q9wiLL+EDv8Mh7c6L9xGk+lXr7/otpKxMOuBuDs="
-      "sonora.cachix.org-1:qbPeDsvZPbwUWHpQS5Oe0bjz5oHAVscHem+MCzwrc9Q="
-    ];
-  };
-
   inputs = {
     # Nix
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
@@ -21,43 +8,23 @@
       url = "github:nix-community/home-manager";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    ncro.url = "github:manic-systems/ncro";
+    sops-nix.url = "github:Mic92/sops-nix";
 
     # Noctalia
-    umbriel = {
-      url = "github:noctalia-dev/umbriel/v1.1.0";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-    luciole = {
-      url = "github:noctalia-dev/luciole/v1.3.0";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-    noctalia = {
-      url = "github:noctalia-dev/noctalia/v5.8.0";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-    noctalia-greeter = {
-      url = "github:noctalia-dev/noctalia-greeter/v1.7.3";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
+    umbriel.url = "github:noctalia-dev/umbriel";
+    luciole.url = "github:noctalia-dev/luciole";
+    noctalia.url = "github:noctalia-dev/noctalia";
+    noctalia-greeter.url = "github:noctalia-dev/noctalia-greeter";
 
-    umbrielmod = {
-      url = "github:dMopp/umbrielmod";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
+    umbrielmod.url = "github:dMopp/umbrielmod";
 
     # Music
-    sops-nix = {
-      url = "github:Mic92/sops-nix";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-    spicetify-nix = {
-      url = "github:Gerg-L/spicetify-nix";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
+    spicetify-nix.url = "github:Gerg-L/spicetify-nix";
     sonora.url = "github:sonorahq/sonora/stable";
 
     # Minecraft
-    freesmlauncher.url = "github:FreesmTeam/FreesmLauncher";
+    freesmlauncher.url = "github:fractal-l/freesmlauncher-nix";
   };
 
   outputs =
@@ -69,6 +36,7 @@
 
         modules = [
           inputs.home-manager.nixosModules.home-manager
+          inputs.ncro.nixosModules.default
 
           inputs.umbriel.nixosModules.default
           inputs.luciole.nixosModules.default
