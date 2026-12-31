@@ -31,7 +31,7 @@ order = [ "Main" ]
     padding = 0
     panel_overlap = 0
     radius = 0
-    start = [ "battery", "group:g1" ]
+    start = [ "battery", "group:g1", "bar" ]
 
         [bar.Main.dead_zone]
         click_through = true
@@ -620,6 +620,12 @@ width = 112
     right = "media toggle"
     scroll_down = "media previous"
     scroll_up = "media next"
+
+[widget.bar]
+bar_display_mode = "all"
+font_family = "CaskaydiaCove NF ExtraLight"
+hide_when_idle = true
+type = "noctalia/timer:bar"
 
 [widget.battery]
 font_family = "CaskaydiaCove NF SemiLight"
