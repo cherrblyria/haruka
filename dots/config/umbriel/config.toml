@@ -3,13 +3,11 @@ files = ["noctalia.toml"]
 
 # ------------------------------------------------------------------- session
 [general]
-autostart = [
-  "NOCTALIA_APP_ASSETS_DIR=\"$HOME/Projects/Coding/noctalia/assets\" NOCTALIA_LIBRARY_ASSETS_DIR=\"$HOME/Projects/Coding/noctalia/lib/assets\" NOCTALIA_TRANSLATOR=1 noctalia",
-]
+autostart = ["noctalia"]
 xwayland_native_resolution = true
 mod_key = "Super"
-show_cheatsheet = false
 xwayland_primary_output = "Chimei Innolux Corporation 0x14D1 Unknown"
+show_cheatsheet = false
 
 # ------------------------------------------------------------------- outputs
 [output."Chimei Innolux Corporation 0x14D1 Unknown"]
@@ -39,7 +37,6 @@ theme = "mizuki-psekai-cursor"
 size = 32
 hide_when_typing = true
 hide_timeout_ms = 5000
-hide_on_touch = true
 
 # -------------------------------------------------------------------- colors
 [input.drag_edge_scroll]
@@ -74,6 +71,10 @@ font = "Inter Medium 10"
 max_tabs = 6
 
 # -------------------------------------------------------------------- layout
+
+[appearance.blur]
+passes = 3
+
 [layout]
 gap = 6
 extent_presets = [0.5, 0.75, 0.93, 1.00]
@@ -102,12 +103,9 @@ empty_above = false
 
 # ------------------------------------------------------------------ overview
 [overview]
-zoom = 0.3
 shortcut_keys = "sdfjkl"
-background_blur = false
 close_buttons = false
 right_button_pan = true
-workspace_wallpaper = false
 [overview.spread]
 all_outputs = false
 all_workspaces = false
@@ -157,6 +155,12 @@ delay_ms = 200
 enabled = true
 
 # ------------------------------------------------------------------ keybinds
+
+[hot_corners.top_right]
+enabled = true
+action = "overview-open"
+delay_ms = 100
+
 [keybinds]
 "Alt+Print" = "spawn noctalia msg screenshot-annotate"
 "Alt+Shift+Tab" = "spawn noctalia msg window-switcher hold reverse"
@@ -178,10 +182,11 @@ enabled = true
 "Mod+Alt+3" = "workspace-set-layout master"
 "Mod+Alt+4" = "workspace-set-layout stacking"
 "Mod+Alt+L" = { action = "spawn noctalia msg session lock", allow_when_locked = true }
-"Mod+Alt+R" = { action = "spawn noctalia msg config-set shell.lang '\"en\"' && sleep 0.2 && noctalia msg config-set shell.lang '\"th\"' && noctalia msg notification-show \"Reloaded Language\" \"The Shell language has been reloaded.\" || noctalia msg notification-show \"Couldn't Reload Language\" \"The Shell language wasn't reloaded.\"", repeat = false }
 "Mod+Alt+Shift+Tab" = "column-focus-tab-previous"
 "Mod+Alt+Tab" = "column-focus-tab-next"
 "Mod+Alt+W" = { action = "spawn noctalia msg wallpaper-random", allow_when_locked = true }
+"Mod+Alt+WheelDown" = "zoom-out"
+"Mod+Alt+WheelUp" = "zoom-in"
 "Mod+B" = "spawn noctalia msg panel-toggle control-center bluetooth"
 "Mod+BracketLeft" = "layout-master-count-decrease"
 "Mod+BracketRight" = "layout-master-count-increase"
@@ -195,7 +200,6 @@ enabled = true
 "Mod+Ctrl+6" = "window-move-to-workspace 六"
 "Mod+Ctrl+Alt+Shift+Tab" = "column-move-tab-previous"
 "Mod+Ctrl+Alt+Tab" = "column-move-tab-next"
-"Mod+Ctrl+Comma" = "window-consume-from-left"
 "Mod+Ctrl+Down" = "window-move-down"
 "Mod+Ctrl+End" = "column-move-to-last"
 "Mod+Ctrl+F" = "window-toggle-maximize-to-edges"
@@ -206,7 +210,7 @@ enabled = true
 "Mod+Ctrl+L" = "column-move-right"
 "Mod+Ctrl+Left" = "column-move-left"
 "Mod+Ctrl+M" = "window-restore-minimized"
-"Mod+Ctrl+Period" = "window-consume-from-right"
+"Mod+Shift+Period" = "window-consume-from-right"
 "Mod+Ctrl+Q" = "window-kill"
 "Mod+Ctrl+R" = "window-cycle-secondary-extent"
 "Mod+Ctrl+Right" = "column-move-right"
@@ -224,10 +228,11 @@ enabled = true
 "Mod+Escape" = { action = "shortcuts-inhibit-toggle", allow_when_inhibited = true }
 "Mod+F" = "window-toggle-maximize"
 "Mod+F1" = "window-focus-next"
+"Mod+F2" = { action = "spawn noctalia msg panel-toggle noctalia/timer:panel", repeat = false }
 "Mod+G" = "column-toggle-tabbed"
 "Mod+H" = "window-focus-left"
 "Mod+Home" = "column-focus-first"
-"Mod+I" = { action = "spawn noctalia msg caffeine-toggle", allow_when_locked = true }
+"Mod+F3" = {action = "spawn noctalia msg caffeine-toggle", allow_when_locked = true}
 "Mod+J" = "window-focus-or-workspace-down"
 "Mod+K" = "window-focus-or-workspace-up"
 "Mod+L" = "window-focus-right"
@@ -245,7 +250,7 @@ enabled = true
 "Mod+Right" = "window-focus-right"
 "Mod+S" = "workspace-set-layout toggle"
 "Mod+Shift+C" = "spawn noctalia msg color-pick"
-"Mod+Shift+Comma" = "spawn noctalia msg settings-open"
+"Mod+Shift+Comma" = "window-consume-from-left"
 "Mod+Shift+D" = { action = "spawn noctalia msg theme-mode-toggle", allow_when_locked = true }
 "Mod+Shift+E" = "spawn kitty yazi"
 "Mod+Shift+Equal" = "window-modify-secondary-extent +0.05"
@@ -268,7 +273,7 @@ enabled = true
 "Mod+Shift+WheelUp" = { action = "window-focus-left", cooldown_ms = 100 }
 "Mod+Shift+X" = "window-toggle-scratchpad"
 "Mod+Shift+Z" = "spawn noctalia msg desktop-widgets-toggle-edit"
-"Mod+Slash" = "cheatsheet-toggle"
+"Mod+Slash" = "spawn noctalia msg settings-open"
 "Mod+Space" = "spawn noctalia msg panel-toggle launcher"
 "Mod+T" = "window-toggle-floating"
 "Mod+Tab" = "workspace-next"
@@ -278,7 +283,6 @@ enabled = true
 "Mod+WheelDown" = { action = "workspace-next", cooldown_ms = 100 }
 "Mod+WheelUp" = { action = "workspace-previous", cooldown_ms = 100 }
 "Mod+X" = "scratchpad-toggle"
-"Mod+Y" = "spawn noctalia msg panel-toggle control-center media"
 "Mod+Z" = "spawn noctalia msg desktop-widgets-toggle"
 "Print" = { action = "spawn noctalia msg screenshot-fullscreen", allow_when_locked = true }
 "Shift+Print" = "spawn noctalia msg screenshot-region"
@@ -297,6 +301,8 @@ enabled = true
 "XF86MonBrightnessDown" = { action = "spawn noctalia msg brightness-down", allow_when_locked = true }
 "XF86MonBrightnessUp" = { action = "spawn noctalia msg brightness-up", allow_when_locked = true }
 "XF86Search" = "spawn noctalia msg panel-toggle launcher"
+"Mod+I" = "spawn noctalia msg settings-open"
+"Ctrl+Alt+T" = "spawn kitty"
 
 # -------------------------------------------------------------- window rules
 [[window_rule]]
