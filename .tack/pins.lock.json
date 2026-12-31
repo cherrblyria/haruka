@@ -2,15 +2,15 @@
   "$declared": {
     "freesmlauncher": "github:fractal-l/freesmlauncher-nix",
     "home-manager": "github:nix-community/home-manager",
-    "luciole": "github:noctalia-dev/luciole/v1.3.0",
+    "luciole": "github:noctalia-dev/luciole",
     "ncro": "github:manic-systems/ncro",
     "nixpkgs": "github:NixOS/nixpkgs/nixos-unstable",
-    "noctalia": "github:noctalia-dev/noctalia/v5.8.0",
-    "noctalia-greeter": "github:noctalia-dev/noctalia-greeter/v1.7.3",
+    "noctalia": "github:noctalia-dev/noctalia",
+    "noctalia-greeter": "github:noctalia-dev/noctalia-greeter",
     "sonora": "github:sonorahq/sonora/stable",
     "sops-nix": "github:Mic92/sops-nix",
     "spicetify-nix": "github:Gerg-L/spicetify-nix",
-    "umbriel": "github:noctalia-dev/umbriel/v1.1.0",
+    "umbriel": "github:noctalia-dev/umbriel",
     "umbrielmod": "github:dMopp/umbrielmod"
   },
   "freesmlauncher": {

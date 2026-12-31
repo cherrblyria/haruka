@@ -5,6 +5,7 @@ recomposable = true
 
 [inputs.freesmlauncher]
 url = "github:fractal-l/freesmlauncher-nix"
+frozen = "017a9c10b6fb7d3d19b1ce30e63f4afbc9c7887a"
 
 [inputs.home-manager]
 url = "github:nix-community/home-manager"
@@ -13,7 +14,8 @@ url = "github:nix-community/home-manager"
 nixpkgs = "nixpkgs"
 
 [inputs.luciole]
-url = "github:noctalia-dev/luciole/v1.3.0"
+url = "github:noctalia-dev/luciole"
+frozen = "36ce1a3913c47397f4da41cc68fe0b720d3ade15"
 
 [inputs.ncro]
 url = "github:manic-systems/ncro"
@@ -22,10 +24,12 @@ url = "github:manic-systems/ncro"
 url = "github:NixOS/nixpkgs/nixos-unstable"
 
 [inputs.noctalia]
-url = "github:noctalia-dev/noctalia/v5.8.0"
+url = "github:noctalia-dev/noctalia"
+frozen = "102ad37c506cfa11607b041bb1f32e9c1cac1b36"
 
 [inputs.noctalia-greeter]
-url = "github:noctalia-dev/noctalia-greeter/v1.7.3"
+url = "github:noctalia-dev/noctalia-greeter"
+frozen = "559bb9691e0ead9fecc19a7e6bc3dcb176ee10bf"
 
 [inputs.sonora]
 url = "github:sonorahq/sonora/stable"
@@ -37,7 +41,9 @@ url = "github:Mic92/sops-nix"
 url = "github:Gerg-L/spicetify-nix"
 
 [inputs.umbriel]
-url = "github:noctalia-dev/umbriel/v1.1.0"
+url = "github:noctalia-dev/umbriel"
+frozen = "612abd99c7713c36c07567bd1126533b5c75dc48"
 
 [inputs.umbrielmod]
 url = "github:dMopp/umbrielmod"
+frozen = "c07e57bb3c3e6190e5677dee202be65a27e66cda"
