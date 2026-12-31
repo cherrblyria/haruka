@@ -31,7 +31,6 @@ in
     # Games
     inputs.freesmlauncher.packages.${pkgs.stdenv.hostPlatform.system}.default
     osu-lazer-bin
-    lutris
 
     # Gnome-ish
     loupe
@@ -135,8 +134,11 @@ in
     };
 
     # Nix/NixOS
-    tack.enable = true;
     nix-ld.enable = true;
+    tack = {
+      enable = true;
+      nixConfTokens = true;
+    };
     nh = {
       enable = true;
       flake = "${config.users.users.cherr.home}/haruka";

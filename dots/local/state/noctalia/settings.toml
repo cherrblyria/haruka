@@ -161,8 +161,7 @@ pinned = [
     "sonora",
     "spotify",
     "discord",
-    "steam",
-    "net.lutris.Lutris"
+    "steam"
 ]
 reserve_space = false
 show_dots = true
