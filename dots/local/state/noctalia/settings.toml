@@ -205,7 +205,6 @@ address = "Nakhon Pathom"
 [lockscreen]
 blur_intensity = 0.25
 edge_smoothness = 0.0
-tint_intensity = 0.1
 transition = [ "crt" ]
 transition_duration = 1000
 
@@ -256,122 +255,6 @@ widget_order = [
         show_unlock_hint = false
         show_weather = true
 
-    [lockscreen_widgets.widget."lockscreen-login-box@second"]
-    box_height = 196.0
-    box_width = 810.0
-    cx = 640.0
-    cy = 549.375
-    output = "second"
-    placement_height = 720.0
-    placement_width = 1280.0
-    rotation = 0.0
-    type = "login_box"
-
-        [lockscreen_widgets.widget."lockscreen-login-box@second".settings]
-        background_color = "surface_container"
-        background_opacity = 0.88
-        background_radius = 12.0
-        center_password_text = false
-        input_opacity = 1.0
-        input_radius = 6.0
-        layout = "regular"
-        show_caps_lock = true
-        show_keyboard_layout = true
-        show_login_button = true
-        show_media = true
-        show_media_controls = true
-        show_password_reveal = true
-        show_session_buttons = true
-        show_unlock_hint = true
-        show_weather = true
-
-    [lockscreen_widgets.widget."lockscreen-login-box@sunshine"]
-    box_height = 196.0
-    box_width = 720.0
-    cx = 1200.0
-    cy = 807.0
-    output = "sunshine"
-    placement_height = 1080.0
-    placement_width = 2400.0
-    rotation = 0.0
-    type = "login_box"
-
-        [lockscreen_widgets.widget."lockscreen-login-box@sunshine".settings]
-        background_color = "surface_container"
-        background_opacity = 0.88
-        background_radius = 12.0
-        center_password_text = false
-        input_opacity = 1.0
-        input_radius = 6.0
-        layout = "regular"
-        show_caps_lock = true
-        show_keyboard_layout = true
-        show_login_button = true
-        show_media = true
-        show_media_controls = true
-        show_password_reveal = true
-        show_session_buttons = true
-        show_unlock_hint = true
-        show_weather = true
-
-    [lockscreen_widgets.widget."lockscreen-login-box@tablet"]
-    box_height = 196.0
-    box_width = 810.0
-    cx = 960.0
-    cy = 1018.0
-    output = "tablet"
-    placement_height = 1200.0
-    placement_width = 1920.0
-    rotation = 0.0
-    type = "login_box"
-
-        [lockscreen_widgets.widget."lockscreen-login-box@tablet".settings]
-        background_color = "surface_container"
-        background_opacity = 0.88
-        background_radius = 12.0
-        center_password_text = false
-        input_opacity = 1.0
-        input_radius = 6.0
-        layout = "regular"
-        show_caps_lock = true
-        show_keyboard_layout = true
-        show_login_button = true
-        show_media = true
-        show_media_controls = true
-        show_password_reveal = true
-        show_session_buttons = true
-        show_unlock_hint = true
-        show_weather = true
-
-    [lockscreen_widgets.widget."lockscreen-login-box@test"]
-    box_height = 196.0
-    box_width = 810.0
-    cx = 960.0
-    cy = 898.0
-    output = "test"
-    placement_height = 1080.0
-    placement_width = 1920.0
-    rotation = 0.0
-    type = "login_box"
-
-        [lockscreen_widgets.widget."lockscreen-login-box@test".settings]
-        background_color = "surface_container"
-        background_opacity = 0.88
-        background_radius = 12.0
-        center_password_text = false
-        input_opacity = 1.0
-        input_radius = 6.0
-        layout = "regular"
-        show_caps_lock = true
-        show_keyboard_layout = true
-        show_login_button = true
-        show_media = true
-        show_media_controls = true
-        show_password_reveal = true
-        show_session_buttons = true
-        show_unlock_hint = true
-        show_weather = true
-
     [lockscreen_widgets.widget.lockscreen-widget-000000000000000d]
     box_height = 56.0
     box_width = 384.0
@@ -380,7 +263,7 @@ widget_order = [
     output = "eDP-1"
     placement_height = 768.0
     placement_width = 1366.0
-    rotation = 0
+    rotation = 0.0
     type = "cherr/nowplaying:desktop"
 
         [lockscreen_widgets.widget.lockscreen-widget-000000000000000d.settings]
@@ -530,6 +413,13 @@ color_range = "full"
 hide_inactive = true
 video_source = "focused"
 
+[plugin_settings."noctalia/timer"]
+panel_placement = "floating"
+panel_position = "top_center"
+pomo_long_break = 30
+pomo_short_break = 10
+pomo_work = 50
+
 [plugin_settings."noctalia/umbriel-companion"]
 panel_placement = "floating"
 panel_position = "center"
@@ -549,7 +439,8 @@ enabled = [
     "aristides/udiskie",
     "nightwatch75/file-search",
     "noctalia/umbriel-companion",
-    "cherr/nowplaying"
+    "cherr/nowplaying",
+    "noctalia/timer"
 ]
 
     [[plugins.source]]
@@ -697,13 +588,13 @@ transition_on_startup = true
     recursive = true
 
     [wallpaper.default]
-    path = "/home/cherr/Wallpapers/Dark/Project Sekai/Hinomori Shizuku/糸の花に見とれて_after_training.webp"
+    path = "/home/cherr/Wallpapers/Dark/Project Sekai/Asahina Mafuyu/あたたかな時間_after_training.webp"
 
     [wallpaper.last]
-    path = "/home/cherr/Wallpapers/Dark/Project Sekai/Hinomori Shizuku/糸の花に見とれて_after_training.webp"
+    path = "/home/cherr/Wallpapers/Dark/Project Sekai/Asahina Mafuyu/あたたかな時間_after_training.webp"
 
     [wallpaper.monitors.eDP-1]
-    path = "/home/cherr/Wallpapers/Dark/Project Sekai/Hinomori Shizuku/糸の花に見とれて_after_training.webp"
+    path = "/home/cherr/Wallpapers/Dark/Project Sekai/Asahina Mafuyu/あたたかな時間_after_training.webp"
 
 [widget.Separator]
 color = "outline_variant"
@@ -752,6 +643,7 @@ tooltip_format = "{:%A %d %B %Y, %X (%Z)}"
 
     [widget.clock.actions]
     left = "panel-toggle noctalia/world_clock:panel"
+    right = "panel-toggle noctalia/timer:panel"
 
 [widget.date]
 color = "on_surface_variant"
