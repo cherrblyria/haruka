@@ -572,8 +572,8 @@ terminal_colors = "standard"
 wallpaper_scheme = "m3-content"
 
     [theme.templates]
-    builtin_ids = [ "btop", "cava", "gtk3", "gtk4", "kcolorscheme", "kitty", "luciole", "qt", "umbriel" ]
-    community_ids = [ "discord", "papirus-icons", "yazi" ]
+    builtin_ids = [ "cava", "gtk3", "gtk4", "kcolorscheme", "kitty", "luciole", "qt", "umbriel" ]
+    community_ids = [ "discord", "papirus-icons", "fzf", "yazi" ]
 
 [wallpaper]
 directory = "/home/cherr/Wallpapers/Project Sekai"
@@ -589,13 +589,13 @@ transition_on_startup = true
     recursive = true
 
     [wallpaper.default]
-    path = "/home/cherr/Wallpapers/Dark/Project Sekai/Tenma Saki/難航！企画会議_after_training.webp"
+    path = "/home/cherr/Wallpapers/Dark/Project Sekai/Meiko/ご馳走いっぱい！_after_training.webp"
 
     [wallpaper.last]
-    path = "/home/cherr/Wallpapers/Dark/Project Sekai/Tenma Saki/難航！企画会議_after_training.webp"
+    path = "/home/cherr/Wallpapers/Dark/Project Sekai/Meiko/ご馳走いっぱい！_after_training.webp"
 
     [wallpaper.monitors.eDP-1]
-    path = "/home/cherr/Wallpapers/Dark/Project Sekai/Tenma Saki/難航！企画会議_after_training.webp"
+    path = "/home/cherr/Wallpapers/Dark/Project Sekai/Meiko/ご馳走いっぱい！_after_training.webp"
 
 [widget.Separator]
 color = "outline_variant"
