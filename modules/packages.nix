@@ -10,39 +10,29 @@ in
 {
   environment.systemPackages = with pkgs; [
     # CLI/TUI
-    fd
-    jq
-    eza
-    fzf
     ncdu
     wget
-    ripgrep
     imagemagick
 
     # Desktop Apps
     krita
     blender
     czkawka
-    discord
-    vencord
     blockbench
     brave-origin
 
     # Games
-    inputs.freesmlauncher.packages.${pkgs.stdenv.hostPlatform.system}.default
     osu-lazer-bin
+    inputs.freesmlauncher.packages.${pkgs.stdenv.hostPlatform.system}.default
 
     # Gnome-ish
+    glib
     loupe
     papers
     decibels
-    showtime
+    celluloid
     snapshot
     pavucontrol
-    gnome-clocks
-    gnome-calculator
-    gnome-text-editor
-    glib
     gsettings-desktop-schemas
 
     # GTK
@@ -51,6 +41,8 @@ in
     gobject-introspection
 
     # Dev
+    gh
+    uv
     (python3.withPackages (
       ps: with ps; [
         tomlkit
@@ -58,19 +50,17 @@ in
         dbus-python
       ]
     ))
-    gh
-    uv
 
     # LSP
-    markdown-oxide
     nil
     nixd
     nixfmt
+    markdown-oxide
 
     # Archive
+    zip
     p7zip
     unzip
-    zip
 
     # GSteamer
     gst_all_1.gst-libav
@@ -96,9 +86,8 @@ in
 
   programs = {
     fish.enable = true;
-    luciole.enable = true;
-    sonora.enable = true;
     dconf.enable = true;
+    luciole.enable = true;
 
     # Games
     gamemode.enable = true;
@@ -106,9 +95,7 @@ in
       enable = true;
       remotePlay.openFirewall = true;
       gamescopeSession.enable = true;
-      extraCompatPackages = with pkgs; [
-        proton-ge-bin
-      ];
+      extraCompatPackages = with pkgs; [ proton-ge-bin ];
     };
 
     # Spicetify

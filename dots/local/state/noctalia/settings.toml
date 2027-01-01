@@ -437,7 +437,6 @@ enabled = [
     "noctalia/screen_recorder",
     "noctalia/world_clock",
     "aristides/udiskie",
-    "nightwatch75/file-search",
     "noctalia/umbriel-companion",
     "cherr/nowplaying",
     "noctalia/timer"
@@ -589,13 +588,13 @@ transition_on_startup = true
     recursive = true
 
     [wallpaper.default]
-    path = "/home/cherr/Wallpapers/Dark/Project Sekai/Meiko/ご馳走いっぱい！_after_training.webp"
+    path = "/home/cherr/Wallpapers/Dark/Project Sekai/Hinomori Shizuku/華やかな現場で_after_training.webp"
 
     [wallpaper.last]
-    path = "/home/cherr/Wallpapers/Dark/Project Sekai/Meiko/ご馳走いっぱい！_after_training.webp"
+    path = "/home/cherr/Wallpapers/Dark/Project Sekai/Hinomori Shizuku/華やかな現場で_after_training.webp"
 
     [wallpaper.monitors.eDP-1]
-    path = "/home/cherr/Wallpapers/Dark/Project Sekai/Meiko/ご馳走いっぱい！_after_training.webp"
+    path = "/home/cherr/Wallpapers/Dark/Project Sekai/Hinomori Shizuku/華やかな現場で_after_training.webp"
 
 [widget.Separator]
 color = "outline_variant"

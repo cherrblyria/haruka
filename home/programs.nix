@@ -1,8 +1,11 @@
 { pkgs, config, ... }:
 {
   programs = {
-    btop.enable = true;
+    jq.enable = true;
+    fd.enable = true;
     cava.enable = true;
+    btop.enable = true;
+    ripgrep.enable = true;
     fastfetch.enable = true;
 
     yazi = {
@@ -12,6 +15,106 @@
     zoxide = {
       enable = true;
       enableFishIntegration = true;
+    };
+
+    eza = {
+      enable = true;
+      icons = "always";
+      extraOptions = [
+        "--header"
+        "--group-directories-first"
+      ];
+      enableFishIntegration = true;
+    };
+
+    fzf = {
+      enable = true;
+      defaultOptions = [
+        "--border sharp"
+        "--layout reverse"
+        "--height 50%"
+        "--preview-window border-sharp"
+        "--prompt 'lookin for '"
+        "--marker '>'"
+        "--pointer '◆'"
+        "--separator '  '"
+        "--scrollbar '│'"
+      ];
+      enableFishIntegration = true;
+    };
+
+    bat = {
+      enable = true;
+      config = {
+        paging = "never";
+        style = "plain";
+        theme = "base16";
+      };
+    };
+
+    git = {
+      enable = true;
+      signing = {
+        key = "${config.home.homeDirectory}/.ssh/id_ed25519.pub";
+        signByDefault = true;
+        format = "ssh";
+        allowedSigners = ''
+          cherrblyria@gmail.com ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIBh6IyI7PjyYW9ykDc3MFVDmsKbeHagS2xR4HsAEgWG6
+        '';
+      };
+      settings = {
+        user = {
+          name = "cherrblyria";
+          email = "cherrblyria@gmail.com";
+        };
+      };
+    };
+
+    fish = {
+      enable = true;
+      plugins = [
+        {
+          name = "fzf-fish";
+          src = pkgs.fishPlugins.fzf-fish.src;
+        }
+      ];
+      interactiveShellInit = ''
+        source "${config.xdg.configHome}/fzf/themes/noctalia.fish"
+
+        set fish_greeting
+        fastfetch
+      '';
+      shellAliases = {
+        # Eza
+        ls = "eza";
+        la = "ls -A";
+        l = "ls -lA";
+        ll = "ls -l";
+        lls = "ls -lA --total-size";
+        lt = "ls -T";
+        lat = "ls -TA";
+
+        # Shortcuts
+        cd = "z";
+        c = "clear";
+        cls = "clear && fastfetch";
+
+        # Programs
+        f = "fzf";
+        g = "git";
+
+        # File management
+        mk = "touch";
+        tch = "touch";
+        mkd = "mkdir";
+        mkdir = "mkdir -pv";
+        cp = "cp -i";
+        mv = "mv -i";
+        rm = "rm -i";
+
+        grep = "grep --color=auto";
+        rg = "rg --color=always";
+      };
     };
 
     starship = {
@@ -107,84 +210,9 @@
       };
     };
 
-    git = {
-      enable = true;
-      signing = {
-        key = "${config.home.homeDirectory}/.ssh/id_ed25519.pub";
-        signByDefault = true;
-        format = "ssh";
-        allowedSigners = ''
-          cherrblyria@gmail.com ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIBh6IyI7PjyYW9ykDc3MFVDmsKbeHagS2xR4HsAEgWG6
-        '';
-      };
-      settings = {
-        user = {
-          name = "cherrblyria";
-          email = "cherrblyria@gmail.com";
-        };
-      };
-    };
-
-    fish = {
-      enable = true;
-      interactiveShellInit = ''
-        source "${config.xdg.configHome}/fzf/themes/noctalia.fish"
-        set fish_greeting
-        fastfetch
-      '';
-      functions = {
-        yc = ''
-          set -l tmp (mktemp -t "yazi-chooser.XXXXXX")
-          command yazi $argv --chooser-file="$tmp"
-          if test -s "$tmp"
-            echo (cat "$tmp")
-            rm -f -- "$tmp"
-          end
-        '';
-      };
-      shellAliases = {
-        # Eza
-        ls = "eza -h  --icons --group-directories-first";
-        la = "ls -A";
-        l = "ls -lA";
-        ll = "ls -l";
-        lls = "ls -lA --total-size";
-        lt = "ls -T";
-        lat = "ls -TA";
-
-        # Shortcuts
-        cd = "z";
-        c = "clear";
-        cls = "clear && fastfetch";
-
-        # Programs
-        f = "fzf";
-        g = "git";
-
-        # File management
-        mk = "touch";
-        tch = "touch";
-        mkd = "mkdir";
-        mkdir = "mkdir -pv";
-        cp = "cp -i";
-        mv = "mv -i";
-        rm = "rm -i";
-
-        grep = "grep --color=auto";
-        rg = "rg --color=always";
-      };
-      shellAbbrs = {
-        def = "find . -type f -empty -delete";
-        ded = "find . -type d -empty -delete";
-        dbl = "find . -xtype l -delete";
-
-        fef = "find . -type f -empty";
-        fed = "find . -type d -empty";
-        fbl = "find . -xtype l";
-      };
-    };
-
     # Desktop Apps
+    sonora.enable = true;
+
     discord = {
       enable = true;
       package = (

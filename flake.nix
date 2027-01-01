@@ -23,7 +23,6 @@
 
           inputs.sops-nix.nixosModules.sops
           inputs.spicetify-nix.nixosModules.spicetify
-          inputs.sonora.nixosModules.default
 
           ./home
           ./modules

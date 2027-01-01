@@ -23,11 +23,12 @@ in
         };
         imports = [
           inputs.umbriel.homeModules.default
+          inputs.sonora.homeModules.default
 
           ./appearance.nix
           ./dotfiles.nix
+          ./desktop.nix
           ./programs.nix
-          ./session.nix
         ];
       };
   };
