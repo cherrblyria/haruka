@@ -9,79 +9,68 @@ let
 in
 {
   environment.systemPackages = with pkgs; [
-    # CLI/TUI
+    # Utilities
     ncdu
+    p7zip
+    unzip
     wget
-    imagemagick
+    zip
+    mpv
+    zathura
 
     # Desktop Apps
-    krita
     blender
-    czkawka
     blockbench
     brave-origin
+    czkawka
+    krita
 
     # Games
-    osu-lazer-bin
     inputs.freesmlauncher.packages.${pkgs.stdenv.hostPlatform.system}.default
+    osu-lazer-bin
 
-    # Gnome-ish
-    glib
+    # GNOME
     loupe
-    papers
-    decibels
-    celluloid
-    snapshot
     pavucontrol
-    gsettings-desktop-schemas
+    snapshot
 
-    # GTK
-    gtk3
-    gtk4
-    gobject-introspection
-
-    # Dev
+    # Development & Tooling
     gh
     uv
     (python3.withPackages (
       ps: with ps; [
-        tomlkit
-        pygobject3
         dbus-python
+        pygobject3
+        tomlkit
       ]
     ))
 
-    # LSP
+    # Language Servers & Formatters
+    markdown-oxide
     nil
     nixd
     nixfmt
-    markdown-oxide
 
-    # Archive
-    zip
-    p7zip
-    unzip
+    # Media
+    ffmpeg
+    ffmpegthumbnailer
+    imagemagick
+    poppler
+    resvg
+    webp-pixbuf-loader
 
-    # GSteamer
-    gst_all_1.gst-libav
-    gst_all_1.gstreamer
-    gst_all_1.gst-plugins-bad
-    gst_all_1.gst-plugins-base
-    gst_all_1.gst-plugins-good
-    gst_all_1.gst-plugins-ugly
-
-    # Drive
+    # Drives
+    smartmontools
     udiskie
     udisks2
     util-linux
-    smartmontools
 
-    # Media
-    resvg
-    ffmpeg
-    poppler
-    ffmpegthumbnailer
-    webp-pixbuf-loader
+    # Libraries
+    glib
+    gobject-introspection
+    gsettings-desktop-schemas
+    gtk3
+    gtk4
   ];
 
   programs = {
@@ -98,7 +87,6 @@ in
       extraCompatPackages = with pkgs; [ proton-ge-bin ];
     };
 
-    # Spicetify
     spicetify = {
       enable = true;
       wayland = true;

@@ -1,5 +1,5 @@
 [Default Applications]
-application/pdf=org.gnome.Papers.desktop
+application/pdf=org.pwmt.zathura-pdf-mupdf.desktop
 image/gif=org.gnome.Loupe.desktop;
 image/jpeg=org.gnome.Loupe.desktop;
 image/png=org.gnome.Loupe.desktop;
@@ -17,20 +17,12 @@ text/html=brave-origin.desktop;
 application/xhtml+xml=brave-origin.desktop;
 x-scheme-handler/http=brave-origin.desktop;
 x-scheme-handler/https=brave-origin.desktop;
-audio/mpeg=org.gnome.Decibels.desktop;
-audio/ogg=org.gnome.Decibels.desktop;
-audio/flac=org.gnome.Decibels.desktop;
-audio/wav=org.gnome.Decibels.desktop;
-video/mp4=org.gnome.Showtime.desktop;
-video/webm=org.gnome.Showtime.desktop;
-video/x-matroska=org.gnome.Showtime.desktop;
-video/ogg=org.gnome.Showtime.desktop;
 text/x-c++src=dev.zed.Zed.desktop
 application/json=dev.zed.Zed.desktop
 x-scheme-handler/discord-1216669957799018608=discord-1216669957799018608.desktop
 
 [Added Associations]
-application/pdf=org.gnome.Papers.desktop
+application/pdf=org.gnome.Papers.desktop;org.pwmt.zathura-pdf-mupdf.desktop;
 image/gif=org.gnome.Loupe.desktop
 image/jpeg=org.gnome.Loupe.desktop
 image/png=org.gnome.Loupe.desktop
