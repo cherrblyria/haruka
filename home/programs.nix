@@ -59,7 +59,7 @@
         signByDefault = true;
         format = "ssh";
         allowedSigners = ''
-          cherrblyria@gmail.com ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIBh6IyI7PjyYW9ykDc3MFVDmsKbeHagS2xR4HsAEgWG6
+          cherrblyria@gmail.com namespaces="git" ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIBh6IyI7PjyYW9ykDc3MFVDmsKbeHagS2xR4HsAEgWG6
         '';
       };
       settings = {
