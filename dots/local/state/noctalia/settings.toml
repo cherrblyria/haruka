@@ -584,17 +584,18 @@ transition = [ "diamond", "disc", "honeycomb", "melt", "pixel", "stripes", "wipe
 transition_on_startup = true
 
     [wallpaper.automation]
+    enabled = true
     pause_on_fullscreen = true
     recursive = true
 
     [wallpaper.default]
-    path = "/home/cherr/Wallpapers/Dark/Project Sekai/Asahina Mafuyu/あたたかな時間_after_training.webp"
+    path = "/home/cherr/Wallpapers/Dark/Project Sekai/Tenma Saki/難航！企画会議_after_training.webp"
 
     [wallpaper.last]
-    path = "/home/cherr/Wallpapers/Dark/Project Sekai/Asahina Mafuyu/あたたかな時間_after_training.webp"
+    path = "/home/cherr/Wallpapers/Dark/Project Sekai/Tenma Saki/難航！企画会議_after_training.webp"
 
     [wallpaper.monitors.eDP-1]
-    path = "/home/cherr/Wallpapers/Dark/Project Sekai/Asahina Mafuyu/あたたかな時間_after_training.webp"
+    path = "/home/cherr/Wallpapers/Dark/Project Sekai/Tenma Saki/難航！企画会議_after_training.webp"
 
 [widget.Separator]
 color = "outline_variant"
