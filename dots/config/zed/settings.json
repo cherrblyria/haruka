@@ -103,8 +103,8 @@
     }
   },
   "theme": {
-    "dark": "Tokyo Night",
-    "light": "Catppuccin Latte",
+    "dark": "GitHub Dark",
+    "light": "GitHub Light",
     "mode": "system"
   },
   "title_bar": {
