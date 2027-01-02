@@ -213,6 +213,22 @@
     # Desktop Apps
     sonora.enable = true;
 
+    mpv = {
+      enable = true;
+      config = {
+        hwdec = "auto-safe";
+        vo = "gpu-next";
+        gpu-api = "auto";
+        profile = "fast";
+        cache = "yes";
+        demuxer-max-bytes = "150MiB";
+        demuxer-max-back-bytes = "75MiB";
+        hr-seek = "yes";
+        ytdl-format = "bestvideo[height<=1080][fps<=60]+bestaudio/best";
+        loop-file = "inf";
+      };
+    };
+
     discord = {
       enable = true;
       package = (

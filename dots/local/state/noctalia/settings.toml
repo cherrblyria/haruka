@@ -160,6 +160,7 @@ pinned = [
     "org.kde.krita",
     "sonora",
     "spotify",
+    "mpv",
     "discord",
     "steam"
 ]
@@ -565,7 +566,7 @@ umbriel_overview_close_on_launch_enabled = true
 [theme]
 builtin = "Rosé Pine"
 community_palette = "Monochrome"
-mode = "dark"
+mode = "light"
 source = "wallpaper"
 terminal_colors = "standard"
 wallpaper_scheme = "m3-content"
@@ -588,13 +589,13 @@ transition_on_startup = true
     recursive = true
 
     [wallpaper.default]
-    path = "/home/cherr/Wallpapers/Dark/Project Sekai/Akiyama Mizuki/勇気をくれたもの_after_training.webp"
+    path = "/home/cherr/Wallpapers/Light/Project Sekai/Kagamine Rin/仲直りのかけ橋_after_training.webp"
 
     [wallpaper.last]
-    path = "/home/cherr/Wallpapers/Dark/Project Sekai/Akiyama Mizuki/勇気をくれたもの_after_training.webp"
+    path = "/home/cherr/Wallpapers/Light/Project Sekai/Kagamine Rin/仲直りのかけ橋_after_training.webp"
 
     [wallpaper.monitors.eDP-1]
-    path = "/home/cherr/Wallpapers/Dark/Project Sekai/Akiyama Mizuki/勇気をくれたもの_after_training.webp"
+    path = "/home/cherr/Wallpapers/Light/Project Sekai/Kagamine Rin/仲直りのかけ橋_after_training.webp"
 
 [widget.Separator]
 color = "outline_variant"

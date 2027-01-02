@@ -15,7 +15,6 @@ in
     unzip
     wget
     zip
-    mpv
     zathura
 
     # Desktop Apps

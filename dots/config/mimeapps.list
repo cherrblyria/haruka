@@ -20,6 +20,7 @@ x-scheme-handler/https=brave-origin.desktop;
 text/x-c++src=dev.zed.Zed.desktop
 application/json=dev.zed.Zed.desktop
 x-scheme-handler/discord-1216669957799018608=discord-1216669957799018608.desktop
+video/mp4=mpv.desktop
 
 [Added Associations]
 application/pdf=org.gnome.Papers.desktop;org.pwmt.zathura-pdf-mupdf.desktop;
@@ -35,3 +36,4 @@ x-scheme-handler/webcal=brave-origin.desktop
 text/x-c++src=dev.zed.Zed.desktop;
 text/plain=dev.zed.Zed.desktop;
 application/json=dev.zed.Zed.desktop;
+video/mp4=mpv.desktop;
